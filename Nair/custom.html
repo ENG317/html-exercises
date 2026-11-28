@@ -1,80 +1,266 @@
 <!doctype html>
-
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>LaLaLa's Designer Clothing</title>
 
-    <!-- Link to external CSS stylesheet -->
+    <meta
+      name="description"
+      content="Learn how to personalize clothing and prepare a custom design at LaLaLa's."
+    />
 
+    <title>Custom Designs | LaLaLa's Designer Clothing</title>
+
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="css/sg-nair-modern-tech.css" />
-    <link rel="stylesheet" href="css/sg-nair-editorial.css" />
   </head>
 
   <body>
-    <a href="#main-content">Skip to main content</a>
+    <a class="skip-link" href="#main-content"> Skip to main content </a>
 
+    <!-- HEADER -->
     <header role="banner" aria-label="Site header">
-      <h1 id="page-title">Custom Designs</h1>
+      <h1 id="page-title">LaLaLa's Designer Clothing</h1>
 
-      <nav aria-label="Main Navigation">
+      <nav aria-label="Main navigation">
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="collections.html">Collections</a></li>
-          <li><a href="custom.html">Custom Designs</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="custom.html" aria-current="page">Custom Designs</a></li>
         </ul>
       </nav>
     </header>
 
+    <!-- MAIN CONTENT -->
     <main id="main-content" role="main" aria-labelledby="page-title">
-      <section aria-labelledby="upload-area-heading">
-        <h2 id="upload-area-heading">Upload Area</h2>
+      <!-- INTRODUCTION -->
+      <section aria-labelledby="custom-heading">
+        <h2 id="custom-heading">Create Your Own Design</h2>
 
         <p>
-          Upload artwork, images, or logos that you want to use for your custom
-          clothing design.
+          Make your clothing more personal by choosing different styles, colors,
+          artwork, and graphics. Your design should reflect your individual
+          taste.
         </p>
       </section>
 
-      <section aria-labelledby="design-editor-heading">
-        <h2 id="design-editor-heading">Design Editor</h2>
+      <!-- CUSTOMIZATION PROCESS -->
+      <section aria-labelledby="process-heading">
+        <h2 id="process-heading">How to Customize Your Clothing</h2>
 
+        <ol>
+          <li>
+            <h3>Choose a Clothing Item</h3>
+            <p>
+              Start by selecting a T-shirt, hoodie, dress, skirt, or another
+              available clothing style.
+            </p>
+          </li>
+
+          <li>
+            <h3>Select Your Color and Size</h3>
+            <p>
+              Consider your preferred clothing color and review the available
+              size and measurement options.
+            </p>
+          </li>
+
+          <li>
+            <h3>Add Artwork and Text</h3>
+            <p>
+              Use your own artwork, images, logos, graphics, or lettering to
+              personalize the design.
+            </p>
+          </li>
+
+          <li>
+            <h3>Preview Your Design</h3>
+            <p>
+              Review the placement of your artwork and make sure the design
+              looks the way you want.
+            </p>
+          </li>
+
+          <li>
+            <h3>Review Your Order</h3>
+            <p>
+              Check the clothing item, size, design choices, and final price
+              before proceeding to checkout.
+            </p>
+          </li>
+        </ol>
+      </section>
+
+      <!-- DESIGN OPTIONS -->
+      <section aria-labelledby="options-heading">
+        <h2 id="options-heading">Personalize Your Design</h2>
+
+        <h3>Artwork and Graphics</h3>
         <p>
-          Add text, graphics, and other design elements to personalize your
-          clothing.
+          Add illustrations, photographs, logos, or graphics to create a design
+          that feels unique.
+        </p>
+
+        <h3>Color Selection</h3>
+        <p>
+          Choose colors that complement your artwork or experiment with
+          contrasting shades.
+        </p>
+
+        <h3>Text and Details</h3>
+        <p>
+          Personalize clothing with lettering, meaningful words, or other
+          creative details.
         </p>
       </section>
 
-      <section aria-labelledby="color-selection-heading">
-        <h2 id="color-selection-heading">Color Selection</h2>
+      <!-- DESIGN EXAMPLE -->
+      <section aria-labelledby="preview-heading">
+        <h2 id="preview-heading">Design Inspiration and Preview</h2>
 
-        <p>Choose colors that fit your design and personal style.</p>
-      </section>
+        <figure>
+          <img
+            src="assets/images/real-design-309x414.jpg"
+            srcset="
+              assets/images/real-design-309x414.jpg    309w,
+              assets/images/real-design-515x691.jpg    515w,
+              assets/images/real-design-1159x1555.jpg 1159w
+            "
+            sizes="(max-width: 600px) 90vw, 400px"
+            width="309"
+            height="414"
+            alt="Example of an artistic clothing design"
+            loading="lazy"
+          />
 
-      <section aria-labelledby="live-preview-heading">
-        <h2 id="live-preview-heading">Live Preview</h2>
+          <figcaption>Example of a creative clothing design.</figcaption>
+        </figure>
 
         <p>
-          Preview your design before ordering so you can review how your choices
-          will appear on the finished product.
+          Before ordering, customers should be able to review a preview of their
+          selected clothing and design.
         </p>
       </section>
 
-      <section aria-labelledby="save-cart-heading">
-        <h2 id="save-cart-heading">Save and Add to Cart</h2>
+      <!-- PRICING AND ORDERING -->
+      <section aria-labelledby="ordering-heading">
+        <h2 id="ordering-heading">Pricing and Ordering</h2>
 
         <p>
-          Save your completed design and add your personalized clothing to your
-          cart when you are ready to purchase.
+          The final price will depend on the clothing item and the customization
+          options selected.
+        </p>
+
+        <p>
+          Before checkout, customers should review their selected size, color,
+          artwork, and total cost.
+        </p>
+
+        <p>
+          This website is a class prototype. It demonstrates the design and
+          ordering process but does not currently process payments or submit
+          real orders.
+        </p>
+
+        <p>
+          <a href="collections.html">Return to the product catalog</a>
+        </p>
+      </section>
+
+      <!-- SHIPPING INFORMATION -->
+      <section aria-labelledby="shipping-heading">
+        <h2 id="shipping-heading">Shipping and Returns</h2>
+
+        <h3>Shipping Information</h3>
+        <p>
+          Customers should be able to review estimated delivery times and
+          shipping costs before completing an order.
+        </p>
+
+        <h3>Return Policy</h3>
+        <p>
+          Review the store's return and exchange rules before purchasing
+          customized clothing. The policy for personalized items should be
+          clearly explained to customers.
+        </p>
+      </section>
+
+      <!-- FAQ -->
+      <section aria-labelledby="faq-heading">
+        <h2 id="faq-heading">Frequently Asked Questions</h2>
+
+        <h3>How do I customize clothing?</h3>
+        <p>
+          Choose a clothing item, select its color and size, and decide which
+          artwork or graphics you want to include.
+        </p>
+
+        <h3>Can I use my own artwork?</h3>
+        <p>
+          The customization plan includes the option for customers to submit
+          their own images, artwork, or logos.
+        </p>
+
+        <h3>How much does customization cost?</h3>
+        <p>
+          The price depends on the clothing item and selected design options.
+          The final cost should be available before checkout.
+        </p>
+
+        <h3>Can I preview my design?</h3>
+        <p>
+          Customers should be able to review a design preview before submitting
+          an order.
+        </p>
+
+        <h3>How long does shipping take?</h3>
+        <p>
+          Delivery estimates and shipping costs should be provided before an
+          order is completed.
+        </p>
+      </section>
+
+      <!-- CUSTOMER SUPPORT -->
+      <section aria-labelledby="support-heading">
+        <h2 id="support-heading">Need Help?</h2>
+
+        <p>
+          Customers should have access to support for questions about custom
+          designs, sizing, orders, shipping, and returns.
+        </p>
+
+        <p>
+          Contact information can be provided here when the store's support
+          details are available.
         </p>
       </section>
     </main>
 
+    <!-- FOOTER -->
     <footer role="contentinfo" aria-label="Site footer">
       <p>LaLaLa's Designer Clothing</p>
+
+      <p>
+        <a
+          href="https://docs.google.com/document/d/19lemaPjapo6fyU3klH4-6Mha81UDZgvq7jF8WvIqADI/edit?tab=t.yd3e0okccu3y"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Priority Guide
+        </a>
+      </p>
+
+      <p><a href="assets/wireframes/home-wireframe.png">Home Wireframe</a></p>
+      <p>
+        <a href="assets/wireframes/collections-wireframe.png"
+          >Collections Wireframe</a
+        >
+      </p>
+      <p>
+        <a href="assets/wireframes/custom-wireframe.png"
+          >Custom Designs Wireframe</a
+        >
+      </p>
     </footer>
   </body>
 </html>
