@@ -184,6 +184,8 @@ a.secondary:hover {
   transition: 0.4s;
 }
 
+/* Fixed Heading and Nav Bar */
+
 .top-grid {
   display: grid;
   grid-template-columns: 100%;
@@ -197,7 +199,6 @@ a.secondary:hover {
 }
 
 .skip-link {
-  /* position: fixed; */
   background-color: var(--primaryShade2);
   grid-row: 1 / 2;
   font-size: 0.5rem;
@@ -205,8 +206,6 @@ a.secondary:hover {
 }
 
 .title {
-  /* padding: 20px; */
-  /* position: fixed; */
   width: 100%;
   background-color: var(--primaryShade2);
   text-align: center;
@@ -216,7 +215,6 @@ a.secondary:hover {
 
 .nav ul {
   list-style-type: none;
-  /* position: fixed; */
   background-color: var(--primaryShade4);
   text-align: center;
   display: flex;
@@ -235,9 +233,13 @@ a.secondary:hover {
   grid-row: 3 / 4;
 }
 
+/* Adjust content for fixed nav bar */
+
 .content {
   margin-top: 121px;
 }
+
+/* Intro Content */
 
 .bookreviews {
   background-color: var(--accentShade2);
@@ -246,7 +248,10 @@ a.secondary:hover {
 
 .bookreviewstext {
   margin: 20px;
+  text-align: center;
 }
+
+/* Favorites section */
 
 .favoritesgrid {
   display: grid;
@@ -298,6 +303,8 @@ a.secondary:hover {
   background-color: var(--primaryShade1);
 }
 
+/* Five star section */
+
 .fivestarsgrid {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
@@ -347,6 +354,8 @@ a.secondary:hover {
   border: 3px solid var(--primaryShade4);
   background-color: var(--primaryShade1);
 }
+
+/* TBR section */
 
 .nextgrid {
   display: grid;
@@ -398,10 +407,11 @@ a.secondary:hover {
   background-color: var(--primaryShade1);
 }
 
+/* Footer */
+
 .footer {
   padding: 20px;
   bottom: 0;
-  width: 100%;
   height: 50px;
   background-color: var(--primaryShade2);
 }

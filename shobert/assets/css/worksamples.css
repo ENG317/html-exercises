@@ -184,6 +184,8 @@ a.secondary:hover {
   transition: 0.4s;
 }
 
+/* Fixed header and nav */
+
 .top-grid {
   display: grid;
   grid-template-columns: 100%;
@@ -194,10 +196,10 @@ a.secondary:hover {
   border: 0;
   padding: 0;
   top: 0;
+  z-index: 100;
 }
 
 .skip-link {
-  /* position: fixed; */
   background-color: var(--primaryShade2);
   grid-row: 1 / 2;
   font-size: 0.5rem;
@@ -205,8 +207,6 @@ a.secondary:hover {
 }
 
 .title {
-  /* padding: 20px; */
-  /* position: fixed; */
   width: 100%;
   background-color: var(--primaryShade2);
   text-align: center;
@@ -216,7 +216,6 @@ a.secondary:hover {
 
 .nav ul {
   list-style-type: none;
-  /* position: fixed; */
   background-color: var(--primaryShade4);
   text-align: center;
   display: flex;
@@ -235,14 +234,338 @@ a.secondary:hover {
   grid-row: 3 / 4;
 }
 
+/* Adjust content to fixed nav */
+
 .content {
-  margin-top: 150px;
+  margin-top: 121px;
 }
+
+/* Intro section */
+
+.worksamples {
+  background-color: var(--accentShade2);
+  text-align: center;
+}
+
+.worksamplestext {
+  margin: 20px;
+  text-align: center;
+}
+
+/* Make two grids side by side */
+
+.twogrids {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.smallgrid {
+  display: grid;
+  grid-template-rows: auto;
+}
+
+/* Marketing section*/
+
+.marketing {
+  grid-column: 1 / 2;
+  grid-row: 3 / 4;
+  justify-self: center;
+  align-self: center;
+  border: 3px dashed var(--primaryShade4);
+  background-color: var(--primaryShade1);
+  border-radius: 50%;
+  padding: 30px 60px;
+  text-align: center;
+  margin: 20px;
+  font-size: xx-large;
+}
+
+.link1 {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 160px;
+  padding: 16px;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 8px;
+  color: white;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.2s, filter 0.2s;
+  margin: 25px;
+}
+
+.link1::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgba(51, 6, 51, 0.6), rgba(51, 6, 51, 0.6));
+  z-index: -1;
+}
+
+.link1 n span {
+  position: relative;
+  z-index: 2;
+}
+
+.link2 {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 160px;
+  padding: 16px;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 8px;
+  color: white;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.2s, filter 0.2s;
+  margin: 25px;
+}
+
+.link2::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgba(51, 6, 51, 0.6), rgba(51, 6, 51, 0.6));
+  z-index: -1;
+}
+
+.link2 n span {
+  position: relative;
+  z-index: 2;
+}
+
+.link3 {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 160px;
+  padding: 16px;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 8px;
+  color: white;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.2s, filter 0.2s;
+  margin: 25px;
+}
+
+.link3::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgba(51, 6, 51, 0.6), rgba(51, 6, 51, 0.6));
+  z-index: -1;
+}
+
+.link3 n span {
+  position: relative;
+  z-index: 2;
+}
+
+.link4 {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 160px;
+  padding: 16px;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 8px;
+  color: white;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.2s, filter 0.2s;
+  margin: 25px;
+}
+
+.link4::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgba(51, 6, 51, 0.6), rgba(51, 6, 51, 0.6));
+  z-index: -1;
+}
+
+.link4 n span {
+  position: relative;
+  z-index: 2;
+}
+
+/* Writing section */
+
+.writing {
+  grid-column: 1 / 2;
+  grid-row: 3 / 4;
+  justify-self: center;
+  align-self: center;
+  border: 3px dashed var(--primaryShade4);
+  background-color: var(--primaryShade1);
+  border-radius: 50%;
+  padding: 30px 60px;
+  text-align: center;
+  margin: 20px;
+  font-size: xx-large;
+}
+
+.link5 {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 160px;
+  padding: 16px;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 8px;
+  color: white;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.2s, filter 0.2s;
+  margin: 25px;
+}
+
+.link5::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgba(51, 6, 51, 0.6), rgba(51, 6, 51, 0.6));
+  z-index: -1;
+}
+
+.link5 n span {
+  position: relative;
+  z-index: 2;
+}
+
+.link6 {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 160px;
+  padding: 16px;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 8px;
+  color: white;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.2s, filter 0.2s;
+  margin: 25px;
+}
+
+.link6::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgba(51, 6, 51, 0.6), rgba(51, 6, 51, 0.6));
+  z-index: -1;
+}
+
+.link6 n span {
+  position: relative;
+  z-index: 2;
+}
+
+.link7 {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 160px;
+  padding: 16px;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 8px;
+  color: white;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.2s, filter 0.2s;
+  margin: 25px;
+}
+
+.link7::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgba(51, 6, 51, 0.6), rgba(51, 6, 51, 0.6));
+  z-index: -1;
+}
+
+.link7 n span {
+  position: relative;
+  z-index: 2;
+}
+
+.link8 {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 160px;
+  padding: 16px;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 8px;
+  color: white;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.2s, filter 0.2s;
+  margin: 25px;
+}
+
+.link8::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgba(51, 6, 51, 0.6), rgba(51, 6, 51, 0.6));
+  z-index: -1;
+}
+
+.link8 n span {
+  position: relative;
+  z-index: 2;
+}
+
+/* Footer */
 
 .footer {
   padding: 20px;
   bottom: 0;
-  width: 100%;
   height: 50px;
   background-color: var(--primaryShade2);
 }
