@@ -9,7 +9,7 @@
   <body>
     <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <nav aria-label="Primary Navigation">
+    <nav role="navigation" aria-label="Primary Navigation">
       <ul>
         <li>
           <a href="index.html">Home</a>
@@ -23,7 +23,7 @@
       </ul>
     </nav>
 
-       <main id="main-content" role="main">
+    <main id="main-content" role="main">
       <header aria-labelledby="intro-heading">
         <h1 id="intro-heading">Say hi, Suki</h1>
         <p>
@@ -47,17 +47,40 @@
         </aside>
       </section>
     </main>
-    <div><footer>
-      <p>
-        Made by Deni · Inspired by
-        <a
-          href="https://hesjustalittleguy.com/"
-          target="_blank"
-          rel="noopener noreferrer"
-          >STARBOY</a
+    <section>
+      <div>
+        <!-- svg info -->
+        <svg
+          class="suki-star"
+          viewBox="0 0 100 100"
+          width="500"
+          height="500"
+          aria-hidden="true"
         >
-        · <a href="#main-content">Back to top</a>
-      </p>
-    </footer></div>
+          <!-- body, rounded -->
+          <polygon
+            points="50,6 63,34 94,38 71,60 77,91 50,76 23,91 29,60 6,38 37,34"
+            fill="currentColor"
+            stroke="currentColor"
+            stroke-width="6"
+            stroke-linejoin="round"
+          />
+        </svg>
+      </div>
+    </section>
+    <div>
+      <footer>
+        <p>
+          Made by Deni · Inspired by
+          <a
+            href="https://hesjustalittleguy.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >STARBOY</a
+          >
+          · <a href="#main-content">Back to top</a>
+        </p>
+      </footer>
+    </div>
   </body>
 </html>
