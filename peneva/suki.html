@@ -33,7 +33,7 @@
       </header>
 
       <!-- colour key -->
-      <section class="suki-stage" aria-label="Interactive Suki Companion">
+      <div class="suki-stage" aria-label="Interactive Suki Companion">
         <aside class="suki-key" aria-label="Suki colour mood key">
           <p class="suki-key-title">Mood Key</p>
           <ul>
@@ -45,29 +45,41 @@
             <li><span class="key-dot purple"></span> Purple: Creative</li>
           </ul>
         </aside>
-      </section>
-    </main>
-    <section>
-      <div>
-        <!-- svg info -->
-        <svg
-          class="suki-star"
-          viewBox="0 0 100 100"
-          width="500"
-          height="500"
-          aria-hidden="true"
-        >
-          <!-- body, rounded -->
-          <polygon
-            points="50,6 63,34 94,38 71,60 77,91 50,76 23,91 29,60 6,38 37,34"
-            fill="currentColor"
-            stroke="currentColor"
-            stroke-width="6"
-            stroke-linejoin="round"
-          />
-        </svg>
       </div>
-    </section>
+    </main>
+    <div>
+      <!-- svg info -->
+      <div id="suki-wrapper" class="suki-wrapper green pulse" role="button"
+      tabindex="0" aria-label="Glowing Suki">
+      <svg
+        class="suki-star"
+        viewBox="0 0 100 100"
+        width="500"
+        height="500"
+        aria-hidden="true"
+      >
+        <!-- body, rounded -->
+        <polygon
+          points="50,6 63,34 94,38 71,60 77,91 50,76 23,91 29,60 6,38 37,34"
+          fill="currentColor"
+          stroke="currentColor"
+          stroke-width="6"
+          stroke-linejoin="round"
+        />
+        <!-- eyes -->
+        <circle cx="41" cy="49" r="3.2" fill="#16171a" />
+        <circle cx="59" cy="49" r="3.2" fill="#16171a" />
+
+        <!-- mouth -->
+        <path
+          d="M 45 56 Q 50 61 55 56"
+          fill="none"
+          stroke="#16171a"
+          stroke-width="2.5"
+          stroke-linecap="round"
+        />
+      </svg>
+    </div>
     <div>
       <footer>
         <p>
