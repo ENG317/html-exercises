@@ -6,21 +6,22 @@
 
     <meta
       name="description"
-      content="Browse customizable clothing options at LaLaLa's Designer Clothing."
+      content="Explore outfit inspiration and personalized clothing at LaLaLa's Designer Clothing."
     />
 
     <title>Collections | LaLaLa's Designer Clothing</title>
 
-    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="css/sg-nair-modern-tech.css" />
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/collections-gallery.css" />
   </head>
 
   <body>
+    <!-- SKIP LINK -->
     <a class="skip-link" href="#main-content"> Skip to main content </a>
 
     <!-- HEADER -->
-    <header role="banner" aria-label="Site header">
-      <h1 id="page-title">LaLaLa's Designer Clothing</h1>
+    <header>
+      <h1>LaLaLa's Designer Clothing</h1>
 
       <nav aria-label="Main navigation">
         <ul>
@@ -33,182 +34,116 @@
       </nav>
     </header>
 
-    <!-- MAIN CONTENT -->
-    <main id="main-content" role="main" aria-labelledby="page-title">
-      <!-- INTRODUCTION -->
-      <section aria-labelledby="catalog-heading">
-        <h2 id="catalog-heading">Explore Our Clothing Collections</h2>
+    <!-- MAIN GALLERY -->
+    <main id="main-content">
+      <h2>Collections</h2>
 
-        <p>
-          Find a clothing style that fits your needs. Browse different
-          categories and explore the available customization options.
-        </p>
-      </section>
-
-      <!-- CATEGORIES -->
-      <section aria-labelledby="categories-heading">
-        <h2 id="categories-heading">Shop by Category</h2>
-
-        <ul>
-          <li>T-shirts and tops</li>
-          <li>Hoodies and sweatshirts</li>
-          <li>Dresses</li>
-          <li>Skirts</li>
-          <li>Custom outfits</li>
-        </ul>
-      </section>
-
-      <!-- PRODUCT LISTINGS -->
-      <section aria-labelledby="listings-heading">
-        <h2 id="listings-heading">Featured Clothing</h2>
-
-        <div class="product-list">
-          <article>
+      <div class="gallery">
+        <!-- OUTFIT 1 -->
+        <figure class="gallery-item">
+          <div class="gallery-image">
             <img
-              src="assets/images/custom-art-outfit-400x414.jpg"
-              srcset="
-                assets/images/custom-art-outfit-400x414.jpg    400w,
-                assets/images/custom-art-outfit-667x691.jpg    667w,
-                assets/images/custom-art-outfit-1159x1200.jpg 1159w
-              "
-              sizes="(max-width: 600px) 90vw, 350px"
-              width="400"
-              height="414"
-              alt="Illustrated outfit featuring a white blouse and denim dress"
+              src="assets/images/anime-style-Yor.jpg"
+              width="1200"
+              height="1599"
+              alt="Burgundy cable-knit sweater outfit with a black pleated skirt, matching leg warmers and teddy bear bag"
               loading="lazy"
             />
+          </div>
 
-            <h3>Art-Inspired Outfit</h3>
+          <figcaption>
+            Burgundy knit sweater paired with a black pleated skirt, matching
+            leg warmers and a teddy bear bag.
+            <a
+              href="https://www.pinterest.com/pin/1079175129497847954/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Image source: Pinterest
+            </a>
+          </figcaption>
+        </figure>
 
-            <p>
-              Explore clothing designs inspired by artistic illustrations and
-              creative styles.
-            </p>
+        <!-- OUTFIT 2 -->
+        <figure class="gallery-item">
+          <div class="gallery-image">
+            <img
+              src="assets/images/cute-design-planner.jpg"
+              width="1024"
+              height="1536"
+              alt="Cream knitted sweater layered with a red dress, white boots and teddy bear handbag"
+              loading="lazy"
+            />
+          </div>
 
-            <p>
-              Customization options: colors, artwork, and personal design
-              details.
-            </p>
-          </article>
+          <figcaption>
+            Cream knit sweater styled with a red dress, white knee-high boots
+            and matching accessories.
+            <a
+              href="https://www.pinterest.com/pin/1152640098410698536/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Image source: Pinterest
+            </a>
+          </figcaption>
+        </figure>
 
-          <article>
+        <!-- OUTFIT 3 -->
+        <figure class="gallery-item">
+          <div class="gallery-image">
             <img
               src="assets/images/real-design-309x414.jpg"
-              srcset="
-                assets/images/real-design-309x414.jpg    309w,
-                assets/images/real-design-515x691.jpg    515w,
-                assets/images/real-design-1159x1555.jpg 1159w
-              "
-              sizes="(max-width: 600px) 90vw, 350px"
               width="309"
               height="414"
-              alt="Creative clothing design example"
+              alt="Denim pinafore dress layered over a white blouse"
               loading="lazy"
             />
+          </div>
 
-            <h3>Creative Fashion</h3>
+          <figcaption>
+            Casual denim pinafore dress layered with a white blouse.
+          </figcaption>
+        </figure>
 
-            <p>
-              Find inspiration for clothing that combines personal style with
-              original artwork.
-            </p>
+        <!-- OUTFIT 4 -->
+        <figure class="gallery-item">
+          <div class="gallery-image">
+            <img
+              src="assets/images/anime-style-Kagome.jpg"
+              width="640"
+              height="618"
+              alt="White fitted top paired with a green pleated skirt and simple accessories"
+              loading="lazy"
+            />
+          </div>
 
-            <p>Customization options: patterns, graphics, and color choices.</p>
-          </article>
-        </div>
-      </section>
+          <figcaption>
+            Minimal white top paired with a green skirt and classic accessories.
+          </figcaption>
+        </figure>
 
-      <!-- PRODUCT FILTER INFORMATION -->
-      <section aria-labelledby="filters-heading">
-        <h2 id="filters-heading">Find the Right Clothing</h2>
+        <!-- OUTFIT 5 -->
+        <figure class="gallery-item">
+          <div class="gallery-image">
+            <img
+              src="assets/images/custom-art-outfit-1159x1200.jpg"
+              width="1159"
+              height="1200"
+              alt="Blue denim skirt outfit with a white blouse and white bow"
+              loading="lazy"
+            />
+          </div>
 
-        <p>
-          When browsing products, consider these options before making a
-          selection:
-        </p>
-
-        <ul>
-          <li>Clothing size</li>
-          <li>Waist and body measurements</li>
-          <li>Available colors</li>
-          <li>Design and artwork options</li>
-          <li>Product price</li>
-        </ul>
-      </section>
-
-      <!-- PRODUCT COMPARISON -->
-      <section aria-labelledby="comparison-heading">
-        <h2 id="comparison-heading">Compare Clothing Options</h2>
-
-        <p>
-          Different clothing items offer different customization possibilities.
-        </p>
-
-        <div class="table-wrapper">
-          <table>
-            <caption>
-              Clothing customization comparison
-            </caption>
-
-            <thead>
-              <tr>
-                <th scope="col">Clothing</th>
-                <th scope="col">Design Options</th>
-                <th scope="col">Things to Consider</th>
-              </tr>
-            </thead>
-
-            <tbody>
-              <tr>
-                <td>T-shirts</td>
-                <td>Graphics, text, and colors</td>
-                <td>Fit and size</td>
-              </tr>
-
-              <tr>
-                <td>Hoodies</td>
-                <td>Artwork, lettering, and colors</td>
-                <td>Size and material</td>
-              </tr>
-
-              <tr>
-                <td>Dresses</td>
-                <td>Patterns, colors, and artwork</td>
-                <td>Measurements and style</td>
-              </tr>
-
-              <tr>
-                <td>Skirts</td>
-                <td>Patterns and color choices</td>
-                <td>Waist measurements and length</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <p>
-          Final pricing depends on the clothing item and customization choices.
-          The total should be shown before an order is placed.
-        </p>
-      </section>
-
-      <!-- FEATURED ITEMS -->
-      <section aria-labelledby="featured-heading">
-        <h2 id="featured-heading">Need Design Inspiration?</h2>
-
-        <p>
-          Explore our design examples or visit the custom design page to learn
-          how to personalize your own clothing.
-        </p>
-
-        <p>
-          <a href="custom.html">Explore Custom Designs</a>
-        </p>
-      </section>
+          <figcaption>
+            Denim skirt styled with a white blouse and a statement bow.
+          </figcaption>
+        </figure>
+      </div>
     </main>
 
     <!-- FOOTER -->
-    <footer role="contentinfo" aria-label="Site footer">
+    <footer>
       <p>LaLaLa's Designer Clothing</p>
 
       <p>
@@ -221,16 +156,20 @@
         </a>
       </p>
 
-      <p><a href="assets/wireframes/home-wireframe.png">Home Wireframe</a></p>
       <p>
-        <a href="assets/wireframes/collections-wireframe.png"
-          >Collections Wireframe</a
-        >
+        <a href="assets/wireframes/home-wireframe.png"> Home Wireframe </a>
       </p>
+
       <p>
-        <a href="assets/wireframes/custom-wireframe.png"
-          >Custom Designs Wireframe</a
-        >
+        <a href="assets/wireframes/collections-wireframe.png">
+          Collections Wireframe
+        </a>
+      </p>
+
+      <p>
+        <a href="assets/wireframes/custom-wireframe.png">
+          Custom Designs Wireframe
+        </a>
       </p>
     </footer>
   </body>

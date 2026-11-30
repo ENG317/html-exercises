@@ -1,0 +1,219 @@
+/* =========================================
+   LALALA'S DESIGNER CLOTHING
+   COLLECTIONS GALLERY
+   ========================================= */
+
+/* 1. FONTS AND COLORS */
+
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Raleway:wght@400;500;600;700&display=swap");
+
+:root {
+  --backgroundColor: #faf6f0;
+  --foregroundColor: #252128;
+  --primaryColor: #5c263b;
+  --secondaryColor: #315847;
+  --whiteColor: #ffffff;
+}
+
+/* 2. GENERAL STYLES */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--backgroundColor);
+  color: var(--foregroundColor);
+  font-family: "Raleway", Arial, sans-serif;
+  line-height: 1.6;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: var(--primaryColor);
+}
+
+a:hover {
+  color: var(--secondaryColor);
+}
+
+/* 3. ACCESSIBILITY */
+
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  padding: 10px;
+  background-color: var(--whiteColor);
+  z-index: 10;
+}
+
+.skip-link:focus {
+  left: 10px;
+}
+
+/* 4. HEADER AND NAVIGATION */
+
+header {
+  padding: 20px;
+  background-color: var(--whiteColor);
+  text-align: center;
+  border-bottom: 1px solid #d2a4b3;
+}
+
+header h1 {
+  margin: 0 0 15px;
+  color: var(--primaryColor);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(1.7rem, 4vw, 2.5rem);
+}
+
+nav ul {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a[aria-current="page"] {
+  border-bottom: 2px solid var(--primaryColor);
+}
+
+/* 5. MAIN PAGE */
+
+main {
+  display: block;
+  width: 92%;
+  max-width: 1200px;
+  margin: 35px auto;
+
+  /* Reset the old style-guide grid */
+  grid-template-columns: none;
+  grid-template-areas: none;
+}
+
+main h2 {
+  margin-bottom: 30px;
+  color: var(--primaryColor);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 2rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* 6. IMAGE GALLERY */
+
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 25px;
+  align-items: start;
+}
+
+.gallery-item {
+  min-width: 0;
+  margin: 0;
+}
+
+.gallery-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 100%;
+  aspect-ratio: 3 / 4;
+
+  overflow: hidden;
+  background-color: var(--whiteColor);
+}
+
+.gallery-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.gallery-item figcaption {
+  padding: 10px 2px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.gallery-item figcaption a {
+  display: block;
+  margin-top: 5px;
+  font-size: 0.8rem;
+}
+
+/* 7. FOOTER */
+
+footer {
+  padding: 25px 15px;
+  background-color: var(--foregroundColor);
+  color: var(--whiteColor);
+  text-align: center;
+}
+
+footer p {
+  margin: 8px 0;
+}
+
+footer a {
+  color: #e8cb83;
+}
+
+footer a:hover {
+  color: var(--whiteColor);
+}
+
+/* 8. TABLET LAYOUT */
+
+@media (min-width: 650px) {
+  nav ul {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+  }
+}
+
+/* 9. DESKTOP LAYOUT */
+
+@media (min-width: 950px) {
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+  }
+
+  header h1 {
+    margin: 0;
+  }
+
+  nav ul {
+    justify-content: flex-end;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+  }
+}
