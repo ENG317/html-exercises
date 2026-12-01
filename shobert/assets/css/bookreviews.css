@@ -196,6 +196,7 @@ a.secondary:hover {
   border: 0;
   padding: 0;
   top: 0;
+  z-index: 100;
 }
 
 .skip-link {
@@ -244,11 +245,16 @@ a.secondary:hover {
 .bookreviews {
   background-color: var(--accentShade2);
   text-align: center;
+  width: auto;
 }
 
 .bookreviewstext {
   margin: 20px;
   text-align: center;
+}
+
+img {
+  border: 3px solid var(--primaryShade3);
 }
 
 /* Favorites section */
@@ -423,4 +429,87 @@ a.secondary:hover {
   bottom: 0;
   height: 50px;
   background-color: var(--primaryShade2);
+}
+
+/* Media Queries */
+
+/* Medium Screens */
+@media (max-width: 810px) {
+
+  .top-grid {
+    position: sticky;
+  }
+
+  .content {
+    margin-top: 0px;
+  }
+
+  .nav ul {
+    flex-wrap: wrap;
+  }
+
+  .nav li a {
+    margin: 0 5px;
+    padding: 6px 12px;
+  }
+
+  .favoritesgrid,
+  .fivestarsgrid,
+  .nextgrid {
+    grid-template-columns: 1fr;
+  }
+
+  .favoritesgrid>*,
+  .fivestarsgrid>*,
+  .nextgrid>* {
+    grid-column: 1 / -1;
+    grid-row: auto;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .caraval,
+  .addicted,
+  .corrupt,
+  .agggtm,
+  .daisyjones,
+  .tog,
+  .carousel,
+  .siren,
+  .quicksilver {
+    margin: 12px 20px;
+  }
+}
+
+/* Small Screens */
+@media (max-width: 480px) {
+
+  .top-grid {
+    position: static;
+  }
+
+  .content {
+    margin-top: 0;
+  }
+
+  .caraval,
+  .addicted,
+  .corrupt,
+  .agggtm,
+  .daisyjones,
+  .tog,
+  .carousel,
+  .siren,
+  .quicksilver {
+    margin: 10px 15px;
+    padding: 15px;
+  }
+
+  .footer {
+    height: auto;
+    text-align: center;
+  }
 }

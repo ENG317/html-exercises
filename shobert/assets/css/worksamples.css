@@ -245,6 +245,7 @@ a.secondary:hover {
 .worksamples {
   background-color: var(--accentShade2);
   text-align: center;
+  width: auto;
 }
 
 .worksamplestext {
@@ -568,4 +569,82 @@ a.secondary:hover {
   bottom: 0;
   height: 50px;
   background-color: var(--primaryShade2);
+}
+
+/* Media Queries */
+
+/* Medium Screens */
+@media (max-width: 810px) {
+
+  .top-grid {
+    position: sticky;
+  }
+
+  .content {
+    margin-top: 0px;
+  }
+
+  .nav ul {
+    flex-wrap: wrap;
+  }
+
+  .nav li a {
+    margin: 0 5px;
+    padding: 6px 12px;
+  }
+
+  .twogrids {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .marketing,
+  .writing {
+    grid-column: 1 / -1;
+    grid-row: 1 / 2;
+    padding: 20px 40px;
+    font-size: x-large;
+  }
+
+  .link1,
+  .link2,
+  .link3,
+  .link4,
+  .link5,
+  .link6,
+  .link7,
+  .link8 {
+    margin: 12px 20px;
+    min-height: 140px;
+  }
+}
+
+/* Small Screens */
+@media (max-width: 480px) {
+
+  .top-grid {
+    position: static;
+  }
+
+  .content {
+    margin-top: 0;
+  }
+
+  .link1,
+  .link2,
+  .link3,
+  .link4,
+  .link5,
+  .link6,
+  .link7,
+  .link8 {
+    margin: 10px 15px;
+    min-height: 120px;
+    padding: 12px;
+  }
+
+  .footer {
+    height: auto;
+    text-align: center;
+  }
 }

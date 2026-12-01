@@ -195,6 +195,7 @@ a.secondary:hover {
   border: 0;
   padding: 0;
   top: 0;
+  z-index: 100;
 }
 
 .skip-link {
@@ -245,6 +246,7 @@ a.secondary:hover {
 .resume {
   background-color: var(--accentShade2);
   text-align: center;
+  width: auto;
 }
 
 /* Title formatting */
@@ -545,4 +547,113 @@ a.secondary:hover {
   bottom: 0;
   height: 50px;
   background-color: var(--primaryShade2);
+}
+
+/* Media Queries */
+
+/* Medium Screens */
+@media (max-width: 810px) {
+
+  .top-grid {
+    position: static;
+  }
+
+  .content {
+    margin-top: 0px;
+  }
+
+  .nav ul {
+    flex-wrap: wrap;
+  }
+
+  .nav li a {
+    margin: 0 5px;
+    padding: 6px 12px;
+  }
+
+  .education,
+  .workexperience,
+  .otherexperience,
+  .skills {
+    grid-template-columns: 1fr;
+    margin: 15px;
+  }
+
+  .education>*,
+  .workexperience>*,
+  .otherexperience>*,
+  .skills>* {
+    grid-column: 1 / -1;
+    grid-row: auto;
+  }
+
+  .subheadings {
+    justify-self: center;
+    padding: 20px 40px;
+    font-size: x-large;
+  }
+
+  .date1,
+  .date2,
+  .date3,
+  .date4,
+  .date5,
+  .date6,
+  .date7,
+  .date8,
+  .date9 {
+    text-align: left;
+    margin-top: -10px;
+    margin-bottom: 10px;
+  }
+
+  .place1,
+  .place2 {
+    justify-self: center;
+    padding: 15px 30px;
+  }
+
+  .skills::before {
+    grid-column: 1 / -1;
+    grid-row: 2 / 5;
+  }
+
+  .column1 {
+    grid-row: 2 / 3;
+    margin: 15px 20px 0 20px;
+  }
+
+  .column2 {
+    grid-row: 3 / 4;
+    margin: 0 20px;
+  }
+
+  .column3 {
+    grid-row: 4 / 5;
+    margin: 0 20px 15px 20px;
+  }
+}
+
+/* Small Screens */
+@media (max-width: 480px) {
+
+  .top-grid {
+    position: static;
+  }
+
+  .content {
+    margin-top: 0;
+  }
+
+  .courses,
+  .place1,
+  .place2 {
+    padding: 15px 20px;
+    margin: 10px 0;
+  }
+
+  .footer {
+    height: auto;
+    text-align: center;
+  }
 }
