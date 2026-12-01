@@ -106,10 +106,6 @@
     padding-left: 22px;
   }
 
-  li {
-    margin-bottom: 8px;
-  }
-
   li > ul {
     margin-top: 8px;
     margin-bottom: 8px;
@@ -370,7 +366,6 @@ nav a[aria-current="page"] {
   height: 8px;
   border-radius: 50%;
   display: inline-block;
-  flex-shrink: 0;
 }
 
 .key-dot.orange {
