@@ -91,6 +91,32 @@ nav a:hover {
   text-decoration: underline;
 }
 
+section[aria-labelledby="welcome"] {
+  background-color: #f1dc1b;
+  border: 8px double #000000;
+  max-width: 850px;
+  margin: 0 auto 20px auto;
+  padding: 25px;
+  box-sizing: border-box;
+  line-height: 1.6;
+}
+
+section[aria-labelledby="welcome"] h2 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  border-bottom: 3px solid #000000;
+  padding-bottom: 5px;
+  letter-spacing: 1px;
+}
+
+section[aria-labelledby="about"] {
+  margin-top: 25px;
+}
+
+section[aria-labelledby="about"] p:last-child {
+  margin-bottom: 0;
+}
+
 main#call-to-action-cards {
   max-width: 890px;
   margin: 0 auto;
@@ -100,7 +126,7 @@ main#call-to-action-cards {
 }
 
 section {
-  background-color: #f7f3e8;
+  background-color: #f0ddab;
   border: 2px solid #000000;
   padding: 20px;
 }
