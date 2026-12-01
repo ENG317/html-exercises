@@ -283,6 +283,126 @@ nav a[aria-current="page"] {
   color: #ecebe6;
 }
 
+/* ================================================================== */
+/* suki interactive/appearance code */
+/* ================================================================== */
+
+/* Inner SVG size */
+.suki-star {
+  display: block;
+  align-self: center;
+  margin: auto;
+  width: 500px;
+  height: 500px;
+}
+/* 6 Mood Colours */
+.suki-wrapper.green {
+  color: #8fcd7a;
+  filter: drop-shadow(0 0 28px #8ab17d);
+}
+
+.suki-wrapper.orange {
+  color: #f4a261;
+  filter: drop-shadow(0 0 28px #f4a261);
+}
+
+.suki-wrapper.yellow {
+  color: #e9c46a;
+  filter: drop-shadow(0 0 28px #e9c46a);
+}
+
+.suki-wrapper.blue {
+  color: #7ea8be;
+  filter: drop-shadow(0 0 28px #7ea8be);
+}
+
+.suki-wrapper.pink {
+  color: #e5989b;
+  filter: drop-shadow(0 0 28px #e5989b);
+}
+
+.suki-wrapper.purple {
+  color: #b594b6;
+  filter: drop-shadow(0 0 28px #b594b6);
+}
+/* key placement */
+.suki-key {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background-color: #16171a;
+  border: 1px solid #2e3138;
+  border-radius: 8px;
+  padding: 8px 10px;
+  text-align: left;
+  font-size: 20px;
+  line-height: 1.3;
+  color: #a6a59e;
+  box-shadow: 0 0 15px rgba(158, 197, 171, 0.1);
+}
+
+.suki-key-title {
+  font-size: 25px;
+  font-weight: 600;
+  color: #ecebe6;
+  margin-bottom: 5px;
+}
+
+.suki-key ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.suki-key li {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 4px;
+}
+
+.suki-key li:last-child {
+  margin-bottom: 0;
+}
+
+.key-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.key-dot.orange {
+  background-color: #f4a261;
+  box-shadow: 0 0 6px #f4a261;
+}
+
+.key-dot.yellow {
+  background-color: #e9c46a;
+  box-shadow: 0 0 6px #e9c46a;
+}
+
+.key-dot.green {
+  background-color: #8fcd7a;
+  box-shadow: 0 0 6px #8fcd7a;
+}
+
+.key-dot.blue {
+  background-color: #7ea8be;
+  box-shadow: 0 0 6px #7ea8be;
+}
+
+.key-dot.pink {
+  background-color: #e5989b;
+  box-shadow: 0 0 6px #e5989b;
+}
+
+.key-dot.purple {
+  background-color: #b594b6;
+  box-shadow: 0 0 6px #b594b6;
+}
+
 /* footer */
 footer {
   max-width: 700px;
@@ -292,17 +412,4 @@ footer {
   text-align: center;
   font-size: 14px;
   color: #a6a59e;
-
-
-  /* Suki's emotions */
-  --orange: #f4a261;
-  --yellow: #e9c46a;
-  --green: #8ab17d;
-  --blue: #7ea8be;
-  --pink: #e5989b;
-  --purple: #b594b6;
-
-  /* Active default state */
-  --current: var(--green);
-  --pulse-duration: 5s;
-  }
+}
