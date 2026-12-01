@@ -72,7 +72,8 @@ body {
 
 h1,
 h2,
-h3 {
+h3,
+h4 {
   font-family: var(--headingFontFamily);
 }
 
@@ -236,13 +237,312 @@ a.secondary:hover {
 }
 
 .content {
-  margin-top: 150px;
+  margin-top: 121px;
+}
+
+/* Intro section */
+
+.resume {
+  background-color: var(--accentShade2);
+  text-align: center;
+}
+
+/* Title formatting */
+
+.subheadings {
+  grid-column: 1 / 2;
+  grid-row: 1 / 3;
+  justify-self: center;
+  align-self: center;
+  border: 3px dashed var(--primaryShade4);
+  background-color: var(--primaryShade1);
+  border-radius: 50%;
+  padding: 30px 60px;
+  text-align: center;
+  margin: 20px;
+  font-size: xx-large;
+}
+
+/* Education Grid */
+
+.education {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  grid-template-rows: auto;
+  margin: 20px;
+}
+
+.jobtitle1 {
+  text-align: left;
+  grid-column: 2 / 3;
+  grid-row: 1 / 2;
+  margin: 20px;
+}
+
+.date1 {
+  text-align: right;
+  grid-column: 3 / 4;
+  grid-row: 1 / 2;
+  margin: 20px;
+}
+
+.degree {
+  text-align: left;
+  grid-column: 2 / 4;
+  grid-row: 2 / 3;
+}
+
+.courses {
+  grid-column: 2 / 4;
+  grid-row: 3 / 4;
+  justify-self: center;
+  align-self: center;
+  border: 3px dashed var(--primaryShade4);
+  border-radius: 8px;
+  padding: 25px 50px;
+  text-align: center;
+  margin: 20px;
+}
+
+/* Work Experience Grid */
+
+.workexperience {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  grid-template-rows: auto;
+  margin: 20px;
+}
+
+.place1 {
+  grid-column: 2 / 4;
+  grid-row: 1 / 2;
+  justify-self: left;
+  align-self: left;
+  border: 3px dashed var(--primaryShade4);
+  border-radius: 8px;
+  padding: 20px 45px;
+  text-align: center;
+  margin: 20px;
+  font-size: 22px;
+}
+
+.jobtitle2 {
+  grid-column: 2 / 3;
+  grid-row: 2 / 3;
+  text-align: left;
+  margin: 20px;
+}
+
+.date2 {
+  text-align: right;
+  grid-column: 3 / 4;
+  grid-row: 2 / 3;
+  margin: 20px;
+}
+
+.jobtitle3 {
+  grid-column: 2 / 3;
+  grid-row: 3 / 4;
+  text-align: left;
+  margin: 20px;
+}
+
+.date3 {
+  text-align: right;
+  grid-column: 3 / 4;
+  grid-row: 3 / 4;
+  margin: 20px;
+}
+
+.description1 {
+  text-align: left;
+  grid-column: 2 / 4;
+  grid-row: 4 / 5;
+}
+
+.place2 {
+  grid-column: 2 / 4;
+  grid-row: 5 / 6;
+  justify-self: left;
+  align-self: left;
+  border: 3px dashed var(--primaryShade4);
+  border-radius: 8px;
+  padding: 20px 45px;
+  text-align: center;
+  margin: 20px;
+  font-size: 22px;
+}
+
+.jobtitle4 {
+  grid-column: 2 / 3;
+  grid-row: 6 / 7;
+  text-align: left;
+  margin: 20px;
+}
+
+.date4 {
+  text-align: right;
+  grid-column: 3 / 4;
+  grid-row: 6 / 7;
+  margin: 20px;
+}
+
+.description2 {
+  text-align: left;
+  grid-column: 2 / 4;
+  grid-row: 7 / 8;
+}
+
+.jobtitle5 {
+  grid-column: 2 / 3;
+  grid-row: 8 / 9;
+  text-align: left;
+  margin: 20px;
+}
+
+.date5 {
+  text-align: right;
+  grid-column: 3 / 4;
+  grid-row: 8 / 9;
+  margin: 20px;
+}
+
+.description3 {
+  text-align: left;
+  grid-column: 2 / 4;
+  grid-row: 9 / 10;
+}
+
+/* Other Experience Grid */
+
+.otherexperience {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  grid-template-rows: auto;
+  margin: 20px;
+}
+
+.jobtitle6 {
+  grid-column: 2 / 3;
+  grid-row: 1 / 2;
+  text-align: left;
+  margin: 20px;
+}
+
+.date6 {
+  grid-column: 3 / 4;
+  grid-row: 1 / 2;
+  text-align: right;
+  margin: 20px;
+}
+
+.description4 {
+  grid-column: 2 / 4;
+  grid-row: 2 / 3;
+  text-align: left;
+}
+
+.jobtitle7 {
+  grid-column: 2 / 3;
+  grid-row: 3 / 4;
+  text-align: left;
+  margin: 20px;
+}
+
+.date7 {
+  grid-column: 3 / 4;
+  grid-row: 3 / 4;
+  text-align: right;
+  margin: 20px;
+}
+
+.description5 {
+  grid-column: 2 / 4;
+  grid-row: 4 / 5;
+  text-align: left;
+}
+
+.jobtitle8 {
+  grid-column: 2 / 3;
+  grid-row: 5 / 6;
+  text-align: left;
+  margin: 20px;
+}
+
+.date8 {
+  grid-column: 3 / 4;
+  grid-row: 5 / 6;
+  text-align: right;
+  margin: 20px;
+}
+
+.description6 {
+  grid-column: 2 / 4;
+  grid-row: 6 / 7;
+  text-align: left;
+}
+
+.jobtitle9 {
+  grid-column: 2 / 3;
+  grid-row: 7 / 8;
+  text-align: left;
+  margin: 20px;
+}
+
+.date9 {
+  grid-column: 3 / 4;
+  grid-row: 7 / 8;
+  text-align: right;
+  margin: 20px;
+}
+
+.description7 {
+  grid-column: 2 / 4;
+  grid-row: 8 / 9;
+  text-align: left;
+}
+
+/* Skills */
+
+.skills {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: auto;
+  margin: 20px;
+}
+
+.skills::before {
+  content: "";
+  grid-column: 2 / 5;
+  grid-row: 1 / 3;
+  border: 3px dashed var(--primaryShade4);
+  border-radius: 8px;
+}
+
+.column1 {
+  grid-column: 2 / 3;
+  grid-row: 1 / 3;
+  text-align: left;
+  margin: 20px;
+}
+
+.column2 {
+  grid-column: 3 / 4;
+  grid-row: 1 / 3;
+  text-align: left;
+  margin: 20px;
+}
+
+.column3 {
+  grid-column: 4 / 5;
+  grid-row: 1 / 3;
+  text-align: left;
+  margin: 20px;
 }
 
 .footer {
   padding: 20px;
   bottom: 0;
-  width: 100%;
   height: 50px;
   background-color: var(--primaryShade2);
 }
