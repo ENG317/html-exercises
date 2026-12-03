@@ -204,6 +204,7 @@ a.secondary:hover {
   grid-row: 1 / 2;
   font-size: 0.5rem;
   width: 100%;
+  color: var(--primaryShade2);
 }
 
 .title {
@@ -425,10 +426,28 @@ img {
 /* Footer */
 
 .footer {
-  padding: 20px;
+  display: grid;
+  grid-template-columns: auto;
+  grid-template-rows: auto;
+  padding-bottom: 20px;
   bottom: 0;
   height: 50px;
   background-color: var(--primaryShade2);
+}
+
+.footerwords {
+  grid-column: 1 / 2;
+  grid-row: 1 / 2;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.footerlinks {
+  grid-column: 1 / 2;
+  grid-row: 2 / 3;
+  background-color: var(--primaryShade2);
+  font-size: xx-small;
+  text-decoration: none;
 }
 
 /* Media Queries */

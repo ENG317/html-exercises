@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Meet Suki — Your Companion</title>
     <link rel="stylesheet" href="css/style.css" />
+    <script src="script.js" defer></script>
   </head>
   <body>
     <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -23,7 +24,7 @@
       </ul>
     </nav>
 
-    <main id="main-content" role="main">
+    <main id="main-content" role="main" class="suki-page">
       <header aria-labelledby="intro-heading">
         <h1 id="intro-heading">Say hi, Suki</h1>
         <p>
@@ -32,8 +33,46 @@
         </p>
       </header>
 
-      <!-- colour key -->
       <div class="suki-stage" aria-label="Interactive Suki Companion">
+        <!-- Suki SVG -->
+        <div
+          id="suki-wrapper"
+          class="suki-wrapper green pulse"
+          role="button"
+          tabindex="0"
+          aria-label="Glowing Suki"
+        >
+          <svg
+            class="suki-star"
+            viewBox="0 0 100 100"
+            width="500"
+            height="500"
+            aria-hidden="true"
+          >
+            <!-- body, rounded -->
+            <polygon
+              points="50,6 63,34 94,38 71,60 77,91 50,76 23,91 29,60 6,38 37,34"
+              fill="currentColor"
+              stroke="currentColor"
+              stroke-width="6"
+              stroke-linejoin="round"
+            />
+            <!-- eyes -->
+            <circle cx="41" cy="49" r="3.2" fill="#16171a" />
+            <circle cx="59" cy="49" r="3.2" fill="#16171a" />
+
+            <!-- mouth -->
+            <path
+              d="M 45 56 Q 50 61 55 56"
+              fill="none"
+              stroke="#16171a"
+              stroke-width="2.5"
+              stroke-linecap="round"
+            />
+          </svg>
+        </div>
+
+        <!-- colour key -->
         <aside class="suki-key" aria-label="Suki colour mood key">
           <p class="suki-key-title">Mood Key</p>
           <ul>
@@ -47,52 +86,20 @@
         </aside>
       </div>
     </main>
-    <div>
-      <!-- svg info -->
-      <div id="suki-wrapper" class="suki-wrapper green pulse" role="button"
-      tabindex="0" aria-label="Glowing Suki">
-      <svg
-        class="suki-star"
-        viewBox="0 0 100 100"
-        width="500"
-        height="500"
-        aria-hidden="true"
-      >
-        <!-- body, rounded -->
-        <polygon
-          points="50,6 63,34 94,38 71,60 77,91 50,76 23,91 29,60 6,38 37,34"
-          fill="currentColor"
-          stroke="currentColor"
-          stroke-width="6"
-          stroke-linejoin="round"
-        />
-        <!-- eyes -->
-        <circle cx="41" cy="49" r="3.2" fill="#16171a" />
-        <circle cx="59" cy="49" r="3.2" fill="#16171a" />
 
-        <!-- mouth -->
-        <path
-          d="M 45 56 Q 50 61 55 56"
-          fill="none"
-          stroke="#16171a"
-          stroke-width="2.5"
-          stroke-linecap="round"
-        />
-      </svg>
-    </div>
-    <div>
-      <footer>
-        <p>
-          Made by Deni · Inspired by
-          <a
-            href="https://hesjustalittleguy.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-            >STARBOY</a
-          >
-          · <a href="#main-content">Back to top</a>
-        </p>
-      </footer>
-    </div>
+    <footer>
+      <p>
+        Made by Deni · Inspired by
+        <a
+          href="https://hesjustalittleguy.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          >STARBOY</a
+        >
+        · <a href="#main-content">Back to top</a> ·
+        <a href="assets/priority/priority-guide.pdf">Priority Guide</a> ·
+        <a href="assets/priority/wireframes.pdf">Wireframes</a>
+      </p>
+    </footer>
   </body>
 </html>
