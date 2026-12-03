@@ -243,6 +243,10 @@ main.suki-page > header {
   display: flex;
   justify-content: center;
   align-items: center;
+  cursor: pointer;
+  transition:
+    color 2.5s ease,
+    filter 2.5s ease;
 }
 
 .suki-key {
@@ -251,7 +255,6 @@ main.suki-page > header {
   max-width: 320px;
   margin: 0 auto;
 }
-
 
 /* ================================================================== */
 /* suki interactive/appearance code */
