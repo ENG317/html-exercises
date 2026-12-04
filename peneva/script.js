@@ -7,6 +7,7 @@ let holdTimer;
 let pinkTimer;
 let calmTimer;
 let lonelyTimer;
+let releasePauseTimer;
 let canReact = true;
 
 // shift Suki's colour class
@@ -38,6 +39,8 @@ resetLonelyTimer();
 suki.addEventListener("mousedown", function () {
   resetLonelyTimer();
   clearTimeout(calmTimer);
+  clearTimeout(releasePauseTimer);
+  canReact = true;
 
   holdTimer = setTimeout(function () {
     changeMood("orange");
@@ -54,6 +57,13 @@ suki.addEventListener("mouseup", function () {
   clearTimeout(pinkTimer);
   scheduleCalm();
   resetLonelyTimer();
+
+  // pause mousemove reactions for 4 secs to prevent resets
+  canReact = false;
+  clearTimeout(releasePauseTimer);
+  releasePauseTimer = setTimeout(function () {
+    canReact = true;
+  }, 4000);
 });
 
 // react to cursor speed
