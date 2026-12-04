@@ -8,13 +8,19 @@
 @import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Raleway:wght@400;500;600;700&display=swap");
 
 :root {
-  --backgroundColor: #faf6f0;
-  --foregroundColor: #252128;
-  --primaryColor: #5c263b;
-  --secondaryColor: #315847;
-  --whiteColor: #ffffff;
-}
+  --backgroundColor: #f3faff;
+  --foregroundColor: #13283d;
 
+  --primaryColor: #064f75;
+  --secondaryColor: #963f21;
+
+  --accentColor: #b9f2e4;
+  --whiteColor: #ffffff;
+  --grayColor: #62788c;
+
+  --headingFont: "Exo 2", Arial, sans-serif;
+  --bodyFont: "Poppins", Arial, sans-serif;
+}
 /* 2. GENERAL STYLES */
 
 * {
@@ -162,22 +168,22 @@ main h2 {
 /* 7. FOOTER */
 
 footer {
-  padding: 25px 15px;
   background-color: var(--foregroundColor);
   color: var(--whiteColor);
+  padding: 25px 15px;
   text-align: center;
 }
 
-footer p {
-  margin: 8px 0;
-}
-
 footer a {
-  color: #e8cb83;
+  color: var(--accentColor);
 }
 
 footer a:hover {
   color: var(--whiteColor);
+}
+
+footer p {
+  margin: 8px 0;
 }
 
 /* 8. TABLET LAYOUT */
