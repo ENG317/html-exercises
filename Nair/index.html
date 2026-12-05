@@ -1,39 +1,63 @@
 <!doctype html>
-
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>LaLaLa's Designer Clothing</title>
+
+    <meta
+      name="description"
+      content="Discover customizable clothing and create designs that match your personal style."
+    />
+
+    <title>LaLaLa's Designer Clothing | Home</title>
+
+    <link rel="stylesheet" href="css/sg-nair-modern-tech.css" />
   </head>
 
-  <body>
-    <a href="#main-content">Skip to main content</a>
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="assets/images/custom-art-outfit-400x414.jpg"
+  />
 
+  <body>
+    <!-- SKIP LINK -->
+    <a class="skip-link" href="#main-content"> Skip to main content </a>
+
+    <!-- HEADER -->
     <header role="banner" aria-label="Site header">
       <h1 id="page-title">LaLaLa's Designer Clothing</h1>
 
-      <nav aria-label="Main Navigation">
+      <nav aria-label="Main navigation">
         <ul>
-          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html" aria-current="page">Home</a></li>
           <li><a href="collections.html">Collections</a></li>
           <li><a href="custom.html">Custom Designs</a></li>
+          <li><a href="shipping.html">Shipping</a></li>
           <li><a href="about.html">About</a></li>
-          <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
     </header>
 
+    <!-- MAIN CONTENT -->
     <main id="main-content" role="main" aria-labelledby="page-title">
-      <section aria-labelledby="featured-clothing-heading">
-        <h2 id="featured-clothing-heading">Create. Customize. Captivate!</h2>
+      <!-- HERO BANNER -->
+      <section aria-labelledby="hero-heading">
+        <h2 id="hero-heading">Create. Customize. Captivate!</h2>
 
         <p>
-          Bring your ideas to life through clothing designed around your
-          personal style. Explore unique looks, experiment with colors and
-          designs, and create apparel that feels like you.
+          Welcome to LaLaLa's Designer Clothing! Find clothing that matches your
+          personality and express yourself through unique designs.
         </p>
 
+        <p>
+          Browse our clothing options, explore different colors and patterns,
+          and create something that feels like you.
+        </p>
+
+        <p>
+          <a class="button" href="collections.html"> Explore Collections </a>
+        </p>
         <!-- LINDGREN:
           If you will be using captions consistently, I highly recommend changing these divs to the <figure> element.
 
@@ -67,75 +91,167 @@
           </p>
         </div>
 
-        <div>
-          <img
-            src="assets/images/real-design-309x414.jpg"
-            srcset="
-              assets/images/real-design-309x414.jpg    309w,
-              assets/images/real-design-515x691.jpg    515w,
-              assets/images/real-design-1159x1555.jpg 1159w
-            "
-            sizes="(max-width: 600px) 309px,
-                   (max-width: 1000px) 515px,
-                   1159px"
-            width="309"
-            height="414"
-            alt="Outfit design inspired by art"
-          />
+        <div class="featured-images">
+          <figure>
+            <img
+              src="assets/images/custom-art-outfit-400x414.jpg"
+              srcset="
+                assets/images/custom-art-outfit-400x414.jpg    400w,
+                assets/images/custom-art-outfit-667x691.jpg    667w,
+                assets/images/custom-art-outfit-1159x1200.jpg 1159w
+              "
+              sizes="(max-width: 600px) 90vw, 400px"
+              width="400"
+              height="414"
+              alt="Character wearing a white blouse and denim dress"
+            />
 
-          <p>
-            Image Source:
-            <a
-              href="https://www.pinterest.com/pin/879750108437657968/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Pinterest
-            </a>
-          </p>
+            <figcaption>
+              Art-inspired clothing.
+              <a
+                href="https://www.instagram.com/whathey20257/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Image source
+              </a>
+            </figcaption>
+          </figure>
+
+          <figure>
+            <img
+              src="assets/images/real-design-309x414.jpg"
+              srcset="
+                assets/images/real-design-309x414.jpg    309w,
+                assets/images/real-design-515x691.jpg    515w,
+                assets/images/real-design-1159x1555.jpg 1159w
+              "
+              sizes="(max-width: 600px) 90vw, 400px"
+              width="309"
+              height="414"
+              alt="Creative outfit design inspired by artwork"
+            />
+
+            <figcaption>
+              Clothing design inspiration.
+              <a
+                href="https://www.pinterest.com/pin/879750108437657968/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Image source
+              </a>
+            </figcaption>
+          </figure>
         </div>
       </section>
 
-      <section aria-labelledby="featured-products-heading">
-        <h2 id="featured-products-heading">Featured Products</h2>
+      <!-- FEATURED PRODUCTS -->
+      <section aria-labelledby="products-heading">
+        <h2 id="products-heading">Featured Products</h2>
 
         <p>
-          Explore our customizable clothing options. Browse different styles and
-          find clothing that can be personalized to match your individual
-          preferences.
+          Explore some of the clothing options available for customization.
+          Choose a style and make it your own.
+        </p>
+
+        <div class="product-list">
+          <article>
+            <h3>Custom Tops</h3>
+            <p>
+              Create personalized tops with your choice of colors, artwork, and
+              graphics.
+            </p>
+          </article>
+
+          <article>
+            <h3>Custom Hoodies</h3>
+            <p>
+              Design a hoodie with unique artwork, lettering, or personal
+              details.
+            </p>
+          </article>
+
+          <article>
+            <h3>Custom Outfits</h3>
+            <p>
+              Explore dresses, skirts, and other clothing styles that can
+              reflect your individual taste.
+            </p>
+          </article>
+        </div>
+
+        <p>
+          <a href="collections.html">View the product catalog</a>
         </p>
       </section>
 
-      <section aria-labelledby="custom-design-heading">
-        <h2 id="custom-design-heading">Custom Design</h2>
+      <!-- CUSTOM DESIGN OVERVIEW -->
+      <section aria-labelledby="custom-heading">
+        <h2 id="custom-heading">How Custom Designs Work</h2>
 
         <p>
-          Create your own personalized clothing design by choosing your
-          preferred clothing style, colors, artwork, and other design elements.
+          Creating personalized clothing starts with choosing your favorite
+          garment and deciding how you want it to look.
+        </p>
+
+        <ol>
+          <li>Choose a clothing item.</li>
+          <li>Select your preferred size and color.</li>
+          <li>Add artwork, graphics, or text.</li>
+          <li>Review your design before ordering.</li>
+        </ol>
+
+        <p>
+          <a href="custom.html">Learn about custom designs</a>
         </p>
       </section>
 
+      <!-- PROMOTIONS -->
       <section aria-labelledby="promotions-heading">
-        <h2 id="promotions-heading">Promotions</h2>
+        <h2 id="promotions-heading">Promotions and Special Offers</h2>
 
         <p>
-          View current deals, special offers, and featured clothing to find
-          opportunities to save while creating your next custom design.
+          Check this section for seasonal collections, promotional discounts,
+          and special clothing offers. New designs and promotions can be
+          featured throughout the year.
         </p>
       </section>
 
-      <section aria-labelledby="testimonials-heading">
-        <h2 id="testimonials-heading">Testimonials</h2>
+      <!-- TESTIMONIALS -->
+      <section aria-labelledby="reviews-heading">
+        <h2 id="reviews-heading">Customer Reviews</h2>
 
         <p>
-          See what customers have to say about their personalized clothing,
-          designs, and shopping experience.
+          Customer feedback helps shoppers learn more about clothing quality,
+          sizing, customization, and the overall shopping experience.
+        </p>
+
+        <p>
+          Customer reviews can be displayed here as the store receives feedback.
         </p>
       </section>
     </main>
 
+    <!-- FOOTER (Priority Guide and Wireframes PDFs Linked) -->
     <footer role="contentinfo" aria-label="Site footer">
       <p>LaLaLa's Designer Clothing</p>
+
+      <p>
+        <a
+          href="assets/PDFs/LayaNair_Copy of TEMPLATE-317-HL-Content-Priority-Guide (1).pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Priority Guide
+        </a>
+      </p>
+
+      <p>
+        <a href="assets/PDFs/Wireframes.pdf"> Wireframes</a>
+      </p>
+
+      <p></p>
     </footer>
   </body>
 </html>
