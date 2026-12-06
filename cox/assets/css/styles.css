@@ -4,6 +4,83 @@
    Bigger screens are handled in MEDIA QUERIES at the bottom.
    ========================================================== */
 
+/* ==========================================================
+   FONTS
+   Fraunces = headings, Nunito Sans = body text
+   ========================================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito+Sans:ital,wght@0,400;0,700;1,400&display=swap");
+
+/* ==========================================================
+   VARIABLES (colors and fonts used across the site)
+   ========================================================== */
+:root {
+  --color-navy: #1f3a5f;
+  --color-navy-dark: #142740;
+  --color-orange: #c4581d;
+  --color-orange-light: #fbe3d3;
+  --color-cream: #fbf7f2;
+  --color-white: #ffffff;
+  --color-text: #2b2b2b;
+
+  --font-heading: "Fraunces", Georgia, serif;
+  --font-body: "Nunito Sans", Arial, sans-serif;
+}
+
+/* ==========================================================
+   BASE STYLES (general elements on every page)
+   ========================================================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-cream);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  color: var(--color-navy);
+  line-height: 1.2;
+  margin-top: 0;
+}
+
+h1 {
+  font-size: 2.25rem;
+}
+
+h2 {
+  font-size: 1.6rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+}
+
+a {
+  color: var(--color-orange);
+  font-weight: 700;
+}
+
+a:hover,
+a:focus {
+  color: var(--color-navy);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
 
 /* ==========================================================
    SKIP LINK
@@ -14,8 +91,8 @@
   top: 0;
   left: 0;
   padding: 0.5rem 1rem;
-  background-color: #142740;
-  color: #ffffff;
+  background-color: var(--color-navy-dark);
+  color: var(--color-white);
   transform: translateY(-100%);
   z-index: 100;
 }
