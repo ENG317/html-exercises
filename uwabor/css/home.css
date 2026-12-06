@@ -1,0 +1,95 @@
+header {
+  text-align: center;
+  padding-top: 20px;
+  font-size: 25px;
+}
+
+body {
+  background-color: #ebeadf;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Navigation */
+.navbar {
+  background-color: #c6c6c6;
+  padding: 15px;
+}
+
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar a {
+  font-size: 15px;
+  color: #333333;
+  text-decoration: none;
+  padding: 10px 20px;
+}
+
+/* Moving bird banner */
+.moving-banner {
+  position: absolute;
+  left: 0;
+  top: 50px;
+  animation: moveAcross 10s linear infinite;
+  z-index: 10;
+}
+
+@keyframes moveAcross {
+  0% {
+    left: 0%;
+  }
+
+  100% {
+    left: 100%;
+  }
+}
+
+/* About Me section */
+.about-me {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  width: 80%;
+  margin: 50px auto;
+}
+
+.left-img {
+  width: 250px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.about-me div {
+  max-width: 500px;
+}
+
+.about-me p {
+  text-align: left;
+}
+
+/* Sidebar */
+.sidebar {
+  background-color: #eee68b;
+  width: fit-content;
+  box-sizing: border-box;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #333333;
+
+  margin-left: auto;
+  margin-right: 40px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+}
