@@ -32,24 +32,6 @@ header {
   padding: 10px 20px;
 }
 
-.moving-banner {
-  position: absolute;
-  top: -10px;
-  left: -150px;
-  animation: moveAcross 10s linear infinite;
-  z-index: 10;
-}
-
-@keyframes moveAcross {
-  from {
-    transform: translateX(0);
-  }
-
-  to {
-    transform: translateX(calc(100vw + 300px));
-  }
-}
-
 /* Shared styles */
 .painting-left,
 .painting-right {
@@ -98,13 +80,32 @@ header {
 .painting-right {
   flex-direction: row-reverse;
 }
+.skip-link {
+  position: absolute;
+  left: -9999px;
+}
 
-/* Mobile layout */
+.skip-link:focus {
+  left: 10px;
+  top: 10px;
+  background: white;
+  padding: 10px;
+  z-index: 100;
+}
+
+/* Mobile-first responsive adjustments */
 @media (max-width: 768px) {
+  .navbar ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
   .painting-left,
   .painting-right {
     flex-direction: column;
     text-align: center;
+    margin: 30px auto;
+    gap: 20px;
   }
 
   .painting-left div,
@@ -113,13 +114,26 @@ header {
   }
 
   .painting-img {
-    width: 80%;
-    max-width: 500px;
+    width: 90%;
+    max-width: 350px;
     height: auto;
   }
 
   .painting-left p,
   .painting-right p {
     text-align: center;
+  }
+
+  .painting-left h2,
+  .painting-right h2 {
+    text-align: center;
+  }
+
+  header {
+    font-size: 20px;
+  }
+
+  .navbar a {
+    padding: 8px 12px;
   }
 }

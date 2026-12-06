@@ -10,6 +10,9 @@
     />
   </head>
   <body>
+    <a href="#main-content" class="skip-link"> Skip to Main Content </a>
+    <main id="main-content"></main>
+
     <header class="site-header" aria-labelledby="site-title">
       <div class="title-container">
         <h1 id="site-title">Contact Me</h1>
@@ -24,9 +27,10 @@
       </nav>
     </header>
 
-    <main>
-      <section class="contact-container">
-        <form class="contact-form">
+    <main aria-label="Contact form">
+      <section class="contact-container" aria-label="Contact form section">
+        <form class="contact-form" aria-labelledby="contact-Emily-Uwabor-form">
+          <h2 id="contact-Emily-Uwabor-form">Send Me a Message</h2>
           <label for="name">Name</label>
           <input type="text" id="name" name="name" required />
 

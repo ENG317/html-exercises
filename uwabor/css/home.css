@@ -74,8 +74,9 @@ body {
 }
 
 .left-img {
-  width: 250px;
-  height: 250px;
+  width: 100%;
+  max-width: 400px;
+  height: auto;
   display: block;
 }
 
@@ -111,4 +112,56 @@ body {
 footer {
   text-align: center;
   padding: 20px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+}
+
+.skip-link:focus {
+  left: 10px;
+  top: 10px;
+  background: white;
+  padding: 10px;
+  z-index: 100;
+}
+
+/* Mobile-first responsive design */
+@media (max-width: 768px) {
+  .navbar ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .about-me {
+    flex-direction: column;
+    text-align: center;
+    padding: 0 20px;
+  }
+
+  .left-img {
+    max-width: 300px;
+  }
+
+  .about-me div {
+    max-width: 100%;
+  }
+
+  .about-me p {
+    text-align: center;
+  }
+
+  .sidebar {
+    margin: 20px auto;
+  }
+
+  .moving-banner {
+    width: 100px;
+    height: auto;
+  }
+
+  header {
+    font-size: 20px;
+  }
 }

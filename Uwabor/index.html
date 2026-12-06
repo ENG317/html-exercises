@@ -14,7 +14,10 @@
   </head>
 
   <body>
-    <header class="site-header" aria-labelledby="site-title">
+    <a href="#main-content" class="skip-link"> Skip to Main Content </a>
+    <main id="main-content"></main>
+
+    <header class="site-header" aria-labelledby="Emily Uwabor Portfolio">
       <div class="title-container">
         <img
           src="assets/images/animated_birds_banner.png"
@@ -23,7 +26,7 @@
           width="150"
           height="150"
         />
-        <h1 id="site-title">Welcome to My Portfolio</h1>
+        <h1 id="Emily Uwabor Portfolio">Welcome to My Portfolio</h1>
       </div>
 
       <nav class="navbar" aria-label="Main navigation">
@@ -38,22 +41,30 @@
     <main>
       <section class="about-me" aria-labelledby="about-me-heading">
         <img
-          src="assets/images/Uwabor_Portfolio_Headshot_250x250.png"
+          src="assets/images/Uwabor_Portfolio_Headshot_1024x1024.png"
           class="left-img"
           alt="Headshot image of Emily Uwabor"
-          width="250"
-          height="250"
+          srcset="
+            assets/images/Uwabor_Portfolio_Headshot_512x512.png    512w,
+            assets/images/Uwabor_Portfolio_Headshot_1024x1024.png 1024w,
+            assets/images/Uwabor_Portfolio_Headshot_2048x2048.png 2048w
+          "
+          sizes="(max-width: 768px) 80vw, 450px"
         />
 
         <div>
           <h2 id="about-me-heading">About Me</h2>
           <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit.
-            Voluptatibus adipisci deserunt ad, dignissimos ipsum magnam
-            laudantium alias fugit eos, odio, sit maiores officia. Aliquam quia
-            fuga distinctio eveniet eius ratione quas in vero nesciunt tempora
-            voluptatibus omnis beatae sunt, recusandae enim nobis pariatur nemo
-            eum quisquam nam deleniti minima sed.
+            Hello! My name is Emily Uwabor, and I am a passionate artist and
+            creative individual. I have always been drawn to the world of art,
+            and I find joy in expressing myself through various mediums. My
+            artistic journey has allowed me to explore different styles and
+            techniques, constantly pushing the boundaries of my creativity. I
+            believe that art has the power to inspire, provoke thought, and
+            evoke emotions, and I strive to create pieces that resonate with
+            viewers on a personal level. Through my portfolio, I hope to share
+            my artistic vision and connect with fellow art enthusiasts who
+            appreciate the beauty and depth of visual expression.
           </p>
         </div>
       </section>
@@ -61,6 +72,9 @@
 
     <footer>
       <p>2026 My Portfolio</p>
+      <a href="assets/wireframes/PriorityGuide.pdf"> Priority Guide </a>
+
+      <a href="assets/wireframes/HomeWireframe.png"> Wireframes </a>
     </footer>
   </body>
 </html>

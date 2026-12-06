@@ -12,15 +12,11 @@
   </head>
 
   <body>
+    <a href="#main-content" class="skip-link"> Skip to Main Content </a>
+    <main id="main-content"></main>
+
     <header class="site-header" aria-labelledby="site-title">
       <div class="title-container">
-        <img
-          src="assets/images/animated_birds_banner.png"
-          aria-label="flappy-birds"
-          class="moving-banner"
-          width="150"
-          height="150"
-        />
         <h1 id="site-title">Paintings</h1>
       </div>
 
@@ -33,19 +29,19 @@
       </nav>
     </header>
 
-    <main>
+    <main aria-label="Painting gallery">
       <!-- Painting 1 -->
-      <section class="painting-left">
+      <section class="painting-left" aria-labelledby="Pop! Painting">
         <img
           src="assets/images/artpieceone.png"
           class="left-img"
-          alt="Art Piece One - Black and White Abstract"
+          alt="Black and white abstract artwork titled Pop!"
           width="250"
           height="250"
         />
 
         <div>
-          <h2>Pop!</h2>
+          <h2 id="Pop! Painting">Pop!</h2>
           <p>
             Pop! is a black-and-white abstract composition inspired by the bold
             visual language of comic books and pop art. Strong geometric shapes
@@ -62,16 +58,16 @@
       </section>
 
       <!-- Painting 2 -->
-      <section class="painting-right">
+      <section class="painting-right" aria-labelledby="Scream Painting">
         <img
           src="assets/images/artpiecetwo.png"
           class="left-img"
-          alt="Art Piece Two"
+          alt="Abstract portrait artwork titled Scream"
           width="500"
         />
 
         <div>
-          <h2>Scream</h2>
+          <h2 id="Scream Painting">Scream</h2>
           <p>
             This painting explores color, movement, and composition. The piece
             was inspired by everyday experiences and uses contrasting elements

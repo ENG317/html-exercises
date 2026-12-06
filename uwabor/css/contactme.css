@@ -128,3 +128,57 @@ button {
 .contact-form button:hover {
   background-color: #e6dc75;
 }
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+}
+
+.skip-link:focus {
+  left: 10px;
+  top: 10px;
+  background: white;
+  padding: 10px;
+  z-index: 100;
+}
+
+/* Mobile-first responsive adjustments */
+@media (max-width: 768px) {
+  .navbar ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .navbar a {
+    padding: 8px 12px;
+  }
+
+  header {
+    font-size: 20px;
+  }
+
+  .contact-container {
+    padding: 20px;
+    min-height: auto;
+  }
+
+  .contact-form {
+    width: 100%;
+    max-width: 350px;
+    padding: 20px;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    width: 100%;
+  }
+
+  .contact-form button {
+    width: 100%;
+  }
+
+  .moving-banner {
+    width: 100px;
+    height: auto;
+  }
+}
