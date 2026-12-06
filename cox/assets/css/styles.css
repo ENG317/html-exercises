@@ -1,0 +1,25 @@
+/* ==========================================================
+   FOSTER A FRIEND - STYLESHEET
+   Mobile-first: base styles are for small screens.
+   Bigger screens are handled in MEDIA QUERIES at the bottom.
+   ========================================================== */
+
+
+/* ==========================================================
+   SKIP LINK
+   Hidden above the page until a keyboard user tabs to it
+   ========================================================== */
+.skip-link {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 0.5rem 1rem;
+  background-color: #142740;
+  color: #ffffff;
+  transform: translateY(-100%);
+  z-index: 100;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
