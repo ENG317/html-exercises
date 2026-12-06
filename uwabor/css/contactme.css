@@ -1,0 +1,130 @@
+body {
+  background-color: #ebeadf;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+h1,
+h2,
+.navbar a {
+  font-family: "Balsamiq Sans", sans-serif;
+}
+
+header {
+  text-align: center;
+  padding-top: 20px;
+  font-size: 25px;
+}
+
+/* Navigation */
+.navbar {
+  background-color: #c6c6c6;
+  padding: 15px;
+}
+
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar a {
+  font-size: 15px;
+  color: #333333;
+  text-decoration: none;
+  padding: 10px 20px;
+}
+
+.moving-banner {
+  position: absolute;
+  left: 0;
+  top: -10px;
+  animation: moveAcross 10s linear infinite;
+  z-index: 10;
+}
+
+body {
+  background-color: #ebeadf;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Use Balsamiq Sans for headings */
+h1,
+h2,
+label,
+button {
+  font-family: "Balsamiq Sans", sans-serif;
+}
+
+/* Center the card on the page */
+.contact-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 75vh;
+}
+
+/* Contact form card */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+
+  width: 400px;
+  padding: 30px;
+
+  background-color: #c6c6c6;
+  border-radius: 15px;
+  border: 2px solid #333333;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Contact Me heading */
+.contact-form h1 {
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+/* Labels */
+.contact-form label {
+  margin-bottom: 5px;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* Input fields */
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border: 1px solid #999;
+  border-radius: 6px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.contact-form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* Button */
+.contact-form button {
+  margin-top: 20px;
+  padding: 12px;
+
+  background-color: #eee68b;
+  border: 1px solid #333333;
+  border-radius: 6px;
+
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.contact-form button:hover {
+  background-color: #e6dc75;
+}
