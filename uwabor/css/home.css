@@ -1,3 +1,15 @@
+body {
+  background-color: #ebeadf;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+h1,
+h2,
+.navbar a {
+  font-family: "Balsamiq Sans", sans-serif;
+}
+
 header {
   text-align: center;
   padding-top: 20px;
@@ -56,23 +68,30 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 30px;
-  width: 80%;
+  max-width: 900px;
   margin: 50px auto;
+  gap: 40px;
 }
 
 .left-img {
   width: 250px;
-  height: auto;
-  flex-shrink: 0;
+  height: 250px;
+  display: block;
 }
 
 .about-me div {
+  display: flex;
+  flex-direction: column;
   max-width: 500px;
+}
+
+.about-me h2 {
+  margin-bottom: 10px;
 }
 
 .about-me p {
   text-align: left;
+  margin: 0;
 }
 
 /* Sidebar */
