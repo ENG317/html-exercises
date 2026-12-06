@@ -109,6 +109,16 @@ body {
 }
 
 /* Footer */
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
 footer {
   text-align: center;
   padding: 20px;
