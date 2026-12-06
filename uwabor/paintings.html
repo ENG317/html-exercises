@@ -3,12 +3,77 @@
   <head>
     <title>Paintings</title>
     <link rel="stylesheet" href="css/paintings.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
   </head>
 
   <body>
-    <h1>My Paintings</h1>
-    <p>Welcome to my paintings page!</p>
+    <header class="site-header" aria-labelledby="site-title">
+      <div class="title-container">
+        <img
+          src="assets/images/animated_birds_banner.png"
+          aria-label="flappy-birds"
+          class="moving-banner"
+          width="150"
+          height="150"
+        />
+        <h1 id="site-title">Paintings</h1>
+      </div>
 
-    <main></main>
+      <nav class="navbar" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="paintings.html">Paintings</a></li>
+          <li><a href="contactme.html">Contact Me</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Painting 1 -->
+      <section class="painting-left">
+        <img
+          src="assets/images/artpieceone.png"
+          class="left-img"
+          alt="Art Piece One - Black and White Abstract"
+          width="250"
+          height="250"
+        />
+
+        <div>
+          <h2>Pop!</h2>
+          <p>
+            This painting explores color, movement, and composition. The piece
+            was inspired by everyday experiences and uses contrasting elements
+            to create visual interest and draw the viewer's attention through
+            the artwork. - 10/2026
+          </p>
+        </div>
+      </section>
+
+      <!-- Painting 2 -->
+      <section class="painting-right">
+        <img
+          src="assets/images/artpiecetwo.png"
+          class="left-img"
+          alt="Art Piece Two"
+          width="500"
+        />
+
+        <div>
+          <h2>Scream</h2>
+          <p>
+            This painting explores color, movement, and composition. The piece
+            was inspired by everyday experiences and uses contrasting elements
+            to create visual interest and draw the viewer's attention through
+            the artwork. - 9/2026
+          </p>
+        </div>
+      </section>
+    </main>
   </body>
 </html>
