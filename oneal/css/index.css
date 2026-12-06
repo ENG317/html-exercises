@@ -129,6 +129,14 @@ section {
   background-color: #f7f1e3;
   border: 2px solid #000000;
   padding: 20px;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+section:hover {
+  transform: scale(1.03);
+  box-shadow: 6px 6px 0px #000000;
 }
 
 section h2 {
