@@ -1,0 +1,202 @@
+/* fancy font */
+@import url("https://fonts.googleapis.com/css2?family=Corinthia:wght@400;700&display=swap");
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+  --backgroundColor: #f3faff;
+  --foregroundColor: #0d242f;
+
+  --primaryColor: #285463;
+  --primaryShade1: #bedbe1;
+  --primaryShade2: #85bfd1;
+  --primaryShade3: #61aebc;
+  --primaryShade4: #265c6a;
+  --primaryShade5: #11576b;
+
+  --secondaryColor: #342112;
+  --secondaryShade1: #efe2d6;
+  --secondaryShade2: #be936b;
+  --secondaryShade3: #8f6b49;
+  --secondaryShade4: #644127;
+  --secondaryShade5: #4e2f1c;
+
+  --neutralShade1: #f2f2f2;
+  --neutralShade2: #e8e9e9;
+  --neutralShade3: #d1d3d4;
+  --neutralShade4: #babdbf;
+  --neutralShade5: #808488;
+  --neutralShade6: #666a6d;
+  --neutralShade7: #4d5052;
+  --neutralShade8: #212122;
+
+  --grayColor: #999;
+  --lightGrayColor: #ddd;
+
+  --background-color: #efede9;
+  --font-color: #251403;
+  --accent-color: #41757e;
+
+  /* Fonts */
+  --copyFontFamily: "Poppins", sans-serif;
+  --headingFontFamily: "Corinthia", serif;
+  font-size: 18px;
+
+  --borderRadius: 6px;
+  --boxShadow: 0 2px 5px rgba(#333, 0.2);
+}
+
+/* GENERAL COLOR SCHEME */
+body {
+  background: var(--backgroundColor);
+  color: var(--neutralShade8);
+}
+
+/* TYPOGRAPHY */
+
+body {
+  font-family: var(--copyFontFamily);
+}
+h1,
+h2,
+h3 {
+  font-family: var(--headingFontFamily);
+}
+
+strong {
+  font-weight: 500;
+}
+em {
+  font-style: italic;
+}
+
+/* Font Weight, Sizing & Spacing */
+body {
+  font-weight: 300;
+  line-height: 1.5;
+  transition: all 0.3s ease;
+}
+h1 {
+  font-weight: 700;
+  font-size: clamp(2.5rem, 3rem, 3.5rem);
+  line-height: 1.2;
+}
+h2 {
+  font-weight: 500;
+  font-size: clamp(1.75rem, 2rem, 2.5rem);
+  line-height: 1.2;
+}
+h3 {
+  font-weight: 500;
+  font-size: clamp(1.25rem, 1.5rem, 1.75rem);
+  line-height: 1.2;
+}
+h4 {
+  font-weight: 300;
+  font-size: clamp(1.25rem, 1.5rem, 1.75rem);
+  line-height: 1.2;
+  font-style: italic;
+}
+h5 {
+  font-weight: 300;
+  font-size: 1.05rem;
+  line-height: 1.2;
+}
+h6 {
+  font-weight: 200;
+  font-size: 1.05rem;
+  line-height: 1.2;
+}
+
+a {
+  font-weight: 500;
+}
+
+/* Default Font Colors & Styling */
+
+/* default links */
+a {
+  color: var(--neutralShade8);
+  border-bottom: 2px dashed;
+  cursor: pointer;
+  transition: 0.4s;
+}
+a:hover {
+  color: var(--neutralShade1);
+  background-color: var(--primaryColor);
+  border-bottom: 3px solid var(--primaryShade5);
+  transition: 0.4s;
+}
+
+/* primary color links */
+a.primary {
+  color: var(--primaryColor);
+  border-bottom: 2px dashed;
+  cursor: pointer;
+  transition: 0.4s;
+}
+a.primary:hover {
+  color: var(--primaryShade1);
+  background-color: var(--primaryShade4);
+  border-bottom: 3px solid var(--secondaryColor);
+  transition: 0.4s;
+}
+
+/* secondary color links */
+a.secondary {
+  color: var(--secondaryShade5);
+  border-bottom: 2px dashed;
+  cursor: pointer;
+  transition: 0.4s;
+}
+a.secondary:hover {
+  color: var(--secondaryShade1);
+  background-color: var(--secondaryShade5);
+  border-bottom: 3px solid var(--primaryColor);
+  transition: 0.4s;
+}
+
+/* Text and Image Aligns */
+
+.footer {
+  text-align: center;
+}
+
+.title {
+  text-align: center;
+  width: 300px;
+  margin: 0 auto;
+}
+
+.wireframe-one {
+  display: flex;
+  flex-direction: column;
+  width: 50%
+  margin: 0 auto;
+  padding: 4rem;
+}
+
+@media screen and (min-width: 768px) \ {
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1em;
+  } 
+}
+
+.gallery {
+  text-align: center;
+}
+
+.image-one {
+  text-align: center;
+}
+
+.image-two {
+  text-align: center;
+}
+
+.file {
+  text-align: center;
+}
