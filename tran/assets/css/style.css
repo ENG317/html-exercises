@@ -107,5 +107,5 @@ article {
 
 /* by having sidebar at the bottom it connects back to the parent container and allows for the side bar to show up 100 persent */
 .sidebar{
-  width: 100%
+  width: 30%
 }
