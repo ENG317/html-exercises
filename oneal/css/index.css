@@ -1,5 +1,9 @@
 @import url("https://googleapis.com");
 
+a[href="assets/final-concept-design-plan-oneal.pdf"] {
+  display: none;
+}
+
 body {
   background-color: #000000;
   background-image: repeating-conic-gradient(#000000 0% 25%, #a00000 0% 50%);
