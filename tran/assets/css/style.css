@@ -56,11 +56,24 @@ nav a:hover {
   border: 1px solid cyan;
   padding: 10px;
 }
-
+/* flex works better since the content doesn't need to be perfect*/ 
 .sidebar {
+  font-family: "Roboto", sans-serif;
+  width: 220px;
+  flex-shrink: 0;
   background-color: cyan;
   padding: 10px;
   color: whitesmoke; 
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+}
+
+.sidebar li {
+  margin-bottom: 10px;
 }
 
 /* these are Links inside the sidebar that are held in .sidebar for the color of the links*/
