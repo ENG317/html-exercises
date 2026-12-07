@@ -230,3 +230,60 @@ footer[role="contentinfo"] a:hover,
 footer[role="contentinfo"] a:focus {
   color: var(--color-white);
 }
+
+/* ==========================================================
+   MEDIA QUERIES
+   ========================================================== */
+
+/* ----- MEDIUM screens (tablets): 600px and wider ----- */
+@media (min-width: 600px) {
+
+  h1 {
+    font-size: 2.75rem;
+  }
+
+  /* Nav links switch from a column to a row */
+  nav[role="navigation"] ul {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  nav[role="navigation"] a {
+    border-bottom: none;
+  }
+
+  main section {
+    padding: 2rem;
+  }
+
+  /* Footer links sit in a row */
+  footer[role="contentinfo"] ul {
+    flex-direction: row;
+    justify-content: center;
+    gap: 2rem;
+  }
+}
+
+/* ----- LARGE screens (laptops): 900px and wider ----- */
+@media (min-width: 900px) {
+
+  h1 {
+    font-size: 3.25rem;
+  }
+
+  /* Main becomes a 2-column grid */
+  main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+
+  /* Hero image lines up with the card next to it */
+  .hero {
+    align-self: center;
+  }
+
+  /* Sections with this class stretch across both columns */
+  .full-width {
+    grid-column: 1 / -1;
+  }
+}
