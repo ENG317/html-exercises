@@ -31,12 +31,10 @@
     </nav>
     </header>
 
-    <main id="main" role="main" aria-labelledby="main-heading">
-      <h2 id="main-heading">Making Cents Financial Guide</h2>
-
-      <!-- Welcome Section -->
-      <section role="region" aria-labelledby="welcome-heading">
-        <div>
+    <main id="main" role="main" aria-labelledby="page-title">
+      <!-- welcome section -->
+      <section class="welcome" role="region" aria-label="Introduction">
+        <div class="multimedia-container">
           <img
             src="assets/images/sprouting-money-480x267.jpg"
             srcset="
@@ -46,24 +44,37 @@
             "
             width="480"
             height="267"
-            alt="A plant in a jar of a stack of coins growing with the increase of coins"
+            alt="Watering a jar of coins to represent growing wealth."
           />
         </div>
-        <div>
-          <h2 id="welcome-heading">Welcome to Making Cents</h2>
+        <!--textual container-->
+        <div class="textual-container">
+          <h1 id="page-title">Welcome to Making Cents!</h1>
           <p>
-            Lorem ipsum sit amet consectetur adipiscing elit. Understanding
-            money can help people make informed decisions about spending,
-            saving, investing, and planning for the future.
+           Understanding money can help people make informed decisions    about spending, saving, investing, and planning for the future.
           </p>
 
           <p>
-            Lorem ipsum sit amet consectetur adipiscing elit. This publication
-            will break down immportant financial topics into an
-            easy-to-understand format.
+            This publication will break down immportant financial topics into an easy-to-understand format.
           </p>
         </div>
       </section>
+
+      <!--who its for-->
+      <div class="who-container">
+      <!--the mission-->
+      <section class="card" role="region" aria-labelledby="mission-heading">
+        <h2 id="mission-heading">The Inspiration Behind Making Cents</h2>
+        <p>
+          Our mission is to provide helpful guides that can be used to properly prepare individuals for their future financially.
+        </p>
+      </section>
+
+      <section class="card" role="region" aria-labelledby="audience-heading">
+        <h2 id="audience-heading">Built For Young Professionals</h2>
+        <p> Making Cents was created to be a tool for young adults and professionals eager to learn how to manage and grow their wealth.</p>
+      </section>
+      </div>
 
       <!-- What You'll Learn -->
       <section role="region" aria-labelledby="what-youll-learn">
