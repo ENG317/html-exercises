@@ -1,5 +1,5 @@
 <<<<<<< Updated upstream
-/* I really liked this kind of style sheet so I coppied it over for reference first the planning for this*/
+/* I really liked this kind of style sheet so I coppied it over for reference first the planning for this for the search bars*/
 * {
   box-sizing: border-box;
 }
@@ -15,7 +15,7 @@ body {
 
 a:link,
 a:visited {
-  color: #333333;
+  color: black;
 }
 
 nav ul,
