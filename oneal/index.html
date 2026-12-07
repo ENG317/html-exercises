@@ -2,32 +2,59 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/index.css" />
     <title>THE BRUTE REVIEW</title>
   </head>
   <body>
-    <img
-      src="images/oneal-bird-image-641x1126.jpg"
-      width="285"
-      height="425"
-      alt="Site Logo"
-    />
-    <!-- Title of Page -->
-    <header role="Webpage Title" aria-label="Page Title">
+    <header>
+      <img
+        src="images/oneal-bird-image-641x1126.jpg"
+        width="285"
+        height="425"
+        alt="The Brute Review Logo"
+      />
       <h1>THE BRUTE REVIEW</h1>
-      <p>Blunt Reviews about the Latests in the Arts!</p>
+      <p>Blunt Reviews about the Latest in the Arts!</p>
     </header>
-    <nav role="Site Navigation" aria-label="Site Navigation">
+
+    <nav aria-label="Primary Navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
-        <li><a href="reviews.html">Go to Film Reviews</a></li>
-        <li><a href="tv-reviews.html">Go to TV Reviews</a></li>
-        <li><a href="book-reviews.html">Go to Book Reviews</a></li>
+        <li><a href="film.html">Film Reviews</a></li>
+        <li><a href="tv-reviews.html">TV Reviews</a></li>
+        <li><a href="book-reviews.html">Book Reviews</a></li>
       </ul>
     </nav>
-    <!-- Body - Main Content -->
-    <main role="Information Paragraphs" id="call-to-action-cards">
-      <section role="Films" aria-labelledby="reviewsFilms">
-        <h2 id="reviewsFilms">Films: The Good and Bad</h2>
+    <body>
+      <section aria-labelledby="welcome">
+        <h2 id="welcome">WELCOME</h2>
+        <p>
+          Welcome to THE BRUTE REVIEW! Here you will find reviews of the best
+          and worst films, TV shows, and books. We provide honest and
+          straightforward opinions on the latest releases in the arts. Whether
+          you're a film buff, a TV enthusiast, or a bookworm, we have something
+          for everyone. Explore our reviews and discover your next favorite
+          piece of entertainment!
+        </p>
+        <section aria-labelledby="about">
+          <h2 id="about">ABOUT</h2>
+          <p>
+            THE BRUTE REVIEW is dedicated to providing honest and blunt reviews
+            of the latest films, TV shows, and books. Our team of passionate
+            critics shares their opinions on the best and worst releases in the
+            arts, helping you make informed decisions about what to watch or
+            read next. We believe in giving our readers a clear and concise
+            understanding of the entertainment landscape, so you can enjoy your
+            favorite media without any surprises.
+          </p>
+        </section>
+      </section>
+    </body>
+
+    <main id="call-to-action-cards">
+      <section aria-labelledby="film-reviews">
+        <h2 id="film-reviews">FILM REVIEWS</h2>
         <img
           src="images/oneal-film-image-625x350.jpg"
           width="625"
@@ -35,12 +62,11 @@
           alt="Film Image"
         />
         <p>Reviewing the Best and Worst Films Both New and Old!</p>
-        <li>
-          <a href="reviews.html">Reviews</a>
-        </li>
+        <p><a href="reviews.html">Explore Film Reviews</a></p>
       </section>
-      <section role="Television" aria-labelledby="reviewsTV">
-        <h2 id="reviewsTV">Television</h2>
+
+      <section aria-labelledby="tv-reviews">
+        <h2 id="tv-reviews">TV REVIEWS</h2>
         <img
           src="images/oneal-tv-image-625x350.jpeg"
           width="625"
@@ -48,12 +74,11 @@
           alt="TV Image"
         />
         <p>Discussing the Best and Worst TV Shows!</p>
-        <li>
-          <a href="tv-reviews.html">Reviews</a>
-        </li>
+        <p><a href="tv-reviews.html">Explore TV Reviews</a></p>
       </section>
-      <section role="Books" aria-labelledby="reviewsBooks">
-        <h2 id="reviewsBooks">Book Reviews</h2>
+
+      <section aria-labelledby="book-reviews">
+        <h2 id="book-reviews">BOOK REVIEWS</h2>
         <img
           src="images/oneal-books-small-625x426.jpg"
           width="625"
@@ -66,13 +91,13 @@
           "
         />
         <p>Reviewing the Latest and Greatest Pieces of Literature!</p>
-        <li>
-          <a href="book-reviews.html">Reviews</a>
-        </li>
+        <p><a href="book-reviews.html">Explore Book Reviews</a></p>
       </section>
     </main>
+
+    <footer>
+      <p>&copy; 2026 THE BRUTE REVIEW</p>
+      <a href="#" class="home">Back to To top </a>
+    </footer>
   </body>
-  <footer role="page end" aria-labelledby="Site Footer">
-    <p id="Site Footer">&copy; 2026 THE BRUTE REVIEW</p>
-  </footer>
 </html>
