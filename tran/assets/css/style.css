@@ -58,8 +58,20 @@ nav a:hover {
 }
 
 .sidebar {
-  background-color: gray;
+  background-color: cyan;
   padding: 10px;
+  color: whitesmoke; 
+}
+
+/* these are Links inside the sidebar that are held in .sidebar for the color of the links*/
+.sidebar a:link,
+.sidebar a:visited {
+  color: whitesmoke;
+}
+/* when the text is hovered over this changes the color of the text*/
+
+.sidebar a:hover {
+  color: gold;
 }
 
 article {
