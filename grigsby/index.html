@@ -1,80 +1,218 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Lucy's Literature</title>
-</head>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  </head>
 
-<body>
-  <a href="#main-content">Skip to main content</a>
+  <body>
+    <a href="#main-content">Skip to main content</a>
 
-  <header role="banner" aria-label="Site Header">
-    <h1>Lucy's Literature</h1>
-  </header>
+    <header role="banner" aria-label="Site Header">
+      <h1>Lucy's Literature</h1>
+    </header>
 
     <nav aria-label="Main Navigation">
       <ul>
-        <li><a href="2-page.html">About Lucy</a></li>
-        <li><a href="#featured-works">Featured Works</a></li>
-        <li><a href="#favorite-genres">My Favorite Genres</a></li>
-        <li><a href="#contact">Contact Information</a></li>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="about.html">About Lucy</a></li>
+        <li><a href="index.html#featured-works">Featured Works</a></li>
+        <li><a href="index.html#favorite-genres">My Favorite Genres</a></li>
+        <li><a href="index.html#contact">Contact Information</a></li>
       </ul>
     </nav>
-  <main id="main-content" aria-label="Main Content">
+    <main id="main-content" aria-label="Main Content">
+      <section id="about" aria-labelledby="about-heading">
+        <img
+          src="assets/images/lucy-grigsby-author-portrait-800x600.jpg"
+          alt="Portrait of Lucy Grigsby in a train with a mountain landscape in the background"
+          width="800"
+          height="600"
+          srcset="
+            assets/images/lucy-grigsby-author-portrait-400x300.jpg   400w,
+            assets/images/lucy-grigsby-author-portrait-800x600.jpg   800w,
+            assets/images/lucy-grigsby-author-portrait-1200x900.jpg 1200w
+          "
+          sizes="(min-width: 1024px) 440px, (min-width: 768px) 300px, (max-width: 648px) calc(100vw - 48px), 600px"
+        />
 
-    <section id="about" aria-labelledby="about-heading">
-      <h2 id="about-heading">About Lucy</h2>
-      <img
-      src="assets/images/lucy-grigsby-author-portrait-800x600.jpg"
-      alt="Portrait of Lucy Grigsby in a train with a mountain landscape in the background"
-      width="800"
-      height="600"
-      srcset="
-        assets/images/lucy-grigsby-author-portrait-400x300.jpg 400w,
-        assets/images/lucy-grigsby-author-portrait-800x600.jpg 800w,
-        assets/images/lucy-grigsby-author-portrait-1200x900.jpg 1200w
-      "
-      sizes="(max-width: 600px) 400px, (max-width: 1000px) 800px, 1200px"
-      >
-      <p>Lucy Grigsby is a passionate writer and literature enthusiast. She has been writing for over a decade, exploring various genres and styles. Her work often delves into the complexities of human emotions and relationships, offering readers a unique perspective on life.</p>
-    </section>
+        <div class="about-text">
+          <span class="eyebrow">The Author</span>
 
-    <section id="featured-works" aria-labelledby="featured-works-heading">
-      <h2 id="featured-works-heading">Featured Works</h2>
+          <h2 id="about-heading">A Life Between the Pages</h2>
 
-      <ul>
-        <li><strong>The Whispering Shadows</strong> - A gripping tale of mystery and suspense that keeps readers on the edge of their seats.</li>
+          <p>
+            Lucy Grigsby is a writer, storyteller, and lifelong lover of
+            literature. Drawn to the quiet complexities of human nature, she
+            explores the intersections of imagination, emotion, and the human
+            experience.
+          </p>
 
-        <li><strong>Echoes of the Heart</strong> - A heartfelt exploration of love, loss, and the enduring power of human connection.</li>
+          <p>
+            From atmospheric mysteries to sweeping romances and immersive
+            fantasy worlds, her writing is inspired by the extraordinary
+            possibilities hidden within ordinary moments.
+          </p>
 
-        <li><strong>Through the Looking Glass</strong> - A whimsical journey into a fantastical world where reality and imagination intertwine.</li>
-      </ul>
-    </section>
+          <a class="button" href="about.html"> Discover More </a>
+        </div>
+      </section>
 
-    <section id="favorite-genres" aria-labelledby="genres-heading">
-      <h2 id="genres-heading">My Favorite Genres</h2>
+      <section id="featured-works" aria-labelledby="featured-works-heading">
+        <div class="section-intro">
+          <span class="eyebrow">The Collection</span>
 
-      <p>Lucy enjoys writing in a variety of genres, including:</p>
+          <h2 id="featured-works-heading">Featured Works</h2>
 
-      <ul>
-        <li>Romance</li>
-        <li>Mystery</li>
-        <li>Fantasy</li>
-        <li>Science Fiction</li>
-      </ul>
-    </section>
+          <p>
+            An exploration of love, mystery, and the extraordinary through the
+            art of storytelling.
+          </p>
+        </div>
 
-    <section id="contact" aria-labelledby="contact-heading">
-      <h2 id="contact-heading">Contact Information</h2>
+        <div class="works-grid">
+          <article class="work-card">
+            <span class="work-number">01</span>
+            <span class="eyebrow">Mystery</span>
 
-      <p>If you would like to get in touch with Lucy, please reach out via email at <a href="mailto:lucykgrigsby@gmail.com">lucykgrigsby@gmail.com</a>.</p>
-    </section>
+            <h3>The Whispering Shadows</h3>
 
-  </main>
+            <p>
+              A gripping tale of mystery and suspense that explores secrets,
+              uncertainty, and the darker corners of human nature.
+            </p>
+          </article>
 
-  <footer role="contentinfo" aria-label="Site Footer">
-    <p>&copy; 2023 Lucy's Literature. All rights reserved.</p>
-  </footer>
-</body>
+          <article class="work-card">
+            <span class="work-number">02</span>
+            <span class="eyebrow">Romance</span>
+
+            <h3>Echoes of the Heart</h3>
+
+            <p>
+              A heartfelt exploration of love, loss, and the enduring power of
+              human connection.
+            </p>
+          </article>
+
+          <article class="work-card">
+            <span class="work-number">03</span>
+            <span class="eyebrow">Fantasy</span>
+
+            <h3>Through the Looking Glass</h3>
+
+            <p>
+              An immersive journey into a fantastical world where reality and
+              imagination intertwine.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="favorite-genres" aria-labelledby="genres-heading">
+        <div class="section-intro">
+          <span class="eyebrow">Literary Interests</span>
+
+          <h2 id="genres-heading">Beyond the Pages</h2>
+
+          <p>
+            Exploring different worlds, perspectives, and possibilities through
+            literature.
+          </p>
+        </div>
+
+        <div class="genres-grid">
+          <article class="genre-card">
+            <h3>Romance</h3>
+            <p>Love, longing, and the complexities of human connection.</p>
+          </article>
+
+          <article class="genre-card">
+            <h3>Mystery</h3>
+            <p>
+              Hidden truths, unanswered questions, and unexpected revelations.
+            </p>
+          </article>
+
+          <article class="genre-card">
+            <h3>Fantasy</h3>
+            <p>
+              Immersive worlds that extend beyond the boundaries of reality.
+            </p>
+          </article>
+
+          <article class="genre-card">
+            <h3>Science Fiction</h3>
+            <p>
+              Imagined futures and the limitless possibilities of discovery.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-heading">
+        <span class="eyebrow">Correspondence</span>
+
+        <h2 id="contact-heading">Let's Connect</h2>
+
+        <p>
+          Whether you are a fellow writer, an avid reader, or simply someone who
+          shares a love of literature, I would love to hear from you.
+        </p>
+
+        <a class="button" href="mailto:lucykgrigsby@gmail.com">
+          Get in Touch
+        </a>
+      </section>
+    </main>
+
+    <footer role="contentinfo" aria-label="Site Footer">
+      <p class="footer-brand">Lucy's Literature</p>
+
+      <p>Dedicated to the art of storytelling.</p>
+
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Lucy</a>
+      </div>
+
+      <p class="copyright">
+        &copy; 2026 Lucy's Literature. All rights reserved.
+      </p>
+
+      <div class="project-documentation">
+        <h3>Project Documentation</h3>
+        <ul>
+          <li>
+            <a href="assets/wireframes/home-desktop.jpg"
+              >Home Desktop Wireframe</a
+            >
+          </li>
+          <li>
+            <a href="assets/wireframes/home-mobile.jpg"
+              >Home Mobile Wireframe</a
+            >
+          </li>
+          <li>
+            <a href="assets/wireframes/about-desktop.jpg"
+              >About Desktop Wireframe</a
+            >
+          </li>
+          <li>
+            <a href="assets/wireframes/about-mobile.jpg"
+              >About Mobile Wireframe</a
+            >
+          </li>
+          <li>
+            <a href="assets/wireframes/priority-guide.pdf"
+              >Priority Guide (PDF)</a
+            >
+          </li>
+        </ul>
+      </div>
+    </footer>
+  </body>
 </html>
