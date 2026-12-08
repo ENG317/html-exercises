@@ -11,7 +11,7 @@
 body {
   margin: 0;
   background-color: #e5eceb;
-  color: #254702;
+  color: #223d07;
 }
 
 img {
@@ -103,4 +103,20 @@ strong {
 
 .page-navigation a:hover {
 text-decoration: underline;
+}
+
+/* Page Sections */
+main {
+  padding: 1rem;
+}
+
+section, 
+.card {
+  margin-bottom: 1.5rem;
+}
+
+.card {
+  padding: 1rem;
+  background-color: rgb(175, 235, 175);
+  border-radius: 6px;
 }
