@@ -10,12 +10,11 @@
     <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="assets/css/candy.css">
-
+  </head>
     <body>
     <a href="main-content" aria-label="Skip to the main content section">
     Skip to Main Content
   </a>
- </head>  
 
   <header>
     <nav aria-label="Main navigation">
@@ -28,16 +27,18 @@
     </li>
     <li>
       <a href="candy.html" aria-label="Browse our sweets">Candy Descriptions</a>
-    </li>
-  </ul>
-</nav>
-  </header>
-<!--setting up for css to link via class names-->
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<!--I'm setting up for css to link via class names-->
   <main id="main-content" class="zigzag2">
     <div class="page-intro2">
     <h1> Types of Sour sweets we have</h1>
-    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nisi doloribus consectetur dicta perspiciatis molestias quisquam doloremque provident fugiat id. Dolores veritatis illum quam eius quae quisquam animi maxime cupiditate non!Lorem Lorem ipsum dolor, sit amet consectetur adipisicing elit. Deserunt, illo? Ducimus vero quos voluptatibus est beatae sunt doloribus, eveniet ab eius, delectus eos. Autem explicabo dolor, ut saepe maiores voluptatibus?</p>
+    <p> We have a variety of gummified sweets from gum drops to gummy worms and rainbow strips </p>
 
+<!-- For this the text will be left and the image right aligned-->
   <section class="row" aria-label="Gum Drops">
     <div class="col col--txt">  
     <h2>Gum Drops</h2>
@@ -50,29 +51,34 @@
         <div class="box box--img">
          <img
         src="assets/images/sour_gumdrops.avif"
-        alt="Colorful sour candies" height="300" width="300">
-    </div>
-  </div>
-</section>
-
-<section class="row" aria-label="gummy worms">
-  <div class="col col-txt">
-      <h2> Gummy Worms </h2>
-        <p>Gumdrops are soft, chewy candies coated in a sweet, tangy sugar shell. 
-        <p>Made with gelatin and fruit-flavored syrups, they come in a rainbow of colors and flavors.</p>
-        <p>Their classic dome shape and bouncy texture make them a timeless treat for all ages.</p>
-  </div>
-  <div class="col col--img">
-    <div class="box box-img">
-      <img
-        src="assets/images/91tLs-WSTiL._AC_284x285.jpg"
-        alt="Assorted sweet candies"
-        width="285"
-        height="284">
+        alt="Colorful sour candies gum drops" 
+        height="1080" 
+        width="1080">
       </div>
     </div>
   </section>
-</main>
+
+
+<!--I'm reusing the same framework for index so I will have similar labeling for row row--rev rev for reversed-->
+<section class="row row--rev2" aria-label="Gummy Worms">
+  <div class="col col--txt">
+      <h2> Gummy Worms </h2>
+      <p>Our sour gummy worms deliver the ultimate mix of tangy zing and soft, stretchy chew. Coated in a sparkling layer of tart sour sugar, every two-toned worm packs a punch of bold, fruity flavor from head to tail.</p>
+     <p>Featuring classic pairings like cherry-lemon, blue raspberry-orange, and green apple-watermelon, they start with a bright, mouth-watering tang before melting into a sweet, chewy finish.</p>
+      <p>Perfect for movie nights, party bowls, or an afternoon pick-me-up, our gummy worms bring playful color and serious sour energy to every handful.</p>
+  </div>
+  <!--the image wouldn't load otherwise unless I put its actual width and height-->
+  <div class="col col--img">
+    <div class="box box--img">
+      <img
+        src="assets/images/Sour_Gummi_Worms_close_up_1200x1200.avif"
+        alt="Gummy worms"
+        width="1200"
+        height="1200">
+      </div>
+    </div>
+  </section>
+  <!--the naming scheme for this is column column text similar to grids 3, 1fr as an example -->
 </section class="row" aria-label="rainbow stripes">
   <div class="col col--txt">
     <h2>Rainbow Stripes</h2>
@@ -84,10 +90,14 @@
       <img
         src="assets/images/Rainbow_strips.jpg"
         alt="Rainbow candies" 
-        height="300" 
-        width="300">
-        <!--I decided to curate the same height and width for these images-->    
+        height="2560" 
+        width="2560">    
+      </div>
     </div>
+  </section>
+</main> 
+
+<footer>
     <p>&copy; 2026 More of Our Sweets</p>
   </footer>
 </body>
