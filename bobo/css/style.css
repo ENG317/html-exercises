@@ -53,3 +53,9 @@ a {
 strong {
   font-weight: 600;
 }
+
+/* 4. Skip Link */
+.skip-link {
+  position: absolute;
+  top: -100px;
+}
