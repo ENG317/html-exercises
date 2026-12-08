@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Making Cents</title>
+  </head>
+  <body>
+    <header role="banner" aria-labelledby="making-cents-title">
+      <h1 id="making-cents-title">Making Cents</h1>
+      <p>Your guide to understanding and managing money.</p>
+    </header>
+    <nav role="navigation" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Money Basics</a></li>
+        <li><a href="financial-topics.html">Financial Topics</a></li>
+      </ul>
+    </nav>
+    <main id="main" role="main" aria-labelledby="main-heading">
+      <h2 id="main-heading">Making Cents Financial Guide</h2>
+
+      <!-- Welcome Section -->
+      <section role="region" aria-labelledby="welcome-heading">
+        <div>
+          <img
+            src="assets/images/sprouting-money-480x267.jpg"
+            srcset="
+              assets/images/sprouting-money-480x267.jpg   480w,
+              assets/images/sprouting-money-960x533.jpg   960w,
+              assets/images/sprouting-money-1440x800.jpg 1440w
+            "
+            width="480"
+            height="267"
+            alt="A plant in a jar of a stack of coins growing with the increase of coins"
+          />
+        </div>
+        <div>
+          <!-- LINDGREN:
+            Note how this is nested inside a section inside the main. The main starts with an h2
+            then you use h2 again within this section, despite the relationship.
+
+            In sum, this and any next level headings after the main's h2, should start with an h3.
+            Be sure to update you pages throughout with this feedback in mind.
+          -->
+          <!-- <h2 id="welcome-heading">Welcome to Making Cents</h2> -->
+          <h3 id="welcome-heading">Welcome to Making Cents</h3>
+          <p>
+            Lorem ipsum sit amet consectetur adipiscing elit. Understanding
+            money can help people make informed decisions about spending,
+            saving, investing, and planning for the future.
+          </p>
+
+          <p>
+            Lorem ipsum sit amet consectetur adipiscing elit. This publication
+            will break down immportant financial topics into an
+            easy-to-understand format.
+          </p>
+        </div>
+      </section>
+
+      <!-- What You'll Learn -->
+      <section role="region" aria-labelledby="what-youll-learn">
+        <h2 id="what-youll-learn">What You'll Learn</h2>
+        <p>
+          Explore the basics of finance and learn more about the topics that
+          affect everyday life.
+        </p>
+        <ul>
+          <li>
+            <strong>Investing 101</strong> - Learn the basics of investing and
+            how you can begin building wealth.
+          </li>
+          <li>
+            <strong>The Stock Market </strong> - Learn how stocks and financial
+            markets work.
+          </li>
+          <li>
+            <strong>Credit and Debt</strong> - Understand how to manage credit
+            and debt responsibly.
+          </li>
+          <li>
+            <strong>Taxes</strong> - Learn the basics of taxes and why they
+            matter
+          </li>
+          <li>
+            <strong>Retirement</strong> - Explore ways to begin prepare for your
+            financial future.
+          </li>
+          <li>
+            <strong>Personal Finance</strong> - Learn how to manage your money
+            and make informed financial decisions.
+          </li>
+          <li>
+            <strong>Finance in the News</strong> - Stay up to date on the latest
+            finacial news and how current events can affect your money.
+          </li>
+        </ul>
+      </section>
+
+      <!--Resources-->
+      <aside
+        id="resources"
+        role="complementary"
+        aria-labelledby="resources-heading"
+      >
+        <h2 id="resources-heading">Helpful Links & Resources</h2>
+        <p>Click these to learn more.</p>
+        <ul>
+          <li>
+            <a
+              href="https://www.occ.gov/topics/consumers-and-communities/community-affairs/resource-directories/financial-literacy/index-financial-literacy-resource-directory.html"
+              >Financial Literacy Resource
+            </a>
+          </li>
+          <li>
+            <a href="https://www.investor.gov/free-financial-planning-tools"
+              >Financial Planning Tools
+            </a>
+          </li>
+          <li>
+            <a href="https://www.mymoney.gov/"
+              >Federal Financial Education Resource
+            </a>
+          </li>
+        </ul>
+      </aside>
+    </main>
+    <!-- LINDGREN: Rather than repeat "info" and "Information", consider "Site copyright". You can update the label, if the footer offers more information beyond copyright. -->
+    <footer role="contentinfo" aria-label="Site Information">
+      <p>&copy; 2026 Making Cents. All rights reserved.</p>
+      <p>Your guide to understanding and managing money.</p>
+    </footer>
+  </body>
+</html>
