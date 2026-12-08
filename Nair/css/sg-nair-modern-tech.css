@@ -1,0 +1,290 @@
+/* =========================================
+   LALALA'S DESIGNER CLOTHING
+   MODERN TECH STYLE
+   (Typography main format)
+   ========================================= */
+
+/* 1. FONTS AND COLORS */
+
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Raleway:wght@400;500;600;700&display=swap");
+
+
+:root {
+  --backgroundColor: #f3faff;
+  --foregroundColor: #13283d;
+
+  --primaryColor: #064f75;
+  --secondaryColor: #963f21;
+
+  --accentColor: #b9f2e4;
+  --whiteColor: #ffffff;
+  --grayColor: #62788c;
+
+
+  --headingFont: "Playfair Display", Georgia, serif;
+  --bodyFont: "Raleway", Arial, sans-serif;
+
+/* 2. GENERAL STYLES */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--backgroundColor);
+  color: var(--foregroundColor);
+  font-family: var(--bodyFont);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--headingFont);
+}
+
+h1 {
+  font-size: 2rem;
+}
+
+h2 {
+  color: var(--primaryColor);
+  font-size: 1.7rem;
+}
+
+h3 {
+  font-size: 1.2rem;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--primaryColor);
+  font-weight: 600;
+}
+
+a:hover {
+  color: var(--secondaryColor);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--secondaryColor);
+  outline-offset: 3px;
+}
+
+/* 3. ACCESSIBILITY */
+
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  background-color: var(--whiteColor);
+  padding: 10px;
+}
+
+.skip-link:focus {
+  left: 10px;
+  z-index: 10;
+}
+
+/* 4. HEADER AND NAVIGATION */
+
+header {
+  background-color: var(--whiteColor);
+  padding: 20px;
+  text-align: center;
+  border-bottom: 3px solid var(--primaryColor);
+}
+
+header h1 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: var(--primaryColor);
+}
+
+nav ul {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+nav a {
+  text-decoration: none;
+  padding: 5px;
+}
+
+nav a[aria-current="page"] {
+  border-bottom: 2px solid var(--primaryColor);
+}
+
+/* 5. MAIN CONTENT */
+
+main {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+section {
+  margin: 35px 0;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #c2d0dc;
+}
+
+section:last-child {
+  border-bottom: none;
+}
+
+/* 6. BUTTON LINKS */
+
+.button {
+  display: inline-block;
+  background-color: var(--primaryColor);
+  color: var(--whiteColor);
+  padding: 10px 18px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.button:hover {
+  background-color: var(--secondaryColor);
+  color: var(--whiteColor);
+}
+
+/* 7. FEATURED IMAGES */
+
+.featured-images {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+figure {
+  margin: 0;
+}
+
+figure img {
+  width: 100%;
+}
+
+figcaption {
+  margin-top: 8px;
+  font-size: 0.85rem;
+}
+
+/* 8. PRODUCT LIST */
+
+.product-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.product-list article {
+  padding: 15px;
+  background-color: var(--whiteColor);
+  border: 1px solid #d8e4ed;
+}
+
+.product-list img {
+  width: 100%;
+}
+
+/* 9. PRODUCT COMPARISON TABLE */
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--whiteColor);
+}
+
+caption {
+  font-weight: 600;
+  padding: 10px;
+  text-align: left;
+}
+
+th,
+td {
+  border: 1px solid #9aacbc;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: var(--accentColor);
+}
+
+/* 10. FOOTER */
+
+footer {
+  background-color: var(--foregroundColor);
+  color: var(--whiteColor);
+  padding: 25px 15px;
+  text-align: center;
+}
+
+footer a {
+  color: var(--accentColor);
+}
+
+footer a:hover {
+  color: var(--whiteColor);
+}
+
+footer p {
+  margin: 8px 0;
+}
+
+/* 11. MEDIUM SCREENS */
+
+@media (min-width: 650px) {
+  nav ul {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .featured-images,
+  .product-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* 12. LARGE SCREENS */
+
+@media (min-width: 950px) {
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+    padding: 15px 5%;
+  }
+
+  header h1 {
+    margin: 0;
+  }
+
+  nav ul {
+    justify-content: flex-end;
+  }
+
+  .product-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
