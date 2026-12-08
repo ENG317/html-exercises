@@ -90,10 +90,24 @@ nav a:hover {
 
 /* this will allow for all the images to be rendered the same under a parent container that shares the same class i played around with the aspect ratio 16/9 will help to set the boards on all box img */
 
-.box--box img {
-  width: 30%;
-  display: block;
+.col--img {
+  display: flex;
+  justify-content: center;
+}
+
+.box--img {
+  width: 100%;
+  max-width: 300px;
+  height: 250px;
+  overflow: hidden;
   border-radius: 6px;
+}
+/* overflow will help the image not explode massively while the the second box directly impacts the image not just .box img container */
+
+.box--img img {
+  width: 100%;
+  height: 100%;
+  display: block;
   object-fit: cover;
 }
 /* whereas the previous media quiery helps with small devices this one will set the columns */
