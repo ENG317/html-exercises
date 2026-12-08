@@ -18,6 +18,7 @@ img {
   display: block;
   max-width: 100%;
   height: auto;
+  margin: 0 auto;
 }
 
 /* 3. Typography */
@@ -69,7 +70,7 @@ strong {
   top: 0;
 }
 
-/* Header and Navigation */
+/* 5. Header and Navigation */
 .page-header {
   padding: 1rem;
   border-bottom: 2px solid navy;
@@ -105,7 +106,7 @@ strong {
 text-decoration: underline;
 }
 
-/* Page Sections */
+/* 6. Page Sections */
 main {
   padding: 1rem;
 }
@@ -119,4 +120,49 @@ section,
   padding: 1rem;
   background-color: rgb(175, 235, 175);
   border-radius: 6px;
+}
+
+/* 7. Footer */
+footer {
+  padding: 1rem;
+  border-top: 2px solid navy;
+  font-size: 1rem;
+}
+
+footer ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+}
+
+/* 8. Wireframe for tablet */
+/*header edits*/
+@media (min-width: 768px) {
+  .page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .page-navigation ul {
+    flex-direction: row;
+    gap: 1.5rem;
+  }
+
+  /* 2-column grid layouts*/
+  .who-container, 
+  .preview-container, 
+  .topics-container,
+  .news-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 1.5rem;
+  }
+
+  /* featured cards to spread across columns */
+  .featured {
+    grid-column: 1 / -1;
+  }
 }
