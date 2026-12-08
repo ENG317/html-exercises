@@ -95,3 +95,12 @@ strong {
   margin: 0;
   list-style: none;
 }
+
+.page-navigation a {
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.page-navigation a:hover {
+text-decoration: underline;
+}
