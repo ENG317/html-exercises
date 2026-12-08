@@ -58,4 +58,12 @@ strong {
 .skip-link {
   position: absolute;
   top: -100px;
+  left: 0;
+  padding: 0.5rem 1rem;
+  background-color:#e5eceb;
+  color:#254702;
+}
+
+.skip-link:focus {
+  top: 0;
 }
