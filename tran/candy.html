@@ -4,14 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sugar Surplus</title>
-  <!--this is the font style I choose for my assignment-->
+  <!--this is the font style I choose for my assignment I placed the same one in each style sheet because they are all linked but by different style sheets-->
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 
-</head>
-<body>
-  <a href="#main-content" aria-label="Skip to the main content section">
+    <link rel="stylesheet" href="assets/css/candy.css">
+
+    <body>
+    <a href="main-content" aria-label="Skip to the main content section">
     Skip to Main Content
   </a>
-  <link rel="stylesheet" href="assets/css/candy.css"> 
+ </head>  
 
   <header>
     <nav aria-label="Main navigation">
@@ -28,38 +32,48 @@
   </ul>
 </nav>
   </header>
-
-  <main id="main-content">
-    <h1>Candy Descriptions</h1>
-
+<!--setting up for css to link via class names-->
+  <main id="main-content" class="zigzag2">
+    <div class="page-intro2">
+    <h1> Types of Sour sweets we have</h1>
     <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nisi doloribus consectetur dicta perspiciatis molestias quisquam doloremque provident fugiat id. Dolores veritatis illum quam eius quae quisquam animi maxime cupiditate non!Lorem Lorem ipsum dolor, sit amet consectetur adipisicing elit. Deserunt, illo? Ducimus vero quos voluptatibus est beatae sunt doloribus, eveniet ab eius, delectus eos. Autem explicabo dolor, ut saepe maiores voluptatibus?</p>
 
-    <section aria-label="Featured sweets">
-      <h2>Gum Drops</h2>
-    <div class="">
-      <img
-        src="assets/images/sour_gumdrops.avif"
-        alt="Colorful sour candies" height="300" width="300">
 
+    <section class="row" aria-label="Gum Drops">
+    <div class="col col--txt">  
+    <h2>Gum Drops</h2>
         <p>Our gumdrops are crafted with care, delivering that perfect balance of soft, pillowy chew and a delightful crunch from their sugar-coated exterior. 
         <p>Each bite bursts with vibrant fruit flavor — from classic cherry and lemon to tangy lime and sweet orange.</p>
         <p> Made with high-quality gelatin and natural fruit extracts, they offer a nostalgic taste that brings back childhood memories.
         <p>Whether enjoyed on their own or used as a baking decoration, our gumdrops are a colorful addition to any occasion.</p>
     </div>
-    <h2>Rainbow Stripes </h2>
-    <div class="Rainbow">
+      <div class="col col--img">
+        <div class="box box--img">
+         <img
+        src="assets/images/sour_gumdrops.avif"
+        alt="Colorful sour candies" height="300" width="300">
+    </div>
+  </div>
+</section class="row" aria-label="rainbow stripes">
+  <div class="col col--txt">
+    <h2>Rainbow Stripes</h2>
+    <p>Get ready for a chewy, colorful adventure! Our sweets are the rainbow of the candy world — soft, squishy, and packed with delicious fruit flavor in every bite.</p>
+    <p>Coated in a sweet, slightly crunchy sugar shell, they’re the perfect sweet treat for snacking, baking, or just plain fun. Cherry, lemon, lime, orange — pick your favorite or grab them all!</p>
+  </div>
+    <div class="col col--img">
+      <div class="box box--img">
       <img
         src="assets/images/Rainbow_strips.jpg"
-        alt="Rainbow candies" height="300" width="300">
-        <!--I decided to curate the same height and width for these images-->
-      <p>Get ready for a chewy, colorful adventure! Our sweets are the rainbow of the candy world — soft, squishy, and packed with delicious fruit flavor in every bite.</p>
-      <p>Coated in a sweet, slightly crunchy sugar shell, they’re the perfect sweet treat for snacking, baking, or just plain fun. Cherry, lemon, lime, orange — pick your favorite or grab them all!</p>
+        alt="Rainbow candies" 
+        height="300" 
+        width="300">
+        <!--I decided to curate the same height and width for these images-->    
     </div>
 </section>
 
-<section class="row">
+<section class="row" aria-label="gummy worms">
   <div class="col col-txt">
-      <h2>Assorted Sweets</h2>
+      <h2> Gummy Worms </h2>
         <p>Gumdrops are soft, chewy candies coated in a sweet, tangy sugar shell. 
         <p>Made with gelatin and fruit-flavored syrups, they come in a rainbow of colors and flavors.</p>
         <p>Their classic dome shape and bouncy texture make them a timeless treat for all ages.</p>
