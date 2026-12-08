@@ -54,12 +54,6 @@ nav a:hover {
   background-color: lightseagreen;
 }
 
-.related {
-  background-color: lightblue;
-  border: 1px solid cyan;
-  padding: 10px;
-}
-
 /* establishes line seperation after txt what is sour surplus*/
 .page-intro {
   border-bottom: 4px solid darkcyan; 
@@ -88,7 +82,7 @@ nav a:hover {
 
 .row--highlight{  
   flex-direction: row-reverse;
-  background-color: cyan;
+  background-color: lightgoldenrodyellow;
   border-radius: 8px;
 }
 

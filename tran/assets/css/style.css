@@ -58,6 +58,7 @@ nav a:hover {
   padding: 10px;
 }
 
+
 /* flex works better since the content doesn't need to be perfect by aliging with flex start I will need to set the margin and by having a gap allows for more cushion or room within the container to move*/ 
 .page-layout{ 
   display: flex;
@@ -69,9 +70,9 @@ nav a:hover {
   font-family: "Roboto", sans-serif;
   width: 220px;
   flex-shrink: 0;
-  background-color: cyan;
+  background-color: lightcyan;
   padding: 10px;
-  color: whitesmoke; 
+  color: darkcyan; 
 }
 
 .sidebar ul {
@@ -87,7 +88,7 @@ nav a:hover {
 /* these are Links inside the sidebar that are held in .sidebar for the color of the links*/
 .sidebar a:link,
 .sidebar a:visited {
-  color: whitesmoke;
+  color: darkcyan;
 }
 /* when the text is hovered over this changes the color of the text*/
 
