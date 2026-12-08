@@ -184,4 +184,19 @@ footer ul {
   .topics-container {
     grid-template-columns: 2fr 1fr;
   }
+
+  .topics-container .featured {
+    grid-column: 1;
+    grid-row: span 2;
+  }
+
+  .content-container {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    column-gap: 2rem;
+  }
+
+  .news-container {
+    grid-template-columns: 1fr;
+  }
 }
