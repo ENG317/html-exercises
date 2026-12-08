@@ -1,14 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
 /* I really liked this kind of style sheet so I coppied it over for reference first the planning for this for the search bars*/
-* 
-{
+*{
   box-sizing: border-box;
 }
 /* I changed the front in the example I imported this from google and want this to reflect just the nav bar*/ 
-
-@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
-* {
-  box-sizing: border-box;
-}
 
 nav {
   font-family: "Roboto", sans-serif;
@@ -54,14 +50,8 @@ nav a:hover {
   background-color: lightseagreen;
 }
 
-/* headings colors */
-h1 {
-  color: darkcyan;
-}
 
-h2{
-  color: darkcyan;
-}
+/* you can link two headings together and utlize the same color font this way*/
 
 .zigzag2 {
   max-width: 1100px;
@@ -69,11 +59,13 @@ h2{
   padding: 2rem 1rem;
 }
 .page-intro2 {
+  color: darkcyan;
   border-bottom: 4px solid darkcyan;
   padding-bottom: 1rem;
   margin-bottom: 1.5rem;
 }
-/* using flex again for the rows because it doesn't have to be set in grids */
+/* using flex again for the rows because it doesn't have to be set in like grids where there's perfect squares i perfer estimates */
+
 .row {
   display: flex;
   align-items: center;
@@ -82,14 +74,24 @@ h2{
   padding: 2rem;
   margin-bottom: 1.5rem;
 }
+.row:last-of-type{
+  border-bottom: none;
+}
+/* since I am utilizing the classname .row alot and this will run for all the lines that are .row I found that I can delete the very last border by referencing it.*/
+.row--rev2{
+  flex-direction: row-reverse;
+}
+/* since this will reverse this one singular row instead of having grids where it would be a set number and row I would have to reference individually flex allows for me to single out one by creating a custom block*/
+
 .col {
+  color: darkcyan;
   flex: 1;
 }
-/* this will allow for all the images to be rendered the same under a parent container that shares the same class i played around with the aspect ratio  */
 
-.box--img img {
-  width: 100%;
-  aspect-ratio:  16 / 9;
+/* this will allow for all the images to be rendered the same under a parent container that shares the same class i played around with the aspect ratio 16/9 will help to set the boards on all box img */
+
+.box--box img {
+  width: 30%;
   display: block;
   border-radius: 6px;
   object-fit: cover;
@@ -98,7 +100,7 @@ h2{
 
 @media (max-width: 768px) {
   .row,
-  .row--highlight {
+  .row--rev2 {
     flex-direction: column;
   }
 }
