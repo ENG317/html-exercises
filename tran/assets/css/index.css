@@ -63,11 +63,19 @@ nav a:hover {
   margin: 0 auto;
   padding: 2rem 1rem;
 }
-
-/* establishes spacing at the bottom after txt*/
-.page-intro {
-  margin-bottom: 2.5rem;
+.bored{
+   border-bottom: 4px solid darkcyan; 
+  padding-bottom: 5px;
+  margin-bottom: 8px;
 }
+
+/* establishes line seperation after txt what is sour surplus*/
+.page-intro {
+  border-bottom: 4px solid darkcyan; 
+  padding-bottom: 5px;
+  margin-bottom: 8px;
+}
+
 
 /* establishes the center and flex allows for mobility while gap and margin help establish space within fluidity*/ 
 
@@ -75,11 +83,18 @@ nav a:hover {
   display: flex;
   align-items: center;
   gap: 2rem;
+  border-bottom: 4px solid darkcyan;
   padding: 2rem;
   margin-bottom: 1.5rem;
 }
+/* rev as in reverse also kind of like rev ur engine*/
+
+.row--rev{
+  flex-direction: row-reverse;
+}
 
 /*this reverses the text and img order while allowing the background to pop*/
+
 .row--highlight{  
   flex-direction: row-reverse;
   background-color: cyan;
