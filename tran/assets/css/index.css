@@ -1,3 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+
 /* I really liked this kind of style sheet so I coppied it over for reference first the planning for this for the search bars*/
 * 
 {
@@ -5,13 +8,8 @@
 }
 /* I changed the front in the example I imported this from google and want this to reflect just the nav bar*/ 
 
-@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
-* {
-  box-sizing: border-box;
-}
-
 nav {
-  font-family: "Roboto", sans-serif;
+  font-family: "Bebas Neue", sans-serif;
   font-optical-sizing: auto;
   font-weight: 500;
   font-style: normal;
@@ -56,6 +54,7 @@ nav a:hover {
 
 /* establishes line seperation after txt what is sour surplus*/
 .page-intro {
+  font-family: "Bebas Neue", sans-serif;
   color: darkcyan;
   border-bottom: 4px solid darkcyan; 
   padding-bottom: 5px;
@@ -66,6 +65,7 @@ nav a:hover {
 /* establishes the center and flex allows for mobility while gap and margin help establish space within fluidity*/ 
 
 .row{
+  font-family: "Bebas Neue", sans-serif;
   color: darkcyan;
   display: flex;
   align-items: center;
@@ -77,6 +77,7 @@ nav a:hover {
 /* rev as in reverse also kind of like rev ur engine*/
 
 .row--rev{
+  font-family: "Bebas Neue", sans-serif;
   color: darkcyan;
   flex-direction: row-reverse;
 }
