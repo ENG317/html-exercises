@@ -101,11 +101,20 @@ nav a:hover {
   min-width: 0;
 }
 
+/* I wanted to add a border line between common allergies and the rest of the content*/ 
+
+.content h1 {
+  border-bottom: 4px solid darkcyan; 
+  padding-bottom: 5px;
+  margin-bottom: 8px;
+}
+
 article {
   margin-bottom: 1em;
 }
 
-/* by having sidebar at the bottom it connects back to the parent container and allows for the side bar to show up 100 persent */
+/* by having sidebar at the bottom it connects back to the parent container and allows for the side bar to show up I decided a width of 30% was best and a hieght of 100% to elogate the rest */
 .sidebar{
   width: 30%
+  height: 100%
 }
