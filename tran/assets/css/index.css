@@ -29,7 +29,7 @@ a:visited {
   color: black;
 }
 
-/* navigation and asside changes*/
+/* navigation and asside changes I made after pulling from the example*/
 
 nav ul,
 aside ul {
@@ -57,3 +57,26 @@ nav a:hover {
   border: 1px solid cyan;
   padding: 10px;
 }
+
+.zigzag {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+/* establishes spacing at the bottom after txt*/
+.page-intro {
+  margin-bottom: 2.5rem;
+}
+
+/* establishes the center and flex allows for mobility while gap and margin help establish space within fluidity*/ 
+
+.row{
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+  
