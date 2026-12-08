@@ -86,11 +86,19 @@ h2{
   flex: 1;
 }
 /* this will allow for all the images to be rendered the same under a parent container that shares the same class i played around with the aspect ratio  */
+
 .box--img img {
   width: 100%;
-  aspect-ratio:  0 / 0;
+  aspect-ratio:  16 / 9;
   display: block;
   border-radius: 6px;
   object-fit: cover;
 }
-/* whereas the previous media quiery 
+/* whereas the previous media quiery helps with small devices this one will set the columns */
+
+@media (max-width: 768px) {
+  .row,
+  .row--highlight {
+    flex-direction: column;
+  }
+}
