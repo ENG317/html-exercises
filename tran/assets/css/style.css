@@ -81,8 +81,9 @@ nav a:hover {
   margin: 12px 0 0;
 }
 
+/* adds space at the bottom of the link*/
 .sidebar li {
-  margin-bottom: 10px;
+  margin-bottom: 5px;
 }
 
 /* these are Links inside the sidebar that are held in .sidebar for the color of the links*/
@@ -95,9 +96,10 @@ nav a:hover {
 .sidebar a:hover {
   color: gold;
 }
-/* this brings this back to the main content of the page and having flex and one and min width at 0 is just auto setting*/
+/* this brings this back to the main content of the page and having flex and one and min width at 0 is just auto setting but ties back to the main content of the page*/
 
 .content{
+  color: lightcoral;
   flex: 1;
   min-width: 0;
 }
