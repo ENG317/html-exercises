@@ -103,21 +103,7 @@ nav a:hover {
   border-radius: 6px;
   object-fit: cover; 
 }
-/* this is just for the sour candy image to fit it better to frame and centers the image*/
 
-.SCcol--img {
-  flex: 1;
-  display: flex;
-  justify-content: center;
-}
-
-.SCbox--img img {
-  width: 100%;
-  max-width: 284px; /* this adjusts the image for sour candies*/
-  height: auto;
-  display: block;
-  border-radius: 6px;
-}
 /* I was utilizing media to fit better on smaller screens */
 @media (max-width: 768px) {
   .row,
