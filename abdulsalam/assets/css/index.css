@@ -1,0 +1,306 @@
+/* ==========================================================================
+   FONTS
+   ========================================================================== */
+@import url("https://fonts.googleapis.com/css2?family=Boldonse&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+/* ==========================================================================
+   VARIABLES
+   ========================================================================== */
+:root {
+  /* typography */
+  --bodyFont: "Roboto", sans-serif;
+  --headingFont: "Boldonse", serif;
+  --linkFont: "Quicksand", sans-serif;
+
+  /* surfaces */
+  --color-cream: rgb(255, 244, 239);
+  --color-peach-soft: #fbe3d3;
+  --color-nav-bg: #892e1c;
+  --color-card-bg: #ffffff;
+
+  /* text */
+  --color-brown-deep: #5c2217;
+  --color-brown: #892e1c;
+  --color-link: #006ba6;
+
+  /* headings and accents */
+  --color-h1: #dc1f3f;
+  --color-h2: #ee4b6a;
+  --color-h3: #a8431b;
+  --color-accent: #ef8354;
+
+  /* borders */
+  --color-border-subtle: #eac8b8;
+}
+
+/* ==========================================================================
+   BASE / DEFAULT TAG SELECTORS
+   ========================================================================== */
+body {
+  font-family: var(--bodyFont);
+  font-size: 18px;
+  background-color: var(--color-cream);
+  margin: 0;
+}
+
+a {
+  color: var(--color-link);
+  font-family: var(--linkFont);
+}
+
+img {
+  width: 100%;
+  height: 100%;
+}
+
+footer {
+  background-color: var(--color-nav-bg);
+  color: var(--color-cream);
+  font-family: var(--linkFont);
+  padding: 1rem 3rem;
+}
+
+footer a {
+  color: var(--color-cream);
+}
+
+/* ==========================================================================
+   TYPOGRAPHY
+   ========================================================================== */
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--headingFont);
+}
+
+h1 {
+  color: var(--color-h1);
+  font-size: 2.5rem;
+}
+
+h2 {
+  color: var(--color-h2);
+  font-size: 1.75rem;
+}
+
+h3,
+h4 {
+  color: var(--color-h3);
+}
+
+/* ==========================================================================
+   LAYOUT / GRID
+   ========================================================================== */
+.main-body-grid {
+  display: grid;
+  grid-template-columns: 1fr 4fr;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+/* ==========================================================================
+   COMPONENTS
+   ========================================================================== */
+/* ---------- gotten from demo file linked in moodle ---------- */
+/* Skip Link */
+a.skip-link {
+  /* absolute positions the element to the viewport instead of the container element */
+  position: absolute;
+  /* Rules below position the skip link way way way out off of the viewport, so the link effectively 'disappears' for those who do not use ARIA technologies */
+  left: -999px;
+  width: 1px;
+  height: 1px;
+  top: auto;
+}
+/* When the skip link has the condition of being focused by the ARIA tech (:focus), we bring it back into the viewport by reverting it to an inline-block element that can also be perceived visually.  */
+a.skip-link:focus {
+  color: black;
+  display: inline-block;
+  height: auto;
+  width: auto;
+  position: static;
+  margin: auto;
+}
+
+/* ---------- primary navigation ---------- */
+#primary-nav {
+  background-color: var(--color-nav-bg);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 2rem;
+  justify-content: flex-start;
+  align-items: center;
+  font-size: 110%;
+
+  list-style: none;
+  margin: 0;
+  padding: 0.75rem 3rem;
+
+  a {
+    color: var(--color-cream);
+    text-decoration: none;
+    padding: 0.25rem 0;
+    border-bottom: 2px solid transparent;
+  }
+
+  a:hover,
+  a:focus-visible {
+    border-bottom-color: var(--color-accent);
+  }
+
+  a#current {
+    border-bottom-color: var(--color-h2);
+    font-weight: 600;
+  }
+}
+
+/* ---------- header ---------- */
+header {
+  background-color: var(--color-cream);
+  padding: 1.5rem 3rem 1rem;
+}
+
+header h1 {
+  margin: 0;
+}
+
+/* ---------- main content ---------- */
+main {
+  background-color: var(--color-cream);
+  padding: 0 3rem 3rem;
+}
+
+/* ---------- aside / table of contents ---------- */
+aside {
+  background-color: var(--color-peach-soft);
+  color: var(--color-brown-deep);
+  padding: 1.5rem 1.25rem;
+  border-right: 1px solid var(--color-border-subtle);
+
+  nav {
+    position: sticky;
+    top: 1rem;
+  }
+
+  h2 {
+    color: var(--color-brown);
+    font-size: 1.1rem;
+    text-align: left;
+    margin: 0 0 1rem;
+  }
+
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.25rem;
+  }
+
+  a {
+    display: block;
+    padding: 0.5rem 0.75rem;
+    color: var(--color-brown-deep);
+    text-decoration: none;
+    border-left: 3px solid transparent;
+    border-radius: 0 6px 6px 0;
+  }
+
+  a:hover,
+  a:focus-visible {
+    background-color: var(--color-cream);
+    border-left-color: var(--color-accent);
+  }
+}
+
+/* ---------- cards ---------- */
+.card {
+  background-color: var(--color-card-bg);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+
+  p {
+    margin: 0;
+  }
+}
+
+.card-icon {
+  display: grid;
+  place-items: center;
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  background-color: var(--color-peach-soft);
+
+  img {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+.card-title {
+  color: var(--color-h3);
+  font-size: 1.25rem;
+  margin: 0 0 0.75rem;
+}
+
+/* ==========================================================================
+   MEDIA QUERIES
+   ========================================================================== */
+
+/* ---------- tablet: 1024px and down ---------- */
+@media only screen and (max-width: 1024px) {
+  img {
+    width: 80px;
+    height: 80px;
+  }
+  .main-body-grid {
+    grid-template-columns: 1fr 3fr;
+  }
+
+  main {
+    padding: 0 2rem 2rem;
+  }
+
+  header,
+  #primary-nav {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+/* ---------- phone: 650px and down ---------- */
+@media only screen and (max-width: 650px) {
+  img {
+    width: 40px;
+    height: 40px;
+  }
+  .main-body-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  main {
+    padding: 0 1.5rem 1.5rem;
+  }
+
+  aside {
+    border-right: none;
+    border-bottom: 1px solid var(--color-border-subtle);
+
+    nav {
+      position: static;
+    }
+  }
+}
