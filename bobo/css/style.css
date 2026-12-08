@@ -1,20 +1,55 @@
 /* Making Cents - Main Stylesheet */
-/* Upload fonts */
+/* 1. Import Fonts */
 @import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap");
 
-/*Styles for page*/
+/*2. Base Styles */
 * {
   box-sizing: border-box;
 }
 
 body {
   margin: 0;
-  background-color: #F8F8FF;
-  color: #336600;
+  background-color: #e5eceb;
+  color: #254702;
 }
 
 img {
   display: block;
   max-width: 100%;
   height: auto;
+}
+
+/* 3. Typography */
+body {
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Playfair Display", serif;
+  color: navy;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 2rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+}
+
+a {
+  color: #254702;
+}
+
+strong {
+  font-weight: 600;
 }
