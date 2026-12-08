@@ -91,3 +91,11 @@ nav a:hover {
 .col{
   flex: 1; 
 }
+
+.box--img img {
+  width: 100%;
+  height:auto
+  display: block; 
+  border-radius: 6px;
+  object-fit: cover; 
+}
