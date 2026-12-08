@@ -137,7 +137,7 @@ footer ul {
   padding: 0;
 }
 
-/* 8. Wireframe for tablet */
+/* 8. Media query for tablet */
 /*header edits*/
 @media (min-width: 768px) {
   .page-header {
@@ -164,5 +164,24 @@ footer ul {
   /* featured cards to spread across columns */
   .featured {
     grid-column: 1 / -1;
+  }
+}
+
+/* 9. Media query for laptop */
+@media (min-width: 1024px) {
+  .welcome {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .welcome .multimedia-container,
+  .welceome .textual-container {
+    flex: 1;
+  }
+
+  .topics-container {
+    grid-template-columns: 2fr 1fr;
   }
 }
