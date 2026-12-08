@@ -79,4 +79,15 @@ nav a:hover {
   margin-bottom: 1.5rem;
 }
 
-  
+/*this reverses the text and img order while allowing the background to pop*/
+.row--highlight{  
+  flex-direction: row-reverse;
+  background-color: cyan;
+  border-radius: 8px;
+}
+
+/* in correspondent to column column establishing flex first then the rest in the container such as the image*/ 
+
+.col{
+  flex: 1; 
+}
