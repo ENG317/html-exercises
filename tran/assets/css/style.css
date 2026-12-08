@@ -72,7 +72,7 @@ nav a:hover {
   flex-shrink: 0;
   background-color: lightcyan;
   padding: 10px;
-  color: darkcyan; 
+  color: lightcoral; 
 }
 
 .sidebar ul {
@@ -114,7 +114,7 @@ article {
   margin-bottom: 1em;
 }
 
-/* by having sidebar at the bottom it connects back to the parent container and allows for the side bar to show up I decided a width of 30% was best and a hieght of 100% to elogate the rest */
+/* by having sidebar at the bottom it connects back to the parent container and allows for the side bar to show up I decided a width of 30% was best and a hieght of 100% to elogate the rest I learned from the css 2 sizing units*/
 .sidebar{
   width: 30%
   height: 100%
