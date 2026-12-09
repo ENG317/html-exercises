@@ -1,9 +1,16 @@
 /* Making Cents - Main Stylesheet */
 
+/* LINDGREN:
+  - :root: Would have liked to see you reuse the style guide/variable approach here.
+  - Also, I would've liked to see you apply CSS nesting, where appropriate
+*/
+
 /* 1. Import Fonts */
 @import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap");
 
 /*2. Base Styles */
+
+/* LINDGREN: Do you know what this does? We didn't cover it in class, and I'm not sure it will do much for you, sine your not using percentage-based design patterns. */
 * {
   box-sizing: border-box;
 }
@@ -18,10 +25,13 @@ img {
   display: block;
   max-width: 100%;
   height: auto;
-  margin: 0 auto;
+  /* LINDGREN: You wouldn't want to make this a default to overwrite all the time */
+  /* margin: 0 auto; */
 }
 
 /* 3. Typography */
+
+/* Font families */
 body {
   font-family: "Source Sans 3", sans-serif;
   font-size: 1rem;
@@ -36,25 +46,18 @@ h3 {
   line-height: 1.2;
 }
 
-h1 {
-  font-size: 2rem;
-}
+/* Font sizing */
+h1 { font-size: 2rem; }
+h2 { font-size: 1.5rem; }
+h3 { font-size: 1.25rem; }
 
-h2 {
-  font-size: 1.5rem;
-}
+/* Other font styling */
 
-h3 {
-  font-size: 1.25rem;
-}
+strong { font-weight: 600; }
 
-a {
-  color: #254702;
-}
+/* ANCHORS */
 
-strong {
-  font-weight: 600;
-}
+a { color: #254702; }
 
 /* 4. Skip Link */
 .skip-link {
@@ -89,9 +92,10 @@ strong {
 }
 
 .page-navigation ul {
-  display: flex;
+  /* LINDGREN: Rely on default behavior for mobile-first */
+  /* display: flex;
   flex-direction: column;
-  gap: 0.5rem;
+  gap: 0.5rem; */
   padding: 0.5rem;
   margin: 0;
   list-style: none;
@@ -147,7 +151,10 @@ footer ul {
   }
 
   .page-navigation ul {
-    flex-direction: row;
+    /* LINDGREN: Now, use flexbox */
+    display: flex;
+    /* LINDGREN: row is the default, which you needn't overwrite now */
+    /* flex-direction: row; */
     gap: 1.5rem;
   }
 
