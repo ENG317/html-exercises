@@ -1,0 +1,497 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Space+Grotesk:wght@300..700&display=swap");
+
+:root {
+  --bg-page: #16171a;
+  --bg-surface: #1f2126;
+  --border: #2e3138;
+  --text-primary: #ecebe6;
+  --text-secondary: #a6a59e;
+  --accent-soft: #9ec5ab;
+  --accent-hover: #bfe0ca;
+}
+
+/* background and page */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0 20px;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-soft);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* main */
+
+h1,
+h2,
+h3 {
+  font-family: "Playfair Display", Georgia, serif;
+  color: var(--text-primary);
+  font-weight: 600;
+  line-height: 1.3;
+  margin-top: 0;
+}
+
+h1 {
+  font-size: 38px;
+  margin-bottom: 8px;
+}
+
+h2 {
+  font-size: 24px;
+  margin-bottom: 14px;
+  color: var(--accent-soft);
+}
+
+main > header p {
+  font-size: 18px;
+  color: var(--text-secondary);
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+/* boxes and containers and such */
+main {
+  max-width: 700px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+main > header {
+  padding: 8px 4px 12px;
+}
+
+section {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 28px 32px;
+}
+
+main section:last-of-type {
+  text-align: center;
+}
+
+/* Typography and spacing */
+strong {
+  font-weight: 600;
+  color: #f7f6f2;
+}
+
+main a,
+footer a {
+  color: var(--accent-soft);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+  transition: color 0.2s ease;
+}
+
+main a:hover,
+footer a:hover {
+  color: var(--accent-hover);
+}
+
+ul,
+ol {
+  margin-top: 0;
+  margin-bottom: 20px;
+  padding-left: 22px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+li > ul {
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+/* images */
+figure {
+  margin: 24px 0 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+figure img {
+  display: block;
+  align-self: center;
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+figcaption {
+  font-size: 14px;
+  color: var(--text-secondary);
+  align-self: flex-end;
+}
+
+/* skip link*/
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+  padding: 10px 18px;
+  background-color: var(--accent-soft);
+  color: var(--bg-page);
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 12px;
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 16px;
+}
+
+/* nav*/
+nav {
+  max-width: 700px;
+  margin: 28px auto 32px;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+nav li {
+  margin-bottom: 0;
+}
+
+nav li:nth-child(3) {
+  flex-basis: 100%;
+}
+
+nav a {
+  display: inline-block;
+  padding: 8px 18px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  border-radius: 50px;
+  white-space: nowrap;
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+
+nav a:hover {
+  color: var(--text-primary);
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+nav a[aria-current="page"] {
+  background-color: var(--border);
+  color: var(--text-primary);
+}
+
+/* suki page */
+main.suki-page > header {
+  text-align: left;
+  width: 100%;
+}
+
+.suki-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+}
+
+.suki-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition:
+    color 2.5s ease,
+    filter 2.5s ease;
+}
+
+.suki-key {
+  position: static;
+  width: 100%;
+  max-width: 320px;
+  margin: 0 auto;
+}
+
+/* ================================================================== */
+/* suki interactive/appearance code */
+/* ================================================================== */
+
+/* Inner SVG size */
+.suki-star {
+  display: block;
+  align-self: center;
+  margin: auto;
+  width: 300px;
+  height: 300px;
+}
+/* 6 Mood Colours */
+.suki-wrapper.green {
+  color: #8fcd7a;
+  filter: drop-shadow(0 0 28px #8ab17d);
+}
+
+.suki-wrapper.orange {
+  color: #f4a261;
+  filter: drop-shadow(0 0 28px #f4a261);
+}
+
+.suki-wrapper.yellow {
+  color: #e9c46a;
+  filter: drop-shadow(0 0 28px #e9c46a);
+}
+
+.suki-wrapper.blue {
+  color: #7ea8be;
+  filter: drop-shadow(0 0 28px #7ea8be);
+}
+
+.suki-wrapper.pink {
+  color: #e5989b;
+  filter: drop-shadow(0 0 28px #e5989b);
+}
+
+.suki-wrapper.purple {
+  color: #b594b6;
+  filter: drop-shadow(0 0 28px #b594b6);
+}
+/* key placement */
+.suki-key {
+  top: 10px;
+  right: 10px;
+  background-color: #16171a;
+  border: 1px solid #2e3138;
+  border-radius: 8px;
+  padding: 8px 8px;
+  width: auto;
+  max-width: 240px;
+  text-align: left;
+  font-size: 15px;
+  line-height: 1.3;
+  color: #a6a59e;
+  box-shadow: 0 0 15px rgba(158, 197, 171, 0.1);
+}
+
+.suki-key-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #ecebe6;
+  margin-bottom: 5px;
+}
+
+.suki-key ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.suki-key li {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 4px;
+}
+
+.suki-key li:last-child {
+  margin-bottom: 0;
+}
+
+.key-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.key-dot.orange {
+  background-color: #f4a261;
+  box-shadow: 0 0 6px #f4a261;
+}
+
+.key-dot.yellow {
+  background-color: #e9c46a;
+  box-shadow: 0 0 6px #e9c46a;
+}
+
+.key-dot.green {
+  background-color: #8fcd7a;
+  box-shadow: 0 0 6px #8fcd7a;
+}
+
+.key-dot.blue {
+  background-color: #7ea8be;
+  box-shadow: 0 0 6px #7ea8be;
+}
+
+.key-dot.pink {
+  background-color: #e5989b;
+  box-shadow: 0 0 6px #e5989b;
+}
+
+.key-dot.purple {
+  background-color: #b594b6;
+  box-shadow: 0 0 6px #b594b6;
+}
+
+/* footer */
+footer {
+  max-width: 700px;
+  margin: 48px auto 40px;
+  padding-top: 24px;
+  border-top: 1px solid #2e3138;
+  text-align: center;
+  font-size: 14px;
+  color: #a6a59e;
+}
+
+/* media queries */
+
+/* tablet */
+@media (min-width: 600px) {
+  main.visual-grid {
+    max-width: 1024px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    align-items: stretch;
+  }
+
+  .suki-star {
+    width: 400px;
+    height: 400px;
+  }
+
+  main.visual-grid {
+    grid-template-rows: auto auto auto 1fr;
+  }
+  main.visual-grid > header {
+    grid-column: 1 / -1;
+  }
+
+  main.visual-grid > section.tall-card {
+    grid-column: 1;
+    grid-row: 3 / 5;
+  }
+
+  main.visual-grid > section.back-to-suki {
+    grid-column: 2;
+    grid-row: 4;
+    align-self: start;
+    text-align: center;
+  }
+
+  .suki-key {
+    top: 0;
+    right: 0;
+    width: auto;
+    max-width: 240px;
+    margin: 0;
+    font-size: 20px;
+    padding: 14px 18px;
+  }
+
+  nav {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    max-width: 1024px;
+  }
+
+  nav ul {
+    flex-wrap: nowrap;
+    padding: 6px;
+    gap: 6px;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-radius: 50px;
+  }
+
+  nav li:nth-child(3) {
+    flex-basis: auto;
+  }
+
+  nav a {
+    background-color: transparent;
+    border: none;
+  }
+}
+/* desktop */
+@media (min-width: 1025px) {
+  nav,
+  main,
+  footer {
+    width: 100%;
+    max-width: 1025px;
+    margin-inline: auto;
+  }
+  nav {
+    display: flex;
+    justify-content: flex-start;
+    padding-inline: 0;
+    max-width: 1025px;
+  }
+  .suki-stage {
+    position: relative;
+    min-height: 520px;
+    justify-content: center;
+  }
+  .suki-star {
+    width: 500px;
+    height: 500px;
+  }
+  .suki-key {
+    position: fixed;
+    top: 24px;
+    right: 24px;
+    width: auto;
+    max-width: 240px;
+    margin: 0;
+    font-size: 20px;
+    padding: 14px 18px;
+  }
+  .suki-key-title {
+    font-size: 25px;
+    margin-bottom: 8px;
+  }
+}
