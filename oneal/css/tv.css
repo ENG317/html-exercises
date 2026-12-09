@@ -1,0 +1,198 @@
+@import url("https://googleapis.com");
+
+body {
+  background-color: #000000;
+  background-image: repeating-conic-gradient(#000000 0% 25%, #a00000 0% 50%);
+  background-size: 120px 120px;
+  color: #111111;
+  font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Skip Link */
+a.skip-to-link {
+  /* absolute positions the element to the viewport instead of the container element */
+  position: absolute;
+  /* Rules below position the skip link way way way out off of the viewport, so the link effectively 'disappears' for those who do not use ARIA technologies */
+  left: -999px;
+  width: 1px;
+  height: 1px;
+  top: auto;
+}
+/* When the skip link has the condition of being focused by the ARIA tech (:focus), we bring it back into the viewport by reverting it to an inline-block element that can also be perceived visually.  */
+a.skip-to-link:focus {
+  color: black;
+  display: inline-block;
+  height: auto;
+  width: auto;
+  position: static;
+  margin: auto;
+}
+
+header {
+  background-color: #f5e022;
+  border: 8px double #000000;
+  max-width: 950px;
+  margin: 0 auto 15px auto;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  text-align: center;
+}
+
+header h1 {
+  font-family: "Courier Prime", "Courier New", Courier, monospace;
+  font-size: 68px;
+  color: #ac0909;
+  margin: 0;
+  letter-spacing: 2px;
+  line-height: 1;
+}
+
+/* Navigation Bar */
+nav {
+  background-color: #d1d401;
+  border: 2px solid #000000;
+  max-width: 890px;
+  margin: 0 auto 20px auto;
+  text-align: center;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  display: inline-block;
+  border-right: 1px solid #000000;
+}
+
+nav li:last-child {
+  border-right: none;
+}
+
+nav a {
+  display: block;
+  color: #000000;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 10px 18px;
+}
+
+nav a:hover {
+  background-color: #000000;
+  color: #f5e022;
+  text-decoration: underline;
+}
+
+/* Main layout container */
+main {
+  max-width: 950px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* Introduction Box */
+.intro-box {
+  background-color: #f5e022;
+  border: 6px double #000000;
+  padding: 25px;
+  box-shadow: 8px 8px 0px #a00000;
+}
+
+.intro-box h2 {
+  margin-top: 0;
+  border-bottom: 2px solid #000000;
+  padding-bottom: 8px;
+}
+
+/* 2. Actual Reviews Section */
+.reviews-container {
+  background-color: #ffffff;
+  border: 6px solid #000000;
+  padding: 25px;
+}
+
+.reviews-container > h2 {
+  margin-top: 0;
+  text-transform: uppercase;
+  border-bottom: 4px double #000000;
+  padding-bottom: 10px;
+}
+
+/* Reviews section */
+.reviews-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 columns */
+  gap: 20px; /* Space between columns and rows */
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.review-box {
+  background-color: #ffe46a;
+  border: 2px solid #000000;
+  border-left: 8px solid #eb0800;
+  border-radius: 6px;
+  padding: 20px;
+
+  /* animation */
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.review-box:hover {
+  /* Scales up box */
+  transform: scale(1.03);
+
+  /* Adds a bold shadow to border */
+  box-shadow: 6px 6px 0px #000000;
+}
+
+.review-box h3 {
+  margin: 0 0 5px 0;
+  font-size: 1.5rem;
+}
+
+.review-subtitle {
+  font-style: italic;
+  font-weight: bold;
+  color: #555555;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+/* Mobile screen fix */
+@media (max-width: 768px) {
+  .reviews-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Footer Box */
+footer {
+  background-color: #f5e022;
+  border: 4px double #000000;
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 15px 25px;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+footer p {
+  margin: 0;
+}

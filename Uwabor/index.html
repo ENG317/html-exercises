@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="css/home.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <a href="#main-content" class="skip-link"> Skip to Main Content </a>
+    <main id="main-content"></main>
+
+    <header class="site-header" aria-labelledby="Emily Uwabor Portfolio">
+      <div class="title-container">
+        <img
+          src="assets/images/animated_birds_banner.png"
+          aria-label="flappy-birds"
+          class="moving-banner"
+          width="150"
+          height="150"
+        />
+        <h1 id="Emily Uwabor Portfolio">Welcome to My Portfolio</h1>
+      </div>
+
+      <nav class="navbar" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="paintings.html">Paintings</a></li>
+          <li><a href="contactme.html">Contact Me</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="about-me" aria-labelledby="about-me-heading">
+        <img
+          src="assets/images/Uwabor_Portfolio_Headshot_1024x1024.png"
+          class="left-img"
+          alt="Headshot image of Emily Uwabor"
+          srcset="
+            assets/images/Uwabor_Portfolio_Headshot_512x512.png    512w,
+            assets/images/Uwabor_Portfolio_Headshot_1024x1024.png 1024w,
+            assets/images/Uwabor_Portfolio_Headshot_2048x2048.png 2048w
+          "
+          sizes="(max-width: 768px) 80vw, 450px"
+        />
+
+        <div>
+          <h2 id="about-me-heading">About Me</h2>
+          <p>
+            Hello! My name is Emily Uwabor, and I am a passionate artist and
+            creative individual. I have always been drawn to the world of art,
+            and I find joy in expressing myself through various mediums. My
+            artistic journey has allowed me to explore different styles and
+            techniques, constantly pushing the boundaries of my creativity. I
+            believe that art has the power to inspire, provoke thought, and
+            evoke emotions, and I strive to create pieces that resonate with
+            viewers on a personal level. Through my portfolio, I hope to share
+            my artistic vision and connect with fellow art enthusiasts who
+            appreciate the beauty and depth of visual expression.
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>2026 My Portfolio</p>
+      <a href="assets/wireframes/ENG-317-HL-Content-Priority-Guide.pdf">
+        Priority Guide
+      </a>
+      <a href="assets/wireframes/HomeWireframe.png"> Wireframes </a>
+    </footer>
+  </body>
+</html>

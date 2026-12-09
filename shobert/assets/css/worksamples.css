@@ -1,0 +1,669 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Quicksand:wght@300..700&display=swap');
+
+:root {
+  --backgroundColor: #B8A7B8;
+  --foregroundColor: #330633;
+
+  --primaryColor: #855B85;
+  --primaryShade1: #c5a9c5;
+  --primaryShade2: #b890b8;
+  --primaryShade3: #ae78ae;
+  --primaryShade4: #7f3e7f;
+  --primaryShade5: #612161;
+
+  --secondaryColor: #522852;
+  --secondaryShade1: #979297;
+  --secondaryShade2: #634d63;
+  --secondaryShade3: #563456;
+  --secondaryShade4: #4f184f;
+  --secondaryShade5: #4a0b4a;
+
+  --accentColor: #415240;
+  --accentShade1: #7AB873;
+  --accentShade2: #6F856D;
+  --accentShade3: #415240;
+  --accentShade4: #20331E;
+  --accentShade5: #173313;
+
+  --accent2Color: #9FA3B8;
+  --accent2Shade1: #a9abb1;
+  --accent2Shade2: #7680b1;
+  --accent2Shade3: #5c6ab4;
+  --accent2Shade4: #263dae;
+  --accent2Shade5: #0a26af;
+
+  --neutralShade1: #f2f2f2;
+  --neutralShade2: #e8e9e9;
+  --neutralShade3: #d1d3d4;
+  --neutralShade4: #babdbf;
+  --neutralShade5: #808488;
+  --neutralShade6: #666a6d;
+  --neutralShade7: #4d5052;
+  --neutralShade8: #212122;
+
+  --grayColor: #999;
+  --lightGrayColor: #ddd;
+
+  /* Fonts */
+  --copyFontFamily: "Quicksand", sans-serif;
+  --headingFontFamily: "Cormorant Garamond", serif;
+  /* Change default root font size (16px), if desired */
+  font-size: 18px;
+
+  /* You can also use it for generally applied sizing and spacing. */
+  --borderRadius: 6px;
+  --boxShadow: 0 2px 5px rgba(#333, 0.2);
+}
+
+/* GENERAL COLOR SCHEME */
+body {
+  background: var(--backgroundColor);
+  color: var(--foregroundColor);
+}
+
+/*==========
+  TYPOGRAPHY
+===========*/
+
+/* Font Families */
+body {
+  font-family: var(--copyFontFamily);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--headingFontFamily);
+}
+
+/* Emphasis and Bolding */
+strong {
+  font-weight: 500;
+}
+
+em {
+  font-style: italic;
+}
+
+/* Font Weight, Sizing & Spacing */
+body {
+  font-weight: 300;
+  line-height: 1.5;
+  transition: all 0.3s ease;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  font-weight: 700;
+  /* Check out the clamp() method! */
+  font-size: clamp(2.5rem, 3rem, 3.5rem);
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+h2 {
+  font-weight: 500;
+  font-size: clamp(1.75rem, 2rem, 2.5rem);
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+h3 {
+  font-weight: 500;
+  font-size: clamp(1.25rem, 1.5rem, 1.75rem);
+  line-height: 1.2;
+}
+
+h4 {
+  font-weight: 300;
+  font-size: clamp(1.25rem, 1.5rem, 1.75rem);
+  line-height: 1.2;
+  font-style: italic;
+}
+
+h5 {
+  font-weight: 300;
+  font-size: 1.05rem;
+  line-height: 1.2;
+}
+
+h6 {
+  font-weight: 200;
+  font-size: 1.05rem;
+  line-height: 1.2;
+}
+
+a {
+  font-weight: 500;
+}
+
+/* Default Font Colors & Styling */
+
+/* default links */
+a {
+  color: var(--foregroundColor);
+  /* border-bottom: 2px dashed; */
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+a:hover {
+  background-color: var(--primaryShade2);
+  border-bottom: 3px solid var(--secondaryShade5);
+  transition: 0.4s;
+}
+
+/* primary color links */
+a.primary {
+  color: var(--primaryColor);
+  border-bottom: 2px dashed;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+a.primary:hover {
+  color: var(--primaryShade1);
+  background-color: var(--primaryShade4);
+  border-bottom: 3px solid var(--secondaryColor);
+  transition: 0.4s;
+}
+
+/* secondary color links */
+a.secondary {
+  color: var(--secondaryShade5);
+  border-bottom: 2px dashed;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+a.secondary:hover {
+  color: var(--secondaryShade1);
+  background-color: var(--secondaryShade5);
+  border-bottom: 3px solid var(--primaryColor);
+  transition: 0.4s;
+}
+
+/* Fixed header and nav */
+
+.top-grid {
+  display: grid;
+  grid-template-columns: 100%;
+  grid-template-rows: repeat (3, 100px);
+  position: fixed;
+  width: 100%;
+  margin: 0;
+  border: 0;
+  padding: 0;
+  top: 0;
+  z-index: 100;
+}
+
+.skip-link {
+  background-color: var(--primaryShade2);
+  grid-row: 1 / 2;
+  font-size: 0.5rem;
+  width: 100%;
+  color: var(--primaryShade2);
+}
+
+.title {
+  width: 100%;
+  background-color: var(--primaryShade2);
+  text-align: center;
+  grid-row: 2 / 3;
+  margin: 0;
+}
+
+.nav ul {
+  list-style-type: none;
+  background-color: var(--primaryShade4);
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  grid-row: 3 / 4;
+}
+
+.nav li a {
+  display: block;
+  margin: 0 10px;
+  padding: 8px 20px;
+  text-decoration: none;
+  grid-row: 3 / 4;
+}
+
+/* Adjust content to fixed nav */
+
+.content {
+  margin-top: 121px;
+}
+
+/* Intro section */
+
+.worksamples {
+  background-color: var(--accentShade2);
+  text-align: center;
+  width: auto;
+}
+
+.worksamplestext {
+  margin: 20px;
+  text-align: center;
+}
+
+/* Make two grids side by side */
+
+.twogrids {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.smallgrid {
+  display: grid;
+  grid-template-rows: auto;
+}
+
+/* Marketing section*/
+
+.marketing {
+  grid-column: 1 / 2;
+  grid-row: 3 / 4;
+  justify-self: center;
+  align-self: center;
+  border: 3px dashed var(--primaryShade4);
+  background-color: var(--primaryShade1);
+  border-radius: 50%;
+  padding: 30px 60px;
+  text-align: center;
+  margin: 20px;
+  font-size: xx-large;
+}
+
+.link1 {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 160px;
+  padding: 16px;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 8px;
+  color: white;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.2s, filter 0.2s;
+  margin: 25px;
+}
+
+.link1::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgba(51, 6, 51, 0.6), rgba(51, 6, 51, 0.6));
+  z-index: -1;
+}
+
+.link1 n span {
+  position: relative;
+  z-index: 2;
+}
+
+.link2 {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 160px;
+  padding: 16px;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 8px;
+  color: white;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.2s, filter 0.2s;
+  margin: 25px;
+}
+
+.link2::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgba(51, 6, 51, 0.6), rgba(51, 6, 51, 0.6));
+  z-index: -1;
+}
+
+.link2 n span {
+  position: relative;
+  z-index: 2;
+}
+
+.link3 {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 160px;
+  padding: 16px;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 8px;
+  color: white;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.2s, filter 0.2s;
+  margin: 25px;
+}
+
+.link3::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgba(51, 6, 51, 0.6), rgba(51, 6, 51, 0.6));
+  z-index: -1;
+}
+
+.link3 n span {
+  position: relative;
+  z-index: 2;
+}
+
+.link4 {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 160px;
+  padding: 16px;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 8px;
+  color: white;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.2s, filter 0.2s;
+  margin: 25px;
+}
+
+.link4::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgba(51, 6, 51, 0.6), rgba(51, 6, 51, 0.6));
+  z-index: -1;
+}
+
+.link4 n span {
+  position: relative;
+  z-index: 2;
+}
+
+/* Writing section */
+
+.writing {
+  grid-column: 1 / 2;
+  grid-row: 3 / 4;
+  justify-self: center;
+  align-self: center;
+  border: 3px dashed var(--primaryShade4);
+  background-color: var(--primaryShade1);
+  border-radius: 50%;
+  padding: 30px 60px;
+  text-align: center;
+  margin: 20px;
+  font-size: xx-large;
+}
+
+.link5 {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 160px;
+  padding: 16px;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 8px;
+  color: white;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.2s, filter 0.2s;
+  margin: 25px;
+}
+
+.link5::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgba(51, 6, 51, 0.6), rgba(51, 6, 51, 0.6));
+  z-index: -1;
+}
+
+.link5 n span {
+  position: relative;
+  z-index: 2;
+}
+
+.link6 {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 160px;
+  padding: 16px;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 8px;
+  color: white;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.2s, filter 0.2s;
+  margin: 25px;
+}
+
+.link6::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgba(51, 6, 51, 0.6), rgba(51, 6, 51, 0.6));
+  z-index: -1;
+}
+
+.link6 n span {
+  position: relative;
+  z-index: 2;
+}
+
+.link7 {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 160px;
+  padding: 16px;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 8px;
+  color: white;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.2s, filter 0.2s;
+  margin: 25px;
+}
+
+.link7::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgba(51, 6, 51, 0.6), rgba(51, 6, 51, 0.6));
+  z-index: -1;
+}
+
+.link7 n span {
+  position: relative;
+  z-index: 2;
+}
+
+.link8 {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 160px;
+  padding: 16px;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 8px;
+  color: white;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.2s, filter 0.2s;
+  margin: 25px;
+}
+
+.link8::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgba(51, 6, 51, 0.6), rgba(51, 6, 51, 0.6));
+  z-index: -1;
+}
+
+.link8 n span {
+  position: relative;
+  z-index: 2;
+}
+
+/* Footer */
+
+.footer {
+  display: grid;
+  grid-template-columns: auto;
+  grid-template-rows: auto;
+  padding-bottom: 20px;
+  bottom: 0;
+  height: 50px;
+  background-color: var(--primaryShade2);
+}
+
+.footerwords {
+  grid-column: 1 / 2;
+  grid-row: 1 / 2;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.footerlinks {
+  grid-column: 1 / 2;
+  grid-row: 2 / 3;
+  background-color: var(--primaryShade2);
+  font-size: xx-small;
+  text-decoration: none;
+}
+
+/* Media Queries */
+
+/* Medium Screens */
+@media (max-width: 810px) {
+
+  .top-grid {
+    position: sticky;
+  }
+
+  .content {
+    margin-top: 0px;
+  }
+
+  .nav ul {
+    flex-wrap: wrap;
+  }
+
+  .nav li a {
+    margin: 0 5px;
+    padding: 6px 12px;
+  }
+
+  .twogrids {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .marketing,
+  .writing {
+    grid-column: 1 / -1;
+    grid-row: 1 / 2;
+    padding: 20px 40px;
+    font-size: x-large;
+  }
+
+  .link1,
+  .link2,
+  .link3,
+  .link4,
+  .link5,
+  .link6,
+  .link7,
+  .link8 {
+    margin: 12px 20px;
+    min-height: 140px;
+  }
+}
+
+/* Small Screens */
+@media (max-width: 480px) {
+
+  .top-grid {
+    position: static;
+  }
+
+  .content {
+    margin-top: 0;
+  }
+
+  .link1,
+  .link2,
+  .link3,
+  .link4,
+  .link5,
+  .link6,
+  .link7,
+  .link8 {
+    margin: 10px 15px;
+    min-height: 120px;
+    padding: 12px;
+  }
+
+  .footer {
+    height: auto;
+    text-align: center;
+  }
+}

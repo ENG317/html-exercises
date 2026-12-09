@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Collaborative Cakes</title>
+  <!-- <link rel="stylesheet" href="css/index.css" /> -->
+  <!-- LINDGREN: We shouldn't use a separate CSS file for eavery html page. Consider how much it repeats itself, so if you make a change in one place, you now need to create it everywhere else. You can separate some broader concerns across CSS files, but then import them into one file with @import -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <!-- LINDGREN:
+    - Need a skip link here to the main content
+    - Everything's wrapped inside of the header > hgroup structure. So, technically, you have created one gigantic header for you pages.
+  -->
+  <!-- /*========== Header ===========*/ -->
+  <header role="banner" aria-label="Home page banner for Collaborative Cakes">
+    <hgroup class="page_heading_group__container">
+
+      <!-- LINDGREN: REsolved indentation issues, which is prevalent throughout. -->
+      <div class="container">
+        <img src="images/frosting.png" width="200" height="200" alt="Frosting left" img />
+        <h1>Collaborative Cakes!</h1>
+        <img src="images/frosting.png" width="200" height="200" alt="Frosting right" img />
+      </div>
+
+      <!-- LINDGREN: Added these closing tags -->
+    </hgroup>
+  </header>
+
+  <!-- /*========== Navigation ===========*/ -->
+  <!-- LINDGREN: Needs aria role and label; as do many of your landmarks throughout your site -->
+  <nav class="primary_nav__container">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="collab.html">Collab</a></li>
+    </ul>
+  </nav>
+
+  <!-- LINDGREN:
+    - Image tags are self-closing, so remove the img at the end
+    - This is a decorative image, therefore an empty alt attribute is more appropriate
+    - Added a class to this styling element; see its CSS
+    - I'd also use the srcset, or, consider a small file like an SVG instead, too, for page-loading performance.
+  -->
+  <!-- <img src="images/frosting-layer.jpg"
+        class="cake_layer__partition"
+        width="1430" height="200"
+        alt="Strawberry Shortcake Cheesecake"
+  /> -->
+  <hr class="hr_frosting_partition">
+  </hr>
+  <!-- <img
+    src="images/frosting-layer.jpg"
+  width="1430"
+  height="200"
+  alt="Strawberry Shortcake Cheesecake"
+  img/> -->
+
+  <!-- /*========== MAIN ===========*/ -->
+  <main class="showcase__container">
+    <!-- <div> -->
+    <section role="region" aria-labelledby="about">
+      <!-- LINDGREN: Empty image? -->
+      <!-- <img src="" alt=""> -->
+      <h2 id="about">About Us</h2>
+      <p class="subheading">Welcome to Collaborative Cakes!</p>
+      <p>
+        A website dedicated to creating desserts made by humans. Collaborative Cakes came about when I noticed a rise in
+        the use of Artificial Intelligence (AI) to create and share baking recipes. I thought to myself: "Why have AI
+        make me a recipe when I can come up with some myself?"
+      </p>
+      <p>
+        Collaborative Cakes isn't just built by one person. Everyone has a say in Collaborative Cakes, whether you
+        identify as a baker or not share your new twist on our baked goods or share your own. Want to make your own
+        recipe but don't know where to start? We can help with that. Connect with a baker and get your ideas rolling.
+      </p>
+    </section>
+    <!-- <img
+    src="images/frosting-layer.jpg"
+  width="1430"
+  height="200"
+  alt="Strawberry Shortcake Cheesecake"
+  img/> -->
+    <section>
+      <!-- <img src="" alt=""> -->
+      <h2>Where to Begin</h2>
+      <h3>What's on the Menu?</h3>
+      <p>
+        Look through the cake recipes on our <a href="menu.html">Menu</a> for step by step instructions on how to make
+        your chosen dessert.
+      </p>
+
+      <h3>Connect with other bakers!</h3>
+      <p>
+        Comment any changes you made to some desserts in our <a href="blog.html">Blog</a> and make connections with
+        other bakers.
+      </p>
+
+      <h3>Collaborate with us!</h3>
+      <p>
+        Want to make your own cake but dont know where to start? Lets <a href="collab.html">Collab</a>! Describe your
+        vision to us and we'll help make it come to life.
+      </p>
+    </section>
+    <!-- <img
+    src="images/frosting-layer.jpg"
+  width="1430"
+  height="200"
+  alt="Frosting Layer"
+  img/> -->
+    <div class="cake_filler">
+      <!-- Birthday cake by Openmoji.org
+           Source: https://www.svgrepo.com/svg/311789/birthday-cake/
+           License: CC Attribution — https://www.svgrepo.com/page/licensing/#CC%20Attribution
+           Author/source link: https://github.com/hfg-gmuend/openmoji/blob/master/LICENSE.txt
+           Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools
+      -->
+      <svg id="cake" xmlns="http://www.w3.org/2000/svg" style="display:none">
+        <symbol xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" id="svgrepo-311789">
+          <g id="svgrepo-311789-2">
+            <path fill="#fcea2b" stroke="none"
+              d="M11,37c0,1.1045,50,2.1045,50,1v-7h-1V20c0-2.7612-2.2393-5-5-5H17c-2.7607,0-5,2.2388-5,5v11h-1V37z" />
+            <path fill="#FFFFFF" stroke="none"
+              d="M12,21.9238c1.9443-1.3081,4.6025-1.1064,6.3213,0.6123c1.9531,1.9522,5.1191,1.9522,7.0723,0 c1.9521-1.9521,5.1181-1.9521,7.0703,0c1.9531,1.9522,5.1191,1.9522,7.0722,0c1.9522-1.9521,5.1182-1.9521,7.0703,0 c1.9532,1.9522,5.1192,1.9522,7.0723,0c1.7188-1.7187,4.377-1.9204,6.3213-0.6123V20c0-2.7612-2.2393-5-5-5H17 c-2.7607,0-5,2.2388-5,5V21.9238z" />
+            <path fill="#fcea2b" stroke="none"
+              d="M5,60c0,1.1045,0.8955,2,2,2h58c1.1045,0,2-0.8955,2-2V41c0-2.7617-2.2393-5-5-5H10 c-2.7607,0-5,2.2383-5,5V60z" />
+            <circle cx="36" cy="12" r="3" fill="#ea5a47" stroke="none" />
+            <path fill="#FFFFFF" stroke="none" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"
+              stroke-width="2"
+              d="M11.251,45.5361c1.9521,1.9522,5.1181,1.9522,7.0703,0c1.9531-1.9521,5.1191-1.9521,7.0723,0 c1.9521,1.9522,5.1181,1.9522,7.0703,0c1.9531-1.9521,5.1191-1.9521,7.0722,0c1.9522,1.9522,5.1182,1.9522,7.0703,0 c1.9532-1.9521,5.1192-1.9521,7.0723,0c1.9522,1.9522,5.1182,1.9522,7.0703,0c1.6992-1.6982,4.3135-1.915,6.251-0.6591V41 c0-2.7617-2.2393-5-5-5H10c-2.7607,0-5,2.2383-5,5v3.877C6.9375,43.6211,9.5518,43.8379,11.251,45.5361z" />
+          </g>
+          <g id="svgrepo-311789-3" />
+          <g id="svgrepo-311789-4" />
+          <g id="svgrepo-311789-5" />
+          <g id="svgrepo-311789-6">
+            <circle cx="36" cy="12" r="3" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round"
+              stroke-miterlimit="10" stroke-width="2" />
+            <path fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"
+              stroke-width="2" d="M36,10.75c0-2.7617,2.2383-5,5-5" />
+            <path fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"
+              stroke-width="2"
+              d="M11.251,45.5361c1.9521,1.9522,5.1181,1.9522,7.0703,0c1.9531-1.9521,5.1191-1.9521,7.0723,0 c1.9521,1.9522,5.1181,1.9522,7.0703,0c1.9531-1.9521,5.1191-1.9521,7.0722,0c1.9522,1.9522,5.1182,1.9522,7.0703,0 c1.9532-1.9521,5.1192-1.9521,7.0723,0c1.9522,1.9522,5.1182,1.9522,7.0703,0c1.6992-1.6982,4.3135-1.915,6.251-0.6591V41 c0-2.7617-2.2393-5-5-5H10c-2.7607,0-5,2.2383-5,5v3.877C6.9375,43.6211,9.5518,43.8379,11.251,45.5361z" />
+            <path fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"
+              stroke-width="2" d="M5,44.877V60c0,1.1045,0.8955,2,2,2h58c1.1045,0,2-0.8955,2-2V44.877" />
+            <path fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"
+              stroke-width="2"
+              d="M11.251,45.5361c1.9521,1.9522,5.1181,1.9522,7.0703,0c1.9531-1.9521,5.1191-1.9521,7.0723,0 c1.9521,1.9522,5.1181,1.9522,7.0703,0c1.9531-1.9521,5.1191-1.9521,7.0722,0c1.9522,1.9522,5.1182,1.9522,7.0703,0 c1.9532-1.9521,5.1192-1.9521,7.0723,0c1.9522,1.9522,5.1182,1.9522,7.0703,0c1.6992-1.6982,4.3135-1.915,6.251-0.6591V41 c0-2.7617-2.2393-5-5-5H10c-2.7607,0-5,2.2383-5,5v3.877C6.9375,43.6211,9.5518,43.8379,11.251,45.5361z" />
+            <line x1="60" x2="60" y1="21.9238" y2="32" fill="none" stroke="#000000" stroke-linecap="round"
+              stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2" />
+            <line x1="12" x2="12" y1="21.9238" y2="32" fill="none" stroke="#000000" stroke-linecap="round"
+              stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2" />
+            <path fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"
+              stroke-width="2"
+              d="M12,21.9238c1.9443-1.3081,4.6025-1.1064,6.3213,0.6123c1.9531,1.9522,5.1191,1.9522,7.0723,0 c1.9521-1.9521,5.1181-1.9521,7.0703,0c1.9531,1.9522,5.1191,1.9522,7.0722,0c1.9522-1.9521,5.1182-1.9521,7.0703,0 c1.9532,1.9522,5.1192,1.9522,7.0723,0c1.7188-1.7187,4.377-1.9204,6.3213-0.6123V20c0-2.7612-2.2393-5-5-5H17 c-2.7607,0-5,2.2388-5,5V21.9238z" />
+          </g>
+        </symbol>
+      </svg>
+      <svg aria-hidden="true">
+        <use href="#svgrepo-311789" />
+      </svg>
+    </div>
+    <section>
+      <!-- <img src="" alt=""> -->
+      <h2>News Updates</h2>
+      <!-- LINDGREN: Missing paragraphs -->
+      <p>
+        Collaborative Cakes has officially launched with one new recipie: <a href="cheesecake.html">Strawberry Shortcake Cheesecake</a>.
+        <!-- LINDGREN: `herf` attribute to `href` -->
+        <!-- Collaborative Cakes has officially launched with one new recipie: <a herf="cheesecake.html">Strawberry Shortcake Cheesecake</a>. -->
+      </p>
+       Want to checkout the recipie? Take a look on our <a href="menu.html">Menu</a>. Want to hear from
+      others about the dessert? Go to our <a href="blog.html">Blog</a>. Happy baking
+    </section>
+
+    <!-- <img
+    src="images/frosting-layer.jpg"
+  width="1430"
+  height="200"
+  alt="Strawberry Shortcake Cheesecake"
+  img/> -->
+  </main>
+
+  <!-- /*========== Footer ===========*/ -->
+
+  <footer>
+    <!-- <p>Made by Kayla Stackhouse | ENG 316 | 2026</p> -->
+    <!-- LINDGREN: Wrong class code :-) -->
+    <p>Made by Kayla Stackhouse | ENG 317 | 2026</p>
+    <!-- LINDGREN: Technically a list of links -->
+    <ul>
+      <li><a href="assets/wireframe/desktop-wireframe.jpg">Wireframe One</a></li>
+      <li><a href="assets/wireframe/tablet-wireframe.jpg">Wireframe Two</a></li>
+      <li><a href="https://docs.google.com/document/d/1KwEmg_rxYwjIuHW2ZIi6Uj_rvosQG83CXrJEQgWgvjQ/edit?usp=sharing">Priority
+        Guide</a></li>
+    </ul>
+  </footer>
+</body>
+
+</html>

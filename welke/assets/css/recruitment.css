@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR&family=Rubik+Dirt&family=Slabo+13px&display=swap');
+
+:root {
+  --backgroundColor: white;
+  --foregroundColor: black;
+  --primaryColor: #f44336;
+  --primaryShade1: #ffdde0;
+  --primaryShade4: #d32f2f;
+  --secondaryColor: #009688;
+  --secondaryShade1: #b2dfdb;
+  --secondaryShade5: #1d7b80;
+
+  /* Font Families */
+  --copyFontFamily: "Slabo 13px", sans-serif;
+  --headingFontFamily: "IBM Plex Sans KR", serif;
+  --titleLFontFamily: "Rubik Dirt", serif;
+}
+
+/* Font Families */
+body { font-family: var(--copyFontFamily); }
+h2, h3 { font-family: var(--headingFontFamily); }
+h1 { font-family: var(--titleLFontFamily); } 
+
+
+/*Emphasis and Bolding */
+strong { font-weight: bold; }
+em { font-style: italic; }
+
+
+/* Font Weight, Sizing & Spacing */
+body {
+  font-weight: 300;
+  line-height: 1.5;
+  transition: all 0.3s ease;
+}
+h1 {
+  font-weight: 700;
+  font-size: clamp(2.5rem,3rem,3.5rem);
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+h2 {
+  font-weight: 400;
+  font-size: clamp(1.75rem,2rem,2.5rem);
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+
+/* Grid Layout */
+.container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(8, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+  border: 1px solid var(--primaryColor);
+
+  & .title {
+    grid-column: 1 / -1;
+    grid-row: 1 / 2;
+    text-align: center;
+    background-color: var(--primaryColor);
+  }
+
+  & .nav {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+  }
+
+  & .join_container {
+    grid-column: 2 / 4;
+    grid-row: 2 / 3;
+
+    & .join_header {
+      text-align: center;
+      background-color: var(--secondaryColor);
+    }
+  }
+
+  & .media_container {
+    grid-column: 2 / 4;
+    grid-row: 3 / 5;
+
+    & .process_header {
+      text-align: center;
+      background-color: var(--secondaryColor);
+    }
+
+     & .imghud-container {
+      grid-column: 3 / 4;
+       grid-row: 5 / 8;
+       width: 100%;
+       height: auto;
+       object-fit: cover;
+    }
+  }
+}
+
+
+/* Media Queries */
+@media (max-width: 600px) {
+  .container {
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(8, auto);
+
+    & .title {
+      grid-column: 1 / -1;
+      grid-row: 1 / 2;
+    }
+
+    & .nav {
+      grid-column: 1 / -1;
+      grid-row: 2 / 3;
+    }
+
+    & .join_container {
+      grid-column: 1 / -1;
+      grid-row: 3 / 4;
+    }
+
+    & .media_container {
+      grid-column: 1 / -1;
+      grid-row: 4 / 8;
+    }
+  }
+}
