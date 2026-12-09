@@ -3,142 +3,129 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Jenny for Congress</title>
+    <title>Jenny Browne for NC</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap");
+    </style>
+    <link rel="stylesheet" href="style.css" />
   </head>
-  <body>
+  <body class="homepage">
     <a href="#main" class="skip-link">Skip to main content</a>
     <header role="banner" aria-labelledby="page-title">
-      <!-- LINDGREN
-        Here's a more advanced pattern to consider with the hgroup element.
-
-        It helps you group a heading with a subtitle like the provided example.
-        I also added a class to potentially use later.
-      -->
-      <!-- <h1 id="page-title">Jenny Browne for Congress</h1>
-      <h2>Fighting for a better future for all</h2> -->
-      <hgroup>
-        <h1 id="page-title">Jenny Browne for Congress</h1>
-        <p class="subtitle">Fighting for a better future for all</p>
-      </hgroup>
+      <div>
+        <h1 id="page-title">
+          <a href="index.html">
+            <img
+              class="campaign-logo"
+              src="assets/images/campaign-logo.png"
+              alt="Jenny for NC campaign logo"
+            />
+          </a>
+        </h1>
+      </div>
+      <nav role="navigation" aria-label="main navigation">
+        <a href="about.html">About</a>
+        <a href="issues.html">Issues</a>
+        <a href="endorsements.html">Endorsements</a>
+        <a href="volunteer.html">Volunteer</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="button" href="donate.html">Donate</a>
     </header>
-    <nav role="navigation" aria-label="main navigation">
-      <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#issues">Issues</a></li>
-        <li><a href="#endorsements">Endorsements</a></li>
-        <li><a href="#volunteer">Volunteer</a></li>
-        <li><a href="#contact">Contact</a></li>
-        <li><a href="#donate">Donate</a></li>
-      </ul>
-    </nav>
-
     <main id="main" role="main">
-      <section role="region" aria-labelledby="about-Jenny">
-        <h2 id="about-Jenny">About Jenny</h2>
-        <p>
-          Jenny Browne is a dedicated public servant with a passion for creating
-          positive change in her community. With years of experience in advocacy
-          and policy-making, she is committed to representing the voices of her
-          constituents and working towards a brighter future for all.
-        </p>
-        <!-- LINDGREN:
-          Note how all of your alt text descriptions start with "Image of..." or some variation.
-
-          Since it's an image element, that's assumed information. Instead, consider what information
-          is important for visually-impaired people.
-
-          For example, once you insert a headshot of yourself, how would you like to present yourself
-          descriptively to those users? In the same vein as you are presenting yourself visually to
-          accomplish an aim for visually-abled people, you should consider the alt text a place to
-          accomplish this aim through your description.
-
-          Be sure to update your alt text throughout with this in mind.
-
-          Additionally, I would have liked you to apply the srcset to an actual local file, rather than
-          a placehold hotlink. For the final, please provide at least 2 local files with srcset. Honestly,
-          You should use them for any image with potential high and low res needs to improve your page performance,
-          but I appreciate the image work that you have been doing throughout these 3 pages. Well done!
-        -->
+      <section class="intro" role="region" aria-labelledby="intro-heading">
         <img
+          src="assets/images/jenny-browne-headshot.jpeg"
           srcset="
-            https://placehold.co/600x400 600w,
-            https://placehold.co/800x600 800w,
-            https://placehold.co/200x300 200w
+            assets/images/jenny-browne-headshot-300.jpeg 300w,
+            assets/images/jenny-browne-headshot-500.jpeg 500w,
+            assets/images/jenny-browne-headshot-700.jpeg,
+            700w
           "
-          sizes="(max-width: 600px) 600px, (max-width: 800px) 800px, (max-width: 200px) 200px"
-          alt="headshot of Jenny Browne"
+          alt="Headshot of Jenny Browne with blank background"
         />
+        <div class="intro-text">
+          <h2 id="intro-heading">Working for NC-14</h2>
+          <p>
+            Jenny Browne is a dedicated public servant with a passion for
+            creating positive change in her community. With years of experience
+            in advocacy and policy-making, she is committed to representing the
+            voices of her constituents and working towards a brighter future for
+            all.
+          </p>
+          <div class="intro-buttons">
+            <a class="button" href="donate.html">Donate</a>
+            <a class="button" href="volunteer.html">Volunteer</a>
+          </div>
+        </div>
       </section>
-      <section role="region" aria-labelledby="issues">
-        <h2 id="issues">Issues</h2>
+      <section class="about" role="region" aria-labelledby="about-heading">
+        <h2 id="about-heading">Meet Jenny</h2>
         <p>
           Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
-          eiusmod tempor incididunt ut labore et dolore magna aliqua.
+          eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem
+          ipsum dolor, sit amet consectetur adipisicing elit. Reprehenderit
+          aspernatur quam voluptatem porro ea optio cumque ipsam quos eaque
+          harum inventore natus suscipit voluptatibus ducimus tempore animi,
+          delectus officia voluptates. Lorem ipsum dolor sit amet consectetur
+          adipisicing elit. Aspernatur tempore illum, autem aperiam optio
+          doloribus totam ipsa perspiciatis rem veritatis, sint dolores velit
+          officiis quasi repellendus! Voluptatum culpa veniam similique?
         </p>
+      </section>
+      <section role="region" class="trio-gallery" aria-label="Photo gallery">
+        <img
+          src="assets/images/beach-shore.png"
+          alt="Horizon shoreline photo of Wrightsville Beach in Wilmington, NC at sunset"
+        />
         <img
           src="assets/images/image-of-congress.jpeg"
-          alt="image of capitol hill"
-          width="200"
-          height="250"
+          alt="Exterior dome of the US Capitol Building in Washington DC"
+        />
+        <img
+          src="assets/images/hanging-rock.png"
+          alt="Waterfall and swimming hole at Hanging Rock State Park in Stokes County, North Carolina"
         />
       </section>
-      <section role="region" aria-labelledby="endorsements">
-        <h2 id="endorsements">Endorsements</h2>
-        <p>
-          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Vel dolor
-          earum modi minima aperiam. Nam suscipit laborum adipisci est
-          praesentium vel quis laudantium expedita voluptates corporis totam,
-          ipsa iste ducimus?
-        </p>
-        <img
-          src="assets/images/endorsed-by.png"
-          alt="image of hands shaking in support"
-          width="300"
-          height="200"
-        />
-      </section>
-      <section role="region" aria-labelledby="volunteer">
-        <h2 id="volunteer">Volunteer</h2>
-        <p>
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
-          eiusmod tempor incididunt ut labore et dolore magna aliqua. lorem
-        </p>
-        <img
-          src="assets/images/volunteering.jpeg"
-          alt="image of banner held by volunteers"
-          width="300"
-          height="200"
-        />
-      </section>
-      <section role="region" aria-labelledby="contact">
-        <h2 id="contact">Contact</h2>
-        <p>
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
-          eiusmod tempor incididunt ut labore et dolore magna aliqua. lorem
-          ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod
-        </p>
-        <img
-          src="assets/images/jenny-browne-for-congress.png"
-          alt="image of Jenny Browne for Congress logo"
-          width="200"
-          height="200"
-        />
-      </section>
-      <section role="region" aria-labelledby="donate">
-        <h2 id="donate">Donate</h2>
-        <p>
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
-          eiusmod tempor incididunt ut labore et dolore magna aliqua. lorem
-          ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod
-        </p>
-        <img
-          src="assets/images/check-writing.png"
-          alt="image of check being filled out"
-          width="300"
-          height="200"
-        />
+      <section role="region" class="priorities" aria-labelledby="priorities">
+        <h2 id="priorities">Priorities</h2>
+        <div class="priority-box">
+          <a href="issues.html">Education</a>
+          <a href="issues.html">Affordable Healthcare</a>
+          <a href="issues.html">Environmental Protection</a>
+          <a href="issues.html">Economic Growth</a>
+          <a href="issues.html">Immigration Reform</a>
+          <a href="issues.html">Voting Rights</a>
+        </div>
       </section>
     </main>
-    <!-- LINDGREN: I'd add a footer to your site's pages. That's pretty common, even if it's a little space for copyright and other site information. -->
+    <footer role="contentinfo">
+      <div class="footer-leftside">
+        <img
+          src="assets/images/campaign-logo.png"
+          alt="Jenny for NC campaign logo"
+        />
+      </div>
+      <div
+        class="footer-rightside"
+        role="navigation"
+        aria-label="secondary navigation"
+      >
+        <h3><strong>Jenny for NC</strong></h3>
+        <a href="assets/wireframes/desktop-wireframe.pdf">Desktop Wireframe</a>
+        <a href="assets/wireframes/tablet-wireframe.pdf">Tablet Wireframe</a>
+        <a href="assets/wireframes/mobile-wireframe-1.pdf"
+          >Mobile Wireframe 1</a
+        >
+        <a href="assets/wireframes/mobile-wireframe-2.pdf"
+          >Mobile Wireframe 2</a
+        >
+        <a
+          href="assets/priority-guide/Jenny-Browne-317-HL-Content-Priority-Guide (1).pdf"
+          >Priority Guide</a
+        >
+        <a class="button" href="donate.html">Donate</a>
+      </div>
+    </footer>
   </body>
 </html>

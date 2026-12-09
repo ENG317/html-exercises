@@ -3,94 +3,131 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>About Jenny</title>
+    <title>Jenny Browne for NC</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap");
+    </style>
+    <link rel="stylesheet" href="style.css" />
   </head>
-  <body>
+  <body class="homepage">
     <a href="#main" class="skip-link">Skip to main content</a>
     <header role="banner" aria-labelledby="page-title">
-      <h1 id="page-title">About Jenny</h1>
-      <h3>A dedicated student ready to make a change</h3>
-      <img
-       src="assets/images/jenny-browne-headshot.jpeg"
-        alt="headshot of Jenny Browne"
-          width="500"
-          height="400"
-      />
+      <div>
+        <h1>
+          <a href="index.html">
+            <img
+              class="campaign-logo"
+              src="assets/images/campaign-logo.png"
+              alt="Jenny Browne for NC campaign logo"
+            />
+          </a>
+        </h1>
+      </div>
+      <nav role="navigation" aria-label="main navigation">
+        <a href="about.html">About</a>
+        <a href="issues.html">Issues</a>
+        <a href="endorsements.html">Endorsements</a>
+        <a href="volunteer.html">Volunteer</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="button" href="donate.html">Donate</a>
     </header>
     <main id="main" role="main">
-      <section role="region" aria-labelledby="background">
-        <h2 id="background">Background</h2>
-        <h4>From Winston-Salem to Raleigh</h4>
-        <p>
-          lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-        </p>
+      <section class="about-banner">
+        <img
+          src="assets/images/jenny-browne-headshot.jpeg"
+          srcset="
+            assets/images/jenny-browne-headshot-150.jpeg 150w,
+            assets/images/jenny-browne-headshot-300.jpeg 300w,
+            assets/images/jenny-browne-headshot-500.jpeg,
+            500w
+          "
+          alt="headshot of Jenny Browne"
+        />
+        <img
+          src="assets/images/governors-mansion.png"
+          srcset="
+            assets/images/governors-mansion-150.png 150w,
+            assets/images/governors-mansion-300.png 300w,
+            assets/images/governors-mansion-500.png 500w
+          "
+          alt="Jenny with Roy Cooper"
+        />
+        <h1>About Jenny</h1>
       </section>
-      <section role="region" aria-labelledby="education">
-        <h2 id="education">Education</h2>
-        <h4>A well rounded student</h4>
-        <p>
-          lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-        </p>
-      </section>
-      <section role="region" aria-labelledby="work-experience">
-        <h2 id="work-experience">Work Experience</h2>
-        <h4>10 years of dedicated service</h4>
-        <p>
-          lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-        </p>
-      </section>  
-      <section role="region" aria-labelledby="community-involvement">
-        <h2 id="community-involvement">Community Involvement</h2>
-        <h4>Making a difference in the community</h4>
-        <p>
-          lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-        </p>
-      </section>  
-      <!-- LINDGREN:
-        Again, more advanced suggestion, but you'll find out that if you use images with different aspect ratios like you do below, it will be more difficult to create a design pattern that consistently portrays them. Just something to consider when you come back to the final.
-      -->
-      <section role="region" aria-labelledby="colleagues">
-        <h2 id="colleagues">See what her colleagues have to say</h2>
-        <h3>Jane Doe</h3>
-        <h4>Former supervisor at corporation</h4>
-        <img
-          src="assets/images/female-portrait2.jpeg"
-          alt="headshot of Jane Doe"
-          width="200"
-          height="275"
-        />
-        <p>
-          <blockquote>
-            lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-          </blockquote>
-        </p>
-        <h3>John Smith</h3>
-        <h4>Former director of a company</h4>
-        <img
-          src="assets/images/john-smith.jpg"
-          alt="headshot of John Smith"
-          width="200"
-          height="300"
-        />
-        <p>
-          <blockquote>
-            lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-          </blockquote>
-        </p>
-        <h3>Mary Johnson</h3>
-        <h4>Co-founder of a non-profit organization</h4>
-        <img
-          src="assets/images/female-portrait1.jpg"
-          alt="headshot of Mary Johnson"
-          width="250"
-          height="150"
-        />
-        <p>
-          <blockquote>
-            lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-          </blockquote>
-        </p>
+      <section class="about-biography">
+        <div class="biography-left">
+          <h2>Who is Jenny?</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto
+            sed quos dolore consequuntur distinctio officia quidem incidunt
+            corporis enim porro sequi at hic animi repudiandae, cumque totam,
+            neque exercitationem ea. Lorem ipsum dolor sit amet consectetur
+            adipisicing elit. Exercitationem recusandae nisi laudantium
+            voluptate perspiciatis expedita voluptatum. Corrupti, quos porro
+            possimus aperiam ducimus voluptas! Id rerum quis commodi eum fuga
+            vitae!
+          </p>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde
+            delectus, in, harum nostrum quaerat quidem quas fuga dolores
+            asperiores dolore perferendis blanditiis? Officiis in ab
+            exercitationem excepturi neque tenetur et? Lorem ipsum dolor, sit
+            amet consectetur adipisicing elit. Quam praesentium id quis,
+            mollitia nesciunt harum. Vitae deleniti molestiae eveniet inventore
+            rem aspernatur amet totam, facilis fugiat in culpa temporibus! Odit?
+          </p>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum
+            labore nobis dolore veritatis voluptate excepturi optio. Vitae
+            obcaecati excepturi modi! Repellat mollitia quo culpa ad ut,
+            exercitationem illum perspiciatis nihil! Lorem ipsum dolor sit amet
+            consectetur adipisicing elit. Debitis, sit soluta quibusdam
+            veritatis harum consequuntur, recusandae nulla sint alias corporis
+            perferendis delectus aut ad quas atque deserunt veniam assumenda
+            obcaecati.
+          </p>
+        </div>
+        <div class="biography-right">
+          <div class="experience">
+            <h2>Experience</h2>
+            <ul>
+              <li>Current State Senator of District 100</li>
+              <li>Former Mayor of Townsville</li>
+              <li>Former City Councilmember of Townsville</li>
+              <li>Attorney at Name, Name, Name LLP</li>
+            </ul>
+          </div>
+          <div class="education">
+            <h2>Education</h2>
+            <ul>
+              <li>Reagan High School Class of 2024</li>
+              <li>
+                NC State University, B.A. in Political Science, Minor in
+                Rhetoric, Writing, & Professional Communication
+              </li>
+              <li>University of State, J.D. 2028</li>
+            </ul>
+          </div>
+        </div>
       </section>
     </main>
+    <footer>
+      <div class="footer-leftside">
+        <img
+          src="assets/images/campaign-logo.png"
+          alt="Jenny for NC campaign logo"
+        />
+      </div>
+      <div class="footer-rightside">
+        <h3><strong>Jenny for NC</strong></h3>
+        <a href="about.html">About</a>
+        <a href="issues.html">Issues</a>
+        <a href="endorsements.html">Endorsements</a>
+        <a href="volunteer.html">Volunteer</a>
+        <a href="contact.html">Contact</a>
+        <a class="button" href="donate.html">Donate</a>
+      </div>
+    </footer>
   </body>
 </html>
