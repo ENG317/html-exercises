@@ -4,21 +4,17 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Adra's Closet</title>
+    <link rel="stylesheet" href="assets/css/style.css">
   </head>
-  <body>
-    <!-- LINDGREN: Missing skip link -->
-    <header>
-      <h1>Adra's Closet</h1>
-    </header>
-    <!-- LINDGREN
-      - Note how your indenation work gets off kilter after the opening <nav> tag. Be sure to resolve any indentation issues throughout your site. Ask: "What's inside of what?""
-    -->
+  <body class="wireframe-one">
+    <!-- MARK: Basics that Everyone Should Have in their Wardrobe -->
+    <div class="title">
+      <header>
+        <h1>Adra's Closet</h1>
+      </header>
+   </div>
     <nav role="navigation" aria-label="Main Navigation">
-    <ul>
-      <!-- LINDGREN: I hope it's clear that your filenames should be much more semantically appropriate. :-) -->
-      <li><a href="gallery.html">The Gallery</a></li>
-      <!-- <li><a href="something.html">The Gallery</a></li> -->
-    </ul>
+      <ol class="gallery"><a href="something.html">The Gallery</a></ol>
   </nav>
    <main role="main" id="main" aria-label="basics that everyone should have in their wardrobe">
     <!-- LINDGREN
@@ -29,9 +25,13 @@
       <header>
         <h2 id="wardrobe-basics">Basics that Everyone Should Have in their Wardrobe</h2>
       </header>
-      <p>
-        In an age where fast fashion is a consistent thorn in true style's side, it's important to create a wardrobe that is both sustainable and timeless.
-      </p>
+        <p>
+         In an age where fast fashion is a consistent thorn in true style's side,
+         it's important to create a wardrobe that is both sustainable and
+         timeless.
+        </p>
+    <div>     
+      <h3>All You Need</h3>    
       <ol>
         <li>A basic white tee</li>
         <li>A pair of dark wash jeans</li>
@@ -39,11 +39,15 @@
         <li>A classic blazer</li>
         <li>A pair of walking shoes</li>
       </ol>
+    </div>
     </section>
       <section>
-          <div>
-            <img src="https://placehold.co/400" alt="placeholder image" />
-          </div>
+        <div class="image-one">
+          <img src="https://cdn.mos.cms.futurecdn.net/kkwzwzMq7Q3y3BHnUvFpkn.jpg" 
+          width=300
+          height=300
+          alt="fall fashion diva">
+        </div>
           <!-- MARK: What's Already in your Closet? -->
       <header aria-labelledby="what's-already-in-your-closet">
         <h2 id="what's-already-in-your-closet">What's Already in your Closet?</h2>
@@ -70,6 +74,7 @@
         <li>Know your body type and what styles flatter you.</li>
         <li>Don't be afraid to mix and match different pieces.</li>
       </ol>
+    <div class="image-two">
       <img
         src="assets/images/fall-fashion-fit-250x314.png"
         alt="Fall outfit of a woman wearing a white knit outfit with brown accessories"
@@ -81,6 +86,7 @@
         "
         sizes="(max-width: 400px) 100vw, 400px"
       />
+    </div>
     </main>
     <!-- LINDGREN: All content should be contained by the body -->
     <footer>
@@ -89,9 +95,12 @@
       </p>
     </footer>
   </body>
-  <!-- <footer>
-    <p>
+  <footer>
+    <p class="footer">
       Copyright © 2026 Adra's Closet. All Rights Reserved.
     </p>
-  </footer> -->
+    <div class="file">    
+      <ol><a href="assets/css/ENG 317 Images.pdf">PDFs of Priority Guide and Wireframes</a></ol>
+    </div>
+  </footer>
 </html>
