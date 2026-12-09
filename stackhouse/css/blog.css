@@ -1,0 +1,214 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+
+/* Fonts and Colors */
+:root {
+  --foregroundColor: #0a0406; 
+
+  --grayColor: #d3b7be;
+  --lightGrayColor: #8f7979;
+
+  --headingFontFamily: "Great Vibes", cursive;
+  --copyFontFamily: "Playfair Display", serif;
+  font-size: 20px;
+  --borderRadius: 6px;
+  --boxShadow: 0 2px 5px rgba(#333, 0.2);
+   margin: 0;
+  background-color: var(--backgroundColor);
+  color: var(--foregroundColor);
+}
+
+/*==========
+  TYPOGRAPHY
+===========*/
+
+/* Font Families */
+body { font-family: var(--copyFontFamily); }
+h1,h2,h3 { font-family: var(--headingFontFamily); }
+
+/* Emphasis and Bolding */
+strong { font-weight: 500; }
+em { font-style: italic; }
+
+/* Font Weight, Sizing & Spacing */
+body {
+  font-weight: 500;
+  line-height: 1.5;
+  transition: all 0.3s ease;
+}
+h1 {
+  font-weight: 700;
+  /* Check out the clamp() method! */
+  font-size: clamp(2.5rem,3rem,3.5rem);
+  line-height: 1.2;
+  text-transform: none;
+}
+h2 {
+  font-weight: 600;
+  font-size: clamp(1.75rem,2rem,2.5rem);
+  line-height: 1.2;
+  text-transform: none;
+}
+
+a { font-weight: 500; }
+
+a, a:visited {
+  color: #100700; 
+  text-decoration: none;
+}
+
+a:hover {
+  color: #a83246;
+  text-decoration: underline;
+}
+
+/*==========
+  HEADER
+===========*/
+.container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+
+
+/*==========
+  NAVIGATION
+===========*/
+nav{
+  background-color: #ffc1d9;
+  border: 2px solid #ffc1d9;
+  margin: 0 auto 20px auto;
+  text-align: center;
+}
+
+nav ul{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  margin: 0;
+  padding: 50;
+}
+
+nav li{
+  display: inline-block;
+  margin-right: 30px; 
+}
+
+nav li:last-child{
+  border-right: none;
+}
+
+nav a{
+  display: block;
+  color:rgb(10, 10, 10);
+  font-family: "Playfair Display";
+  font-size: 30px;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 10px 18px;
+}
+
+/* Body */
+
+body {
+  background-image:url(../images/background.jpg);
+  margin: 0;
+  min-height: 100vh;
+  box-sizing: border-box; 
+  border: 10px solid pink;
+  padding: 20px;
+}
+
+
+.h1{
+  text-align:center;
+}
+
+.p{
+  text-align:center;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); 
+  max-width: 100%;  
+  gap: 16px;                             
+}
+
+.grid-container img{
+  max-width: 100%;
+  height: auto;
+}
+
+.grid-item {
+  padding: 20px;
+  text-align: center;
+}
+
+
+/* ==========
+  FOOTER
+=========== */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+}
+
+main {
+  flex: 1;
+}
+
+footer {
+  background-color: #ffc1d9;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+}
+footer a{
+  font-size: 14px;
+}
+
+/* Phone layout */
+@media (min-width:330px){
+  nav ul{
+    flex-direction: row;
+    justify-content: center;
+  }
+
+.gallery{
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 30px;
+  }
+}
+
+/* Tablet Layout */
+@media (min-width:650px){
+  nav ul{
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .gallery{
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 30px;
+  }
+}
+
+/* Computer Layout */
+@media (min-width: 950px){
+ nav ul{
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .gallery{
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 30px;
+  }
+}
