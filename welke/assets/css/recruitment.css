@@ -48,7 +48,7 @@ h2 {
 
 
 /* Grid Layout */
-.container {
+.recruitment_page__container {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   grid-template-rows: repeat(8, 1fr));

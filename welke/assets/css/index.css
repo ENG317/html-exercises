@@ -54,11 +54,15 @@ h2 {
 }
 
 
-/* Grid Layout */
-.container {
+/* GRID LAYOUTS */
+
+/* LINDGREN: Note the contrxtual name, so you can use a shared file */
+.home_page__container {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  grid-template-rows: repeat(8, 1fr));
+  /* LINDGREN: There was an extra closing parans ")" to delete */
+  /* grid-template-rows: repeat(8, 1fr)); */
+  grid-template-rows: repeat(8, 1fr);
   gap: 1rem;
   padding: 1rem;
   border: 1px solid var(--primaryColor);

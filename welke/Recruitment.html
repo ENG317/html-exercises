@@ -1,22 +1,23 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="assets/css/recruitment.css" />
-    <title>Recruitment</title>
-  </head>
-  <body>
-  <section class="container">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <title>Recruitment</title>
+</head>
+<body>
+  <header class="title" role="banner" aria-label="Recruitment Information page">
+    <h1>NCSU Women's Club Rugby - Recruitment</h1>
+  </header>
+  <div class="grid_shared recruitment_page__container">
 
-    <header class="title" role="banner" aria-label="Recruitment Information page">
-      <h1>NCSU Women's Club Rugby - Recruitment</h1>
-    </header>
-
-
-    <nav class="nav" role="navigation" aria-label="Main Navigation">
+    <!-- LINDGREN: Navigation menus should repeat (R in CRAP) and remain consistent across all pages across a site. -->
+    <nav class="primary_nav__container" role="navigation" aria-label="Main Navigation">
       <ul>
-        <li><a href="index.html">Return to Home Page</a></li>
+        <!-- <li><a href="index.html">Return to Home Page</a></li> -->
+        <li><a href="index.html">Home</a></li>
+        <li><a href="recruitment.html">Recruitment</a></li>
       </ul>
     </nav>
 
@@ -54,19 +55,24 @@
           <li>lorem ipsum dolor sit amet</li>
           <li>lorem ipsum dolor sit amet</li>
         </ul>
-        <img class="imghud-container"
-          src="assets/Images/field-group-huddle-1000x800.jpg"
-          alt="NC state womens rugby team wearing red and black jerseys post game huddle"
-          width="1000"
-          height="800"
-          srcset="
-            assets/Images/field-group-huddle-1000x800.jpg  1000w,
-            assets/Images/field-group-huddle-2500x2000.jpg 2500w,
-            assets/Images/field-group-huddle-3840x3072.jpg 3840w
-          "
-          sizes="(max-width: 1000px) 100vw, 1000px"
-        />
+
+        <!-- LINDGREN: Wrap up this image in a div for control -->
+        <div class="imghud-container">
+          <img
+            src="assets/Images/field-group-huddle-1000x800.jpg"
+            alt="NC state womens rugby team wearing red and black jerseys post game huddle"
+            width="1000"
+            height="800"
+            srcset="
+              assets/Images/field-group-huddle-1000x800.jpg  1000w,
+              assets/Images/field-group-huddle-2500x2000.jpg 2500w,
+              assets/Images/field-group-huddle-3840x3072.jpg 3840w
+            "
+            sizes="(max-width: 1000px) 100vw, 1000px"
+          />
+        </div>
+
     </div>
-  </section>
-  </body>
+  </div>
+</body>
 </html>
