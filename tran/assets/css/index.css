@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+
+/* I really liked this kind of style sheet so I coppied it over for reference first the planning for this for the search bars*/
+* 
+{
+  box-sizing: border-box;
+}
+/* I changed the front in the example I imported this from google and want this to reflect just the nav bar*/ 
+
+nav {
+  font-family: "Bebas Neue", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+
+body {
+  width: 90%;
+  margin: 2em auto;
+  font: 1em/1.3 "Arial", sans-serif;
+}
+
+/* this correlates to the html*/
+
+a:link,
+a:visited {
+  color: black;
+}
+
+/* navigation and asside changes I made after pulling from the example*/
+
+nav ul,
+aside ul {
+  list-style: none;
+  padding: 0;
+}
+
+nav a:link,
+nav a:visited {
+  background-color: lightcyan;
+  border: 2px solid darkcyan;
+  text-decoration: none;
+  display: block;
+  padding: 10px;
+  color: black;
+  font-weight: bold;
+}
+
+nav a:hover {
+  background-color: lightseagreen;
+}
+
+/* establishes line seperation after txt what is sour surplus*/
+.page-intro {
+  font-family: "Bebas Neue", sans-serif;
+  color: darkcyan;
+  border-bottom: 4px solid darkcyan; 
+  padding-bottom: 5px;
+  margin-bottom: 8px;
+}
+
+
+/* establishes the center and flex allows for mobility while gap and margin help establish space within fluidity*/ 
+
+.row{
+  font-family: "Bebas Neue", sans-serif;
+  color: darkcyan;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  border-bottom: 4px solid darkcyan;
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+}
+/* rev as in reverse also kind of like rev ur engine*/
+
+.row--rev{
+  font-family: "Bebas Neue", sans-serif;
+  color: darkcyan;
+  flex-direction: row-reverse;
+}
+
+/*this reverses the text and img order while allowing the background to pop*/
+
+.row--highlight{ 
+  color: darkcyan; /* changes txt color specifically the title*/  
+  flex-direction: row-reverse;
+  background-color: lightgoldenrodyellow;
+  border-radius: 8px;
+}
+
+/* in correspondent to column column establishing flex first then the rest in the container such as the image*/ 
+
+.col{
+  flex: 1; 
+}
+
+.box--img img {
+  width: 100%;
+  height:auto
+  display: block; 
+  border-radius: 6px;
+  object-fit: cover; 
+}
+
+/* I was utilizing media to fit better on smaller screens */
+@media (max-width: 768px) {
+  .row,
+  .row--highlight {
+    flex-direction: column;
+  }
+}

@@ -3,39 +3,103 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sour Surplus - Home</title>
+  <title>Sugar Surplus</title>
 
+  <!-- this is just to load the Font, also I reindented and looked for mistakes through this I modeled this after the css 4 assignment-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/index.css">
 </head>
 <body>
+  <a href="main-content" aria-label="Skip to the main content section">
+    Skip to Main Content
+  </a>
+
   <header>
-    <h1>Sour Surplus</h1>
+    <nav aria-label="Main navigation">
+  <ul>
+    <li>
+      <a href="index.html" aria-label="Learn more about our candy store">About</a>
+    </li>
+    <li>
+      <a href="allergens.html" aria-label="Information for customers with allergies">Allergies</a>
+    </li>
+    <li>
+      <a href="candy.html" aria-label="Browse our sweets">Candy Descriptions</a>
+    </li>
+  </ul>
+</nav>
   </header>
 
-  <nav>
-    <ul>
-      <li>
-        <a href="index.html">home</a>
-      </li>
-      <li>
-        <a href="reviews/sour-surplus.html">sour reviews</a>
-      </li>
-    </ul>
-  </nav>
+ <main id="main-content" aria-label="Content">
+  <div class="page-intro">
+    <h1>What is Sour Surplus really about?</h1>
+    <p> Sugar Surplus is a candy store that brings together nostalgic confections, vibrant fruit flavors, and playful treats for everyday snacking, gifts, and celebrations.</p>
+    <p> We aim to help customers find something sweet to share, whether they prefer a sharp sour kick or a soft, sugar-dusted chew.  </p>
+    <p> Bringing in together family and friends to enjoy our amazing treats that not only make up for various accomodations in allergies but brings people together for their favorite dopamine release Sweets. </p>
+  </div>
 
-  <main>
-    <section>
-      <h2>Heading 2</h2>
-      <p>
-        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Hic perspiciatis reiciendis nihil accusamus optio necessitatibus dolorum asperiores, debitis laudantium ipsam veritatis earum exercitationem, eum repellat repudiandae illum, ducimus aliquam voluptatum.
-      </p>
-    </section>
-  </main>
+
+<!--this will be in reveresed order and allow for the background to pop-->
+<section class="row row--highlight">
+<div class="col col--text">
+      <h2>Rainbow Candies</h2>
+      <p>Get ready for a chewy, colorful adventure! Our sweets are the rainbow of the candy world — soft, squishy, and packed with delicious fruit flavor in every bite.</p>
+      <p>Coated in a sweet, slightly crunchy sugar shell, they’re the perfect sweet treat for snacking, baking, or just plain fun.</p>
+      <p>Cherry, lemon, lime, orange — pick your favorite or grab them all!</p>
+      </div>
+      <div class="col col-img"> 
+        <div class="box box--img">
+      <img
+        src="assets/images/l-intro-507x285.jpg"
+        alt="Rainbow candies"
+        width="507"
+        height="285">
+      </div>
+    </div>
+  </section>
+
+  <section class="row">
+     <div class="col col--txt">
+      <h2>Assorted Sweets</h2>
+      <p>Gumdrops are soft, chewy candies coated in a sweet, tangy sugar shell. Made with gelatin and fruit-flavored syrups, they come in a rainbow of colors and flavors. <p>Their classic dome shape and bouncy texture make them a timeless treat for all ages.</p>
+    </div>
+  <div class="col col--img">
+    <div class="box box--img">
+      <img
+        src="assets/images/91tLs-WSTiL._AC_284x285.jpg"
+        alt="Assorted sweet candies"
+        width="285"
+        height="284">
+      </div>
+    </div>
+  </section>
+
+  <!--decided to keep the aria label even though class does something similar-->
+    <section class="row row--rev" aria aria-label="featured sweets">
+      <div class="col col--txt">
+      <h2>Sour Candies</h2>
+       <p>Our gumdrops are crafted with care, delivering that perfect balance of soft,  pillowy chew and a delightful crunch from their sugar-coated exterior.</p>
+        <p>Each bite bursts with vibrant fruit flavor — from classic cherry and lemon to tangy lime and sweet orange.</p>
+        <p> Made with high-quality gelatin and natural fruit extracts, they offer a nostalgic taste that brings back childhood memories.</p>
+        <p>Whether enjoyed on their own or used as a baking decoration, our gumdrops are a colorful addition to any occasion.</p>
+      </div>
+      <!--this classification helps to tie back to all the images rendering them all at once-->
+       <div class="col col--img">
+       <div class="box img--img">
+      <img
+        src="assets/images/Barnetts-MEGA-Sour-Fruit-Balls-Barnetts-Candy-800x800.webp"
+        width="490"
+        height="490"
+        alt="Colorful sour candies">
+      </div>
+    </div>
+  </section> 
+</main>
 
   <footer>
-    <p>
-      Enter copyright stuff
-    </p>
+    <p>&copy; 2026 More of Our Sweets</p>
   </footer>
-
 </body>
 </html>

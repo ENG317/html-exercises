@@ -1,0 +1,123 @@
+/* I really liked this kind of style sheet so I coppied it over for reference first the planning for this for the search bars*/
+* 
+{
+  box-sizing: border-box;
+}
+/* I changed the front in the example I imported this from google and want this to reflect just the nav bar*/ 
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+nav {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+
+body {
+  width: 90%;
+  margin: 2em auto;
+  font:
+    1em/1.3 "Arial", sans-serif;
+}
+
+/* this correlates to the html*/
+
+a:link,
+a:visited {
+  color: black;
+}
+
+/* navigation and asside changes*/
+
+nav ul,
+aside ul {
+  list-style: none;
+  padding: 0;
+}
+
+nav a:link,
+nav a:visited {
+  background-color: lightcyan;
+  border: 2px solid darkcyan;
+  text-decoration: none;
+  display: block;
+  padding: 10px;
+  color: black;
+  font-weight: bold;
+}
+
+nav a:hover {
+  background-color: lightseagreen;
+}
+
+.related {
+  background-color: lightblue;
+  border: 1px solid cyan;
+  padding: 10px;
+}
+
+
+/* flex works better since the content doesn't need to be perfect by aliging with flex start I will need to set the margin and by having a gap allows for more cushion or room within the container to move*/ 
+.page-layout{ 
+  display: flex;
+  align-items: flex-start;
+  gap:24px;
+  margin: top 20px;
+}
+.sidebar {
+  font-family: "Roboto", sans-serif;
+  width: 220px;
+  flex-shrink: 0;
+  background-color: lightcyan;
+  padding: 10px;
+  color: lightcoral; 
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+}
+
+/* adds space at the bottom of the link*/
+.sidebar li {
+  margin-bottom: 5px;
+}
+
+/* these are Links inside the sidebar that are held in .sidebar for the color of the links*/
+.sidebar a:link,
+.sidebar a:visited {
+  color: darkcyan;
+}
+/* when the text is hovered over this changes the color of the text*/
+
+.sidebar a:hover {
+  color: gold;
+}
+/* this brings this back to the main content of the page and having flex and one and min width at 0 is just auto setting but ties back to the main content of the page*/
+
+.content{
+  color: lightcoral;
+  flex: 1;
+  min-width: 0;
+}
+
+/* I wanted to add a border line between common allergies and the rest of the content*/ 
+
+.content h1 {
+  border-bottom: 4px solid darkcyan; 
+  padding-bottom: 5px;
+  margin-bottom: 8px;
+}
+
+article {
+  margin-bottom: 1em;
+}
+
+/* by having sidebar at the bottom it connects back to the parent container and allows for the side bar to show up I decided a width of 30% was best and a hieght of 100% to elogate the rest I learned from the css 2 sizing units*/
+.sidebar{
+  width: 30%
+  height: 100%
+}

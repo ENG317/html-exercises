@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sugar Surplus</title>
+  <!--this is the font style I choose for my assignment I is bitcount grid double which I first thought was bitcoin-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/candy.css">
+</head>
+    <body>
+    <a href="#main-content" aria-label="Skip to the main content section">
+    Skip to Main Content
+  </a>
+
+  <header>
+    <nav aria-label="Main navigation">
+  <ul>
+    <li>
+      <a href="index.html" aria-label="Learn more about our candy store">About</a>
+    </li>
+    <li>
+      <a href="allergens.html" aria-label="Information for customers with allergies">Allergies</a>
+    </li>
+    <li>
+      <a href="candy.html" aria-label="Browse our sweets">Candy Descriptions</a>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<!--I'm setting up for css to link via class names-->
+  <main id="main-content" class="zigzag2">
+    <div class="page-intro2"> 
+      <h1> Types of Sour sweets we have</h1>
+      <p> We have a variety of gummified sweets from gum drops to gummy worms and rainbow strips </p>
+    </div>
+
+<!-- For this the text will be left and the image right aligned-->
+  <section class="row" aria-label="Gum Drops">
+    <div class="col col--txt">  
+    <h2>Gum Drops</h2>
+        <p>Our gumdrops are crafted with care, delivering that perfect balance of soft, pillowy chew and a delightful crunch from their sugar-coated exterior. 
+        <p>Each bite bursts with vibrant fruit flavor — from classic cherry and lemon to tangy lime and sweet orange.</p>
+        <p> Made with high-quality gelatin and natural fruit extracts, they offer a nostalgic taste that brings back childhood memories.
+        <p>Whether enjoyed on their own or used as a baking decoration, our gumdrops are a colorful addition to any occasion.</p>
+    </div>
+      <div class="col col--img">
+        <div class="box box--img">
+         <img
+        src="assets/images/sour_gumdrops.avif"
+        alt="Colorful sour candies gum drops" 
+        height="1080" 
+        width="1080">
+      </div>
+    </div>
+  </section>
+
+
+<!--I'm reusing the same framework for index so I will have similar labeling for row row--rev rev for reversed-->
+<section class="row row--rev2" aria-label="Gummy Worms">
+  <div class="col col--txt">
+      <h2> Gummy Worms </h2>
+      <p>Our sour gummy worms deliver the ultimate mix of tangy zing and soft, stretchy chew. Coated in a sparkling layer of tart sour sugar, every two-toned worm packs a punch of bold, fruity flavor from head to tail.</p>
+     <p>Featuring classic pairings like cherry-lemon, blue raspberry-orange, and green apple-watermelon, they start with a bright, mouth-watering tang before melting into a sweet, chewy finish.</p>
+      <p>Perfect for movie nights, party bowls, or an afternoon pick-me-up, our gummy worms bring playful color and serious sour energy to every handful.</p>
+  </div>
+  <!--the image wouldn't load otherwise unless I put its actual width and height-->
+  <div class="col col--img">
+    <div class="box box--img">
+      <img
+        src="assets/images/Sour_Gummi_Worms_close_up_1200x1200.avif"
+        alt="Gummy worms"
+        width="1200"
+        height="1200">
+      </div>
+    </div>
+  </section>
+  <!--the naming scheme for this is column column text similar to grids 3, 1fr as an example -->
+<section class="row" aria-label="rainbow stripes">
+  <div class="col col--txt">
+    <h2>Rainbow Stripes</h2>
+    <p>Get ready for a chewy, colorful adventure! Our sweets are the rainbow of the candy world — soft, squishy, and packed with delicious fruit flavor in every bite.</p>
+    <p>Coated in a sweet, slightly crunchy sugar shell, they’re the perfect sweet treat for snacking, baking, or just plain fun. Cherry, lemon, lime, orange — pick your favorite or grab them all!</p>
+  </div>
+    <div class="col col--img">
+      <div class="box box--img">
+      <img
+        src="assets/images/Rainbow_strips.jpg"
+        alt="Rainbow candies" 
+        height="2560" 
+        width="2560">    
+      </div>
+    </div>
+  </section>
+</main> 
+
+<footer>
+    <p>&copy; 2026 More of Our Sweets</p>
+  </footer>
+</body>
+</html>
