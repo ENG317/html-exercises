@@ -1,28 +1,162 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <title>THE BRUTE FILMS</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/tv.css" />
+    <title>BRUTE TV REVIEWS</title>
   </head>
   <body>
-    <header aria-label="Site Header">
-      <h1>THE BRUTE TV</h1>
+    <a href="#a11y-basics" class="skip-to-link">Skip to content</a>
+    <header aria-label="Page Header">
+      <h1>BRUTE TV REVIEWS</h1>
     </header>
+
     <nav aria-label="Site Navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
-        <li><a href="reviews.html">Go to Film Reviews</a></li>
+        <li><a href="film.html">Go to Film Reviews</a></li>
         <li><a href="tv-reviews.html">Go to TV Reviews</a></li>
         <li><a href="book-reviews.html">Go to Book Reviews</a></li>
       </ul>
     </nav>
 
     <main aria-label="TV Reviews">
-      <h2>TV Reviews</h2>
-      <p>Welcome to the TV Reviews section!</p>
+      <!-- Introduction Section -->
+      <section class="intro-box" aria-labelledby="intro-heading">
+        <h2 id="intro-heading">Welcome to TV Reviews</h2>
+        <p>
+          Welcome to the TV Reviews section! Here you will see reviews of the
+          latest TV shows, including in-depth analysis, ratings, and
+          recommendations. Our team of critics provides honest and insightful
+          opinions to help you decide what to watch next. Stay tuned for our
+          latest reviews and discover your next favorite show!
+        </p>
+        <img
+          src="images/images-tv/tv-small-640x511.jpg"
+          srcset="
+            images/images-tv/tv-small-640x511.jpg     640w,
+            images/images-tv/tv-medium-1920x1530.jpg 1920w,
+            images/images-tv/tv-large-2400x1919.jpg  2400w
+          "
+          alt="posters layered."
+          width="888"
+          height="450"
+        />
+      </section>
+
+      <!-- Actual Reviews Section -->
+      <section class="reviews-container" aria-labelledby="reviews-list-heading">
+        <h2 id="reviews-list-heading">Latest Reviews</h2>
+        <p>
+          Explore our latest TV reviews, where we provide detailed insights into
+          the best and worst shows currently available. From action-packed
+          blockbusters to thought-provoking dramas, our reviews cover a wide
+          range of genres to cater to every TV enthusiast. Read on to find out
+          what makes these shows worth watching or avoiding!
+        </p>
+        <article class="review-box">
+          <h3>THE SOPRANOS</h3>
+          <p class="review-subtitle">
+            The First Modern Crime Drama on Television...
+          </p>
+          <p>
+            The SOPRANOS is a groundbreaking television series that redefined
+            the crime drama genre. With its complex characters, intricate
+            plotlines, and exceptional performances, the show has become a
+            cultural phenomenon. Critics have praised its writing, direction,
+            and overall production quality, making it one of the most acclaimed
+            series in television history.
+          </p>
+        </article>
+
+        <article class="review-box">
+          <h3>AVATAR: THE LAST AIRBENDER</h3>
+          <p class="review-subtitle">
+            A Critically Acclaimed Animated Series...
+          </p>
+          <p>
+            Avatar: The Last Airbender is a critically acclaimed animated series
+            that has captivated audiences of all ages. Set in a world where
+            individuals can manipulate the elements, the show follows the
+            journey of Aang, a young boy destined to save his world from the
+            oppressive Fire Nation. With its rich storytelling, well-developed
+            characters, and stunning animation, Avatar: The Last Airbender has
+            become a beloved classic in the realm of animated television.
+          </p>
+        </article>
+
+        <article class="review-box">
+          <h3>BREAKING BAD</h3>
+          <p class="review-subtitle">
+            The Culmination of the Small Screen's Ability to Tell Compelling
+            Stories...
+          </p>
+          <p>
+            Breaking Bad is a critically acclaimed television series that
+            explores the transformation of a high school chemistry teacher into
+            a methamphetamine manufacturer. The show follows Walter White, a man
+            who becomes involved in the drug trade to secure his family's
+            future. With its intricate plotlines, compelling characters, and
+            exceptional performances, Breaking Bad has become a modern
+            masterpiece of television drama. Its impact on the medium and
+            popular culture continues to resonate with audiences worldwide.
+          </p>
+        </article>
+
+        <article class="review-box">
+          <h3>BETTER CALL SAUL</h3>
+          <p class="review-subtitle">The Prequel of all Prequels...</p>
+          <p>
+            Better Call Saul is a critically acclaimed television series that
+            serves as a prequel to the beloved Breaking Bad. The show follows
+            the early life of Saul Goodman, a character who would later become
+            known as Jimmy McGill. With its intricate plotlines, compelling
+            characters, and exceptional performances, Better Call Saul has
+            become a modern masterpiece of television drama. Its impact on the
+            medium and popular culture continues to resonate with audiences
+            worldwide.
+          </p>
+        </article>
+
+        <article class="review-box">
+          <h3>SUCCESSION</h3>
+          <p class="review-subtitle">
+            A Surprising Take on Power and Family...
+          </p>
+          <p>
+            Succession is a dark comedy-drama that follows the Roy family, a
+            powerful media dynasty. The show explores themes of power, wealth,
+            and family dynamics as the Roys navigate their business empire and
+            personal relationships. With its sharp writing, compelling
+            characters, and exceptional performances, Succession has become a
+            modern masterpiece of television drama. Its impact on the medium and
+            popular culture continues to resonate with audiences worldwide.
+          </p>
+        </article>
+
+        <article class="review-box">
+          <h3>FULLMETAL ALCHEMIST: BROTHERHOOD</h3>
+          <p class="review-subtitle">
+            One of the Greatest Anime Series of all Time...
+          </p>
+          <p>
+            Fullmetal Alchemist: Brotherhood is a critically acclaimed anime
+            series that follows the journey of two brothers, Edward and Alphonse
+            Elric, as they search for the Philosopher's Stone. The show explores
+            themes of sacrifice, redemption, and the consequences of one's
+            actions. With its intricate plotlines, compelling characters, and
+            stunning animation, Fullmetal Alchemist: Brotherhood has become a
+            modern masterpiece of anime. Its impact on the medium and popular
+            culture continues to resonate with audiences worldwide.
+          </p>
+        </article>
+      </section>
     </main>
 
     <footer aria-label="Site Footer">
       <p>&copy; 2026 THE BRUTE REVIEW</p>
+      <a href="#" class="home">Back to Top</a>
     </footer>
   </body>
 </html>

@@ -1,0 +1,329 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+
+/* Fonts and Colors */
+/* LINDGREN:
+  Why not use the style guide code as advised?
+  The point of E3 was to develop a template set of styles to more quickly plug and play into new projects.
+*/
+:root {
+  --backgroundColor: #ffc1d9;
+  --foregroundColor: #0a0406;
+
+  --grayColor: #d3b7be;
+  --lightGrayColor: #8f7979;
+
+  --headingFontFamily: "Great Vibes", cursive;
+  --copyFontFamily: "Playfair Display", serif;
+  font-size: 20px;
+  --borderRadius: 6px;
+  --boxShadow: 0 2px 5px rgba(#333, 0.2);
+  margin: 0;
+  background-color: var(--backgroundColor);
+  color: var(--foregroundColor);
+}
+
+/* LINDGREN: Added the body selector here, as it should be before all of the elements contained by it */
+body {
+  /* LINDGREN: This tactic should be used sparingly. It's actually an A11y issue. Also, commented out unnecessary code. */
+  background-image:url(../images/cake-background.jpg);
+  margin: 0;
+  /* min-height: 100vh; */
+  /* box-sizing: border-box; */
+  /* border: 10px solid pink; */
+
+  /* LINDGREN: consider applying to your landmarks instead and use rem values  */
+  /* padding: 20px; */
+}
+
+/*==========
+  TYPOGRAPHY
+===========*/
+
+/* Font Families */
+body { font-family: var(--copyFontFamily); }
+h1,h2,h3 { font-family: var(--headingFontFamily); }
+
+/* Emphasis and Bolding */
+strong { font-weight: 500; }
+em { font-style: italic; }
+
+/* Font Weight, Sizing & Spacing */
+body {
+  /* LINDGREN: A little too bold as a default IMO */
+  font-weight: 400;
+  /* font-weight: 500; */
+  line-height: 1.5;
+  transition: all 0.3s ease;
+}
+h1 {
+  font-weight: 700;
+  /* Check out the clamp() method! */
+  font-size: clamp(2.5rem,3rem,3.5rem);
+  line-height: 1.2;
+  text-transform: none;
+}
+h2 {
+  font-weight: 600;
+  font-size: clamp(1.75rem,2rem,2.5rem);
+  line-height: 1.2;
+  text-transform: none;
+}
+
+a { font-weight: 500; }
+
+a, a:visited {
+  color: #100700;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #a83246;
+  text-decoration: underline;
+}
+
+/*==========
+  HEADER
+===========*/
+.container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* LINDGREN: You keep adding body selectors throughout. Reserve general selections for the top. The body is about as general as you can get, so you don't want to keep incorporating it as a condition throughout your files in multiple positions. That's a lot of places to remember and figure out which rule will apply based on the Cascade heuristic that we learned about. */
+/* body {
+  background-image:url(../images/cake-background.jpg);
+  margin: 0;
+  min-height: 100vh;
+  box-sizing: border-box;
+  border: 10px solid pink;
+  padding: 20px;
+  padding: 1rem;
+} */
+
+/*==========
+  NAVIGATION
+===========*/
+/* LINDGREN:
+  - You should use a class for your primary nav, since there can be more than one nav menu on a page.
+  - Use CSS nesting like we learned in class too.
+*/
+.primary_nav__container {
+  background-color: #ffc1d9;
+  /* border: 2px solid #ffc1d9; */
+  margin: 0 auto 20px auto;
+  text-align: center;
+
+  & ul {
+    /* display: flex; */
+    /* justify-content: center;
+    align-items: center; */
+    /* gap: 50px; */
+    margin: 0;
+    /* padding: 50; */
+  }
+
+  & li {
+    display: inline-block;
+    /* margin-right: 30px; */
+
+    &:last-child {
+      border-right: none;
+    }
+  }
+
+  & a {
+    display: block;
+    color:rgb(10, 10, 10);
+    /* font-family: "Playfair Display"; */
+    font-size: 30px;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 10px 18px;
+  }
+}
+
+/* nav ul{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  margin: 0;
+  padding: 50;
+}
+
+nav li{
+  display: inline-block;
+  margin-right: 30px;
+}
+
+nav li:last-child{
+  border-right: none;
+}
+
+nav a{
+  display: block;
+  color:rgb(10, 10, 10);
+  font-family: "Playfair Display";
+  font-size: 30px;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 10px 18px;
+} */
+
+/*====
+  MAIN
+=====*/
+
+main {
+  max-width: 1100px;
+  margin: auto;
+
+  & > * {
+    background-color: var(--backgroundColor);
+    box-shadow: -2px 3px 9px 2px rgb(243, 144, 161);
+    padding: 1rem;
+  }
+}
+
+/* ==========
+  FOOTER
+=========== */
+
+/* LINDGREN: None of this is needed to change default behavior. Plus, it's placed under the Footer section. */
+/* body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+}
+
+main {
+  flex: 1;
+} */
+
+
+/* LINDGREN: Use CSS Nesting */
+/* footer a{
+  font-size: 14px;
+} */
+
+footer {
+  background-color: #ffc1d9;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+
+  /* LINDGREN: Added within footer */
+  & a {
+    font-size: 14px;
+  }
+
+  /* LINDGREN: Added the ul>li for your list */
+  ul {
+
+    & li {
+      list-style-type: none;
+    }
+  }
+}
+
+/* COMPONENTS */
+
+.cake_layer__partition {
+  width: 100%;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 0.25rem;
+  box-shadow: 1px 1px 1px 1px var(--lightGrayColor);
+}
+
+hr {
+  border: 0;
+  margin: 1.35em auto;
+  max-width: 100%;
+  background-position: 50%;
+  box-sizing: border-box;
+  overflow: visible;
+}
+/* Consider using a special hr instead of an image */
+.hr_frosting_partition {
+  background-image: linear-gradient(45deg, white, var(--backgroundColor) 33.33%, var(--backgroundColor) 33.33%, white 66.67%, var(--backgroundColor) 66.67%, white 100%);
+  background-size: 10px 100%;
+  width: 80%;
+  height: 15px
+}
+
+
+/* MEDIA QUERIES */
+
+/* LINDGREN: Mobile should rely a lot on default behavior, and these styles weren't actually doing anything different than default block behavior. Plus, the .gallery wasn't on this page within the scheme of your site's original approach to CSS. It's a good case about how hard it woul dbe to maintain the site with this very tricky 1 css file per 1 html file approach. */
+/* Phone layout */
+/* @media (min-width:330px){
+  nav ul{
+    flex-direction: row;
+    justify-content: center;
+  }
+
+.gallery{
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 30px;
+  }
+} */
+
+/* MEDIUM - Tablet Layout */
+@media (min-width:650px){
+
+  /* INDEX page */
+
+  /* MAIN */
+  .showcase__container {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    padding: 1rem;
+    gap: 1rem;
+
+    & > section:first-child   { grid-column: 1/8; }
+    & > section:nth-child(2)  { grid-column: 8/-1; }
+    /* Cake */
+    & > section:nth-child(3)  { grid-column: 1/2; }
+    & > section:nth-child(4)  { grid-column: 2/-1; }
+
+    .cake_filler {
+      box-shadow: none;
+
+      & > #cake {
+        width: 100%;
+        height: auto;
+        align-self: anchor-center;
+      }
+    }
+
+  }
+  /* nav ul{
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .gallery{
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 30px;
+  } */
+}
+
+/* LINDGREN: In this case, you're not changing anything from the previous meda condition scope, so you don't need this. But, if you consolidate your CSS into one file, then you would most likely use this media condition */
+/* LARGE - Laptop+ Layout */
+/* @media (min-width: 950px){
+
+ nav ul{
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .gallery{
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 30px;
+  }
+} */
