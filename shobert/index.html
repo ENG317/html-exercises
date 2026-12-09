@@ -5,12 +5,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kailyn and Her Books - Home</title>
-  <link rel="stylesheet" href="assets/css/index.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 
 <body>
-  <section class="top-grid">
-    <a href="#main" class="skip-link">Skip to main content</a>
+  <!-- LINDGREN: Skip link is always first in the source code -->
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <!-- <section class="top-grid"> -->
+  <div class="top-grid">
+    <!-- <a href="#main" class="skip-link">Skip to main content</a> -->
     <header role="banner" aria-labelledby="page-title">
       <h1 id="page-title" class="title">Kailyn Shobert & Her Books</h1>
     </header>
@@ -22,25 +25,30 @@
         <li><a href="bookreviews.html">Book Reviews</a></li>
       </ul>
     </nav>
-  </section>
-  <main role="main" id="main" aria-label="main-content" class="content">
+  </div>
+  <main role="main" id="main" aria-label="main-content" class="content main_home">
     <section role="region" aria-labelledby="about-me">
-      <h2 id="about-me" class="aboutme">About Me</h2>
       <img class="headshot" src="assets/images/headshot-shobert-300x450.jpg" alt="Kailyn Shobert headshot" width="300"
         height="450" srcset="
             assets/images/headshot-shobert-150x225.jpg 150w,
             assets/images/headshot-shobert-300x450.jpg 300w,
             assets/images/headshot-shobert-600x900.jpg 600w
           " sizes="(max-width: 600px) 150px, (max-width: 900px) 300px, 600px" />
-      <p class="aboutmetext">
-        Hello, I'm Kailyn! I'm originally from a small town outside of Charlotte, NC but moved to Raleigh, NC to attend
-        NC State University. I love to read and share my love of books with others. My aspirations to work in publishing
-        stem from my love of
-        books and interest in the business side of the industry. Thus driving me to not only study English but also
-        Business Administration. Outside of my academic and professional pursuits, I enjoy crafting, thrifting, and
-        spending times with my friends. I also am a connoisseur of used bookstores and always on the lookout for a good
-        deal on a new read. I hope you enjoy exploring my website and discovering some of my favorite books!
-      </p>
+      <div class="aboutmetext">
+        <h2 id="about-me" class="aboutme">About Me</h2>
+        <p>
+          Hello, I'm Kailyn!
+        </p>
+        <p>
+          I'm originally from a small town outside of Charlotte, NC but moved to Raleigh, NC to attend NC State University. I love to read and share my love of books with others. My aspirations to work in publishing stem from my love of books and interest in the business side of the industry. Thus driving me to not only study English but also Business Administration.
+        </p>
+        <p>
+          Outside of my academic and professional pursuits, I enjoy crafting, thrifting, and spending times with my friends. I also am a connoisseur of used bookstores and always on the lookout for a good deal on a new read.
+        </p>
+        <p>
+          I hope you enjoy exploring my website and discovering some of my favorite books!
+        </p>
+      </div>
       <div class="quotebox">
         <p class="quote"> <strong>"Let's go rattle the stars."</strong> </p>
         <p class="author"> - Sarah J. Maas, <em>Queen of Shadows</em> </p>
