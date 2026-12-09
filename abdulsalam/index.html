@@ -4,181 +4,204 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Software Engineering 101</title>
+    <link rel="stylesheet" href="assets/css/index.css" />
+    <link rel="icon" type="image/png" href="assets/images/favicon.png" />
   </head>
   <body>
-    <header>
-      <h1>What is Software Engineering?</h1>
-    </header>
-    <nav>
-      <h2>Other Pages (Not Implemented)</h2>
-      <ul>
-        <li><a href="">How to Become a Software Engineer (Empty Link)</a></li>
-        <li><a href="">About the Student Org (Empty Link)</a></li>
+    <a class="skip-link" href="#main-content">Skip to the main content</a>
+    <nav role="navigation" aria-label="Primary Navigation">
+      <ul id="primary-nav">
+        <li>
+          <a id="current" href="index.html">Software Engineering 101</a>
+        </li>
+        <li>
+          <a href="careers.html">How to Become a Software Engineer</a>
+        </li>
       </ul>
     </nav>
+    <header role="banner" aria-label="Page banner with title of page">
+      <h1>What is Software Engineering?</h1>
+    </header>
 
-    <!----- Table of Contents (Change to Aside Later?) ----->
-    <section>
-      <h2>Table of Contents</h2>
-      <ul>
-        <li><a href="#section1">Overview of Software Engineering</a></li>
-        <li><a href="#section2">Day-to-Day Life of a Software Engineer</a></li>
-        <li>
-          <a href="#section3">Skills Needed to Become a Software Engineer</a>
-        </li>
-        <li><a href="#section4">Career Outlook for Software Engineers</a></li>
-      </ul>
-    </section>
+    <div class="main-body-grid">
+      <!----- Table of Contents ----->
+      <aside role="complementary">
+        <h2 id="secondary-navigation">Table of Contents</h2>
+        <nav aria-labelledby="secondary-navigation">
+          <ul>
+            <li>
+              <a href="#section_quick-overview"
+                >Overview of Software Engineering</a
+              >
+            </li>
+            <li>
+              <a href="#section_day-to-day">Day-to-Day Life</a>
+            </li>
+            <li>
+              <a href="#section_career-outlook">Career Outlook</a>
+            </li>
+          </ul>
+        </nav>
+      </aside>
+      <main
+        role="main"
+        aria-label="Description of Software Engineering"
+        id="main-content"
+      >
+        <!------------------- Quick Overview ------------------->
+        <section
+          id="section_quick-overview"
+          role="region"
+          aria-labelledby="overview"
+        >
+          <h2 id="overview">Overview of Software Engineering</h2>
+          <p>
+            Software engineering is the process of designing, building, testing,
+            and maintaining software. This includes all types of software, from
+            phone applications to hospital software. Software engineers usually
+            work on teams, and a lot of the job includes making sure a product
+            works after release.
+          </p>
+        </section>
 
-    <!------------------- Quick Overview ------------------->
-    <section id="section1">
-      <h2>Overview of Software Engineering</h2>
-      <p>
-        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sequi quo
-        molestias dignissimos error dolorem illum, quod ullam non veritatis qui.
-        Voluptate magni maiores ea mollitia.
-      </p>
+        <!------------------- DtD Life ------------------------->
+        <section
+          id="section_day-to-day"
+          role="region"
+          aria-labelledby="day-to-day"
+        >
+          <h2 id="day-to-day">Day-to-Day Life of a Software Engineer</h2>
+          <p>
+            It's easy to think that software engineers just spend all day
+            writing code, but they actually do a lot more than that. A normal
+            day includes time spent programming, but also meetings, planning,
+            and working with teammates. How much time goes to each depends on
+            the team and where they are in a project.
+          </p>
 
-      <h3>Overview of the Tech Industry</h3>
-      <p>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita quas
-        voluptate facilis accusantium, eos aliquam inventore laudantium, laborum
-        error odio iste, distinctio nihil velit quae.
-      </p>
-    </section>
+          <h3>Standup and Other Common Types of Meetings</h3>
+          <p>
+            Many teams start the day with a standup. This is a short meeting
+            where everyone says what they finished, what they are working on,
+            and whether anything is blocking them. Engineers also attend sprint
+            planning meetings to decide what to build next, design meetings to
+            discuss how a feature should work, and one-on-ones with their
+            managers.
+          </p>
 
-    <!------------------- DtD Life ------------------------->
-    <section id="section2">
-      <h2>Day-to-Day Life of a Software Engineer</h2>
-      <p>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus id
-        alias magnam adipisci nulla? Adipisci, vitae eligendi nemo porro unde
-        quod. Veniam laborum ut perferendis?
-      </p>
+          <h3>Actual Coding Work</h3>
+          <p>
+            When engineers are coding, they are usually adding a new product
+            feature, fixing a bug, or improving code that already exists. A lot
+            of this time goes to reading code that someone else wrote and
+            writing tests to check that changes work. Most engineers work inside
+            a large existing project, rather than building things from scratch.
+          </p>
+          <p>
+            Before new code is added to a project, a teammate usually reviews it
+            first. They read through the changes and leave comments or
+            suggestions. Code reviews help catch bugs early and keep the code
+            consistent.
+          </p>
+        </section>
 
-      <h3>Standup and Other Common Types of Meetings</h3>
-      <p>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat maiores
-        omnis quia aliquam perferendis explicabo modi adipisci natus ad totam
-        quisquam, impedit corrupti? Placeat, officiis!
-      </p>
+        <!------------------- Career Outlook ------------------->
+        <section
+          id="section_career-outlook"
+          role="region"
+          aria-labelledby="career-outlook"
+        >
+          <h2 id="career-outlook">Career Outlook for Software Engineers</h2>
+          <h3>Career Progression Ladder</h3>
+          <p>
+            The tech job market has had its up and down. Many companies hired
+            heavily in the early 2020s, but there have also been a lot of
+            layoffs and slowed-down hiring as a result of AI. Therefore,
+            internships and entry-level jobs became more competitive. However,
+            companies still need engineers, and it's still possible to become a
+            software engineer and get promoted.
+          </p>
 
-      <h3>Code Reviews</h3>
-      <p>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat maiores
-        omnis quia aliquam perferendis explicabo modi adipisci natus ad totam
-        quisquam, impedit corrupti? Placeat, officiis!
-      </p>
+          <p>
+            Most engineers start as new grad software engineers. After that,
+            they typically get promoted to being a mid-level software engineer,
+            and then a senior software engineer. Around the senior level,
+            engineers can follow one of two tracks: one more focused on people
+            management, and one more focused on technical output.
+          </p>
 
-      <h3>Actual Coding Work</h3>
-      <p>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat maiores
-        omnis quia aliquam perferendis explicabo modi adipisci natus ad totam
-        quisquam, impedit corrupti? Placeat, officiis!
-      </p>
-    </section>
-
-    <!------------------- Skills --------------------------->
-    <section id="section3">
-      <h2>Skills Needed to Become a Software Engineer</h2>
-      <p>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem,
-        repellendus id impedit, tempora qui saepe error voluptate molestias
-        dolorum esse quis ipsam aperiam. Voluptatem, quia?
-      </p>
-
-      <h3>Hard Skills</h3>
-      <p>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe provident
-        rem repudiandae corrupti repellat doloribus obcaecati, corporis
-        perspiciatis nihil tempore qui incidunt explicabo sapiente laborum.
-      </p>
-      <ul>
-        <li>[Skill 1]</li>
-        <li>[Skill 2]</li>
-        <li>[Skill 3]</li>
-      </ul>
-
-      <h3>Soft Skills</h3>
-      <p>
-        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Culpa
-        recusandae aliquam repudiandae officia ratione accusantium ipsa deserunt
-        at vitae, unde laborum voluptatem totam, labore consequatur!
-      </p>
-      <ul>
-        <li>[Skill 1]</li>
-        <li>[Skill 2]</li>
-        <li>[Skill 3]</li>
-      </ul>
-    </section>
-
-    <!------------------- Career Outlook ------------------->
-    <section id="section4">
-      <h2>Career Outlook for Software Engineers</h2>
-      <h3>Career Progression Ladder</h3>
-      <p>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro iste
-        mollitia autem sint obcaecati maiores aliquam exercitationem nam sequi
-        voluptas, vero asperiores, ut totam. Cupiditate.
-      </p>
-
-      <!---------- Imagine the div as a card container, then each li as a card -------->
-      <div>
-        <ul>
-          <li>
-            <!-- Track image container -->
-            <div>
-              <img
-                srcset="
-                  assets/book-placeholder-image-400x400.jpeg    400w,
-                  assets/book-placeholder-image-750x750.jpeg    750w,
-                  assets/book-placeholder-image-1000x1000.jpeg 1000w
-                "
-                src="assets/book-placeholder-image-400x400.jpeg"
-                alt="A placeholder picture of some books"
-                width="400" height="400"
-              />
-            </div>
-            <!-- Track content container -->
-            <div>
-              <h4>Management</h4>
+          <!---------- Card container, with each inner div as a card -------->
+          <div class="card-grid">
+            <article class="card">
+              <div class="card-icon">
+                <img
+                  srcset="
+                    assets/images/icon-management-40.png   40w,
+                    assets/images/icon-management-80.png   80w,
+                    assets/images/icon-management-120.png 120w
+                  "
+                  src="assets/images/icon-management-40.png"
+                  alt="Icon of two people"
+                  width="40"
+                  height="40"
+                />
+              </div>
+              <h4 class="card-title">Management Track</h4>
               <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                Perspiciatis, eligendi!
+                Engineering managers lead a team of engineers. They conduct
+                one-on-ones with engineers on their team, help decide what the
+                team works on, and take part in hiring. They usually write less
+                code than other engineers. Higher levels include directors and
+                vice presidents.
               </p>
-            </div>
-          </li>
-          <li>
-            <!-- Track image container -->
-            <div>
-              <img
-                srcset="
-                  assets/book-placeholder-image-400x400.jpeg    400w,
-                  assets/book-placeholder-image-750x750.jpeg    750w,
-                  assets/book-placeholder-image-1000x1000.jpeg 1000w
-                "
-                src="assets/book-placeholder-image-400x400.jpeg"
-                alt="A placeholder picture of some books"
-              />
-            </div>
-            <!-- Track content container -->
-            <div>
-              <h4>Individual Contributor</h4>
-              <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                Perspiciatis, eligendi!
-              </p>
-            </div>
-          </li>
-        </ul>
-      </div>
+            </article>
 
-      <h3>Layoffs</h3>
+            <article class="card">
+              <div class="card-icon">
+                <img
+                  srcset="
+                    assets/images/icon-contributor-40.png   40w,
+                    assets/images/icon-contributor-80.png   80w,
+                    assets/images/icon-contributor-120.png 120w
+                  "
+                  src="assets/images/icon-contributor-40.png"
+                  alt="Icon of code brackets"
+                  width="40"
+                  height="40"
+                />
+              </div>
+              <h4 class="card-title">Individual Contributor Track</h4>
+              <p>
+                Individual contributors do not manage people. They write code
+                and design and architect systems at a large scale. Higher levels
+                include staff and principal engineer.
+              </p>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+    <footer role="contentinfo" aria-label="Site footer">
+      <p>Author: Amina Abdulsalam</p>
       <p>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro iste
-        mollitia autem sint obcaecati maiores aliquam exercitationem nam sequi
-        voluptas, vero asperiores, ut totam. Cupiditate.
+        <a
+          href="assets/wireframes/Amina Abdulsalam's Revised HL Content Priority Guide.pdf"
+          >Content Priority Guide</a
+        >
       </p>
-    </section>
+      <p>
+        <a href="assets/wireframes/wireframes.pdf">Wireframes</a>
+      </p>
+      <p>
+        <a href="https://www.flaticon.com/free-icons/2-people"
+          >2 people icons created by Anggara - Flaticon</a
+        >
+      </p>
+      <p>
+        <a href="https://www.flaticon.com/free-icons/code"
+          >Code icons created by Royyan Wijaya - Flaticon</a
+        >
+      </p>
+    </footer>
   </body>
 </html>

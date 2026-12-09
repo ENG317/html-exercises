@@ -1,0 +1,538 @@
+/*
+   LUCY'S LITERATURE
+   Final Website Project
+   */
+
+/*
+   1. FONT IMPORTS
+  */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+
+/*
+   2. DESIGN VARIABLES
+   */
+
+:root {
+  --ivory: #F7F4ED;
+  --parchment: #E6DED0;
+  --forest: #354638;
+  --gold: #927B53;
+  --ink: #292621;
+  --white: #FFFFFF;
+
+  --heading-font: 'Cormorant Garamond', Georgia, serif;
+  --body-font: 'DM Sans', Arial, sans-serif;
+}
+
+
+/*
+   3. GENERAL STYLES
+   Mobile-first foundation
+   */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--ivory);
+  color: var(--ink);
+  font-family: var(--body-font);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+
+/*
+   4. TYPOGRAPHY
+   */
+
+h1, h2, h3, h4 {
+  font-family: var(--heading-font);
+  font-weight: 500;
+  line-height: 1.15;
+  color: var(--forest);
+}
+
+h1 {
+  font-size: clamp(2.8rem, 6vw, 5rem);
+}
+
+h2 {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+}
+
+h3 {
+  font-size: 1.8rem;
+}
+
+p {
+  max-width: 70ch;
+}
+
+a {
+  color: var(--forest);
+  text-underline-offset: 4px;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--ink);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--forest);
+  outline-offset: 5px;
+}
+
+
+/*
+   5. ACCESSIBILITY
+   */
+
+a[href="#main-content"] {
+  position: absolute;
+  top: -100px;
+  left: 1rem;
+  padding: 0.75rem 1rem;
+  background-color: var(--forest);
+  color: var(--white);
+  z-index: 100;
+}
+
+a[href="#main-content"]:focus {
+  top: 1rem;
+}
+
+/*
+   6. SITE HEADER
+   */
+
+header[role="banner"] {
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+  background-color: var(--ivory);
+  border-bottom: 1px solid var(--gold);
+}
+
+header h1 {
+  margin: 0;
+  letter-spacing: 0.04em;
+}
+
+
+/*
+   7. MAIN NAVIGATION
+   */
+
+nav {
+  background-color: var(--forest);
+  padding: 1rem;
+}
+
+nav ul {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: var(--ivory);
+  text-decoration: none;
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+nav a:hover {
+  color: var(--white);
+  text-decoration: underline;
+}
+
+nav a:focus-visible {
+  outline-color: var(--ivory);
+}
+
+/* 
+   8. MAIN CONTENT
+   */
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+main section {
+  padding: 2rem 0;
+  border-bottom: 1px solid var(--parchment);
+}
+
+main section:last-child {
+  border-bottom: none;
+}
+
+section h2 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+section p {
+  margin-bottom: 1.5rem;
+}
+
+
+/* 
+   9. IMAGES AND CAPTIONS
+   */
+
+main img {
+  width: 100%;
+  max-width: 600px;
+  margin: 1.5rem auto;
+  border: 1px solid var(--gold);
+  padding: 0.5rem;
+}
+
+figure {
+  margin: 1.5rem 0;
+}
+
+figcaption {
+  font-family: var(--heading-font);
+  font-size: 1.1rem;
+  font-style: italic;
+  text-align: center;
+  margin-top: 0.75rem;
+}
+
+/* 
+   10. ABOUT THE AUTHOR
+   */
+
+#about {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: 2rem;
+}
+
+#about img {
+  width: 100%;
+  margin: 0;
+}
+
+.about-text {
+  padding: 1rem 0;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--forest);
+  margin-bottom: 1rem;
+}
+
+.about-text h2 {
+  margin-bottom: 1.5rem;
+}
+
+.button {
+  display: inline-block;
+  background-color: var(--forest);
+  color: var(--ivory);
+  padding: 0.9rem 1.8rem;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  border: 1px solid var(--forest);
+  transition: background-color 0.3s ease;
+}
+
+.button:hover {
+  background-color: var(--ivory);
+  color: var(--forest);
+}
+
+/*
+   11. FEATURED WORKS
+   */
+
+.section-intro {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.section-intro p {
+  margin: 0 auto;
+}
+
+.works-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.work-card {
+  background-color: var(--parchment);
+  border: 1px solid var(--gold);
+  padding: 2rem;
+  transition: transform 0.3s ease;
+}
+
+.work-card:hover {
+  transform: translateY(-4px);
+}
+
+.work-number {
+  display: block;
+  font-family: var(--heading-font);
+  font-size: 3rem;
+  color: var(--forest);
+  line-height: 1;
+  margin-bottom: 1.5rem;
+}
+
+.work-card .eyebrow {
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: 1rem;
+}
+
+.work-card h3 {
+  margin: 1.5rem 0 1rem;
+}
+
+.work-card p {
+  margin-bottom: 0;
+}
+
+/*
+   12. FAVORITE GENRES
+   */
+
+.genres-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.genre-card {
+  padding: 2rem 1.5rem;
+  text-align: center;
+  border-top: 1px solid var(--gold);
+}
+
+.genre-card h3 {
+  margin: 0 0 1rem;
+  font-style: italic;
+}
+
+.genre-card p {
+  margin: 0 auto;
+  font-size: 0.95rem;
+}
+
+/*
+   13. CONTACT SECTION
+   */
+
+#contact {
+  background-color: var(--forest);
+  color: var(--ivory);
+  text-align: center;
+  padding: 3rem 2rem;
+  margin-top: 2rem;
+}
+
+#contact h2,
+#contact .eyebrow {
+  color: var(--ivory);
+}
+
+#contact p {
+  max-width: 55ch;
+  margin: 0 auto 2rem;
+}
+
+#contact .button {
+  background-color: var(--ivory);
+  color: var(--forest);
+  border-color: var(--ivory);
+}
+
+#contact .button:hover {
+  background-color: var(--forest);
+  color: var(--ivory);
+}
+
+#contact a:focus-visible {
+  outline-color: var(--ivory);
+}
+
+
+/*
+   14. SITE FOOTER
+   */
+
+footer {
+  background-color: var(--parchment);
+  text-align: center;
+  padding: 3rem 1.5rem;
+  border-top: 1px solid var(--gold);
+}
+
+footer p {
+  margin: 0.5rem auto;
+}
+
+.footer-brand {
+  font-family: var(--heading-font);
+  font-size: 2rem;
+  color: var(--forest);
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.footer-links a {
+  font-size: 0.85rem;
+}
+
+.copyright {
+  font-size: 0.75rem;
+}
+
+/*
+   RESPONSIVE LAYOUT: MEDIUM VIEWPORT
+   Tablets and smaller laptops
+   */
+
+@media (min-width: 768px) {
+
+  nav ul {
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+
+  main {
+    padding: 3rem 2rem;
+  }
+
+  main section {
+    padding: 3rem 0;
+  }
+
+  #about {
+    grid-template-columns: 2fr 3fr;
+    gap: 3rem;
+  }
+
+    .works-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .genres-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .work-card:last-child {
+    grid-column: 1 / -1;
+  }
+
+  #about {
+    padding-top: 1.5rem;
+  }
+}
+
+/*
+   RESPONSIVE LAYOUT: LARGE VIEWPORT
+   Desktop screens
+   */
+
+@media (min-width: 1024px) {
+
+  header[role="banner"] {
+    padding: 4rem 2rem;
+  }
+
+  nav ul {
+    gap: 3rem;
+  }
+
+  main {
+    padding: 4rem 3rem;
+  }
+
+  main section {
+    padding: 4rem 0;
+  }
+
+  #about {
+    gap: 4rem;
+  }
+
+    .works-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+
+  .genres-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+  }
+
+  .work-card:last-child {
+    grid-column: auto;
+  }
+}
+
+/*
+   PROJECT DOCUMENTATION
+   */
+
+.project-documentation {
+  margin-top: 2rem;
+}
+
+.project-documentation h3 {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.project-documentation ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.project-documentation a {
+  font-size: 0.85rem;
+}

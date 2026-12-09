@@ -4,123 +4,77 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>My Portfolio</title>
-    <style>
-      header {
-        text-align: center;
-        padding-top: 20px;
-        font-size: 25px;
-      }
-      .navbar {
-        background-color: #c6c6c6;
-        padding: 15px;
-        display: flex;
-        justify-content: center;
-        gap: 50px;
-        list-style: none;
-      }
-      .navbar {
-        font-size: 15px;
-        color: black;
-        text-decoration: none; 
-        padding: 10px 20px;
-      }
-      body {
-        background-color: #ebeadf;
-      }
-      .moving-banner {
-        position: absolute;
-        left: 0;
-        top: 50px;
-        animation: moveAcross 10s linear infinite;
-        z-index: 10;
-      }
-      @keyframes moveAcross {
-         0% {
-          left: 0%;}
-        100% {
-          left: 100%;}
-      }
-      .navbar a{
-        text-decoration: none;
-        color: #333333;
-        z-index: 1;
-      }
-      p {
-        text-align: right;
-        font-size: 15px;
-        line-height: 1.6; 
-        letter-spacing: 1px;
-        margin: 0;
-        flex-grow: 1;
-      }
-      .sidebar {
-        background-color: #eee68b;
-        width: fit-content;
-        box-sizing: border-box;
-        padding: 10px;
-        border-radius: 8px;
-        border: 1px solid #333333;
-        z-index: 11;
-        justify-self: end;
-      }
-
-    </style>
+    <link rel="stylesheet" href="css/home.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
   </head>
 
   <body>
-    <header class="site-header">
+    <a href="#main-content" class="skip-link"> Skip to Main Content </a>
+    <main id="main-content"></main>
+
+    <header class="site-header" aria-labelledby="Emily Uwabor Portfolio">
       <div class="title-container">
         <img
-        src="media/animated_birds_banner.png" class="moving-banner" width="150" height="150">
-        <h1>Welcome to My Portfolio</h1>
+          src="assets/images/animated_birds_banner.png"
+          aria-label="flappy-birds"
+          class="moving-banner"
+          width="150"
+          height="150"
+        />
+        <h1 id="Emily Uwabor Portfolio">Welcome to My Portfolio</h1>
       </div>
-            
-      <nav class="navbar">
+
+      <nav class="navbar" aria-label="Main navigation">
         <ul>
-          <li><a href="index.html">Home</a></li
-          <li><a href="videography.html">Videography</a></li>
+          <li><a href="index.html">Home</a></li>
           <li><a href="paintings.html">Paintings</a></li>
           <li><a href="contactme.html">Contact Me</a></li>
         </ul>
       </nav>
     </header>
 
-
     <main>
-      <section class="About me">
+      <section class="about-me" aria-labelledby="about-me-heading">
         <img
-src="media/Uwabor_Portfolio_Headshot_2048x2048.png" class="left-img" alt="Headshot image of Emily Uwabor" width="250" height="250">
-        <div class="About Me">
-          <h2>About Me</h2>
-          <p>
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus adipisci deserunt ad, dignissimos ipsum magnam laudantium alias fugit eos, odio, sit maiores officia. Aliquam quia fuga distinctio eveniet eius ratione quas in vero nesciunt tempora voluptatibus omnis beatae sunt, recusandae enim nobis pariatur nemo eum quisquam nam deleniti minima sed.
-    <img src="media/Uwabor_Portfolio_Headshot_512x512.png" 
-              srcset="
-                media/Uwabor_Portfolio_Headshot_512x512.png 512w,
-                media/Uwabor_Portfolio_Headshot_1024x1024.png 1024w,
-                media/Uwabor_Portfolio_Headshot_2048x2048.png 2048w
-              "
-              class="left-img" width="250" height="250"
-              alt="Headshot image of Emily Uwabor"
-    />
+          src="assets/images/Uwabor_Portfolio_Headshot_1024x1024.png"
+          class="left-img"
+          alt="Headshot image of Emily Uwabor"
+          srcset="
+            assets/images/Uwabor_Portfolio_Headshot_512x512.png    512w,
+            assets/images/Uwabor_Portfolio_Headshot_1024x1024.png 1024w,
+            assets/images/Uwabor_Portfolio_Headshot_2048x2048.png 2048w
+          "
+          sizes="(max-width: 768px) 80vw, 450px"
+        />
 
-    <p>
-      Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus adipisci deserunt ad, dignissimos ipsum magnam laudantium alias fugit eos, odio, sit maiores officia. Aliquam quia fuga distinctio eveniet eius ratione quas in vero nesciunt tempora voluptatibus omnis beatae sunt, recusandae enim nobis pariatur nemo eum quisquam nam deleniti minima sed.
-    </p>
+        <div>
+          <h2 id="about-me-heading">About Me</h2>
+          <p>
+            Hello! My name is Emily Uwabor, and I am a passionate artist and
+            creative individual. I have always been drawn to the world of art,
+            and I find joy in expressing myself through various mediums. My
+            artistic journey has allowed me to explore different styles and
+            techniques, constantly pushing the boundaries of my creativity. I
+            believe that art has the power to inspire, provoke thought, and
+            evoke emotions, and I strive to create pieces that resonate with
+            viewers on a personal level. Through my portfolio, I hope to share
+            my artistic vision and connect with fellow art enthusiasts who
+            appreciate the beauty and depth of visual expression.
+          </p>
         </div>
       </section>
-      
-      <aside class="sidebar">
-        <h2>Quick Links</h2>
-        <ul>
-          <li>a href="placeholder">Placeholder Link</a></li>
-          <li>a href="placeholder">Placeholder Link</a></li>
-          <li>a href="placeholder">Placeholder Link</a></li>
-        </ul>
-      </aside>
     </main>
     <footer>
-      <p> 2026 My Portfolio </p>
+      <p>2026 My Portfolio</p>
+      <a href="assets/wireframes/ENG-317-HL-Content-Priority-Guide.pdf">
+        Priority Guide
+      </a>
+      <a href="assets/wireframes/HomeWireframe.png"> Wireframes </a>
     </footer>
   </body>
 </html>

@@ -1,46 +1,80 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>The Romance Index</title>
-</head> 
-<body> 
-    <header>
-<img src="images/ romance-index-books-flowers-800x320.jpg"
-     srcset="images/romance-index-books-flowers-400x160.jpg 400w, images/romance-index-books-flowers-800x320.jpg 800w, images/romance-index-books-flowers-1200x480.jpg 1200w"
-     sizes="800"
-     width="320"
-     alt="Romance Books and Flowers">
-        <h1>The Romance Index</h1>
-        <nav>
-            <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="#">Browse Tropes</a></li>
-                <li><a href="#">Find Your Next Read</a></li>
-            </ul>
-        </nav>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <header role="banner">
+      <img
+        src="assets/images/THE ROMANCE INDEX CLUB.png"
+        srcset="assets/images/header-mobile.png 750w,
+             assets/images/THE ROMANCE INDEX CLUB.png 1500w"
+        sizes="100vw"
+        width="1500"
+        height="500"
+        alt="The Romance Index Club"
+      />
+      <h1>The Romance Index</h1>
+      <nav role="navigation" aria-label="Main Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="tropes.html">Browse Tropes</a></li>
+        </ul>
+      </nav>
     </header>
-    <main>
-        <section>
-            <h2> Find Your Next Love Story</h2>
-            <p>Because sometimes “I want a romance” isn't specific enough. Find your next read by the tropes you can't resist.</p>
-            
-        </section>
-        <section>
-            <h2>Browse by Trope</h2>
-            <ul>
-                <li>Enemies to Lovers</li>
-                <li>Friends to Lovers</li>
-                <li>Fake Dating</li>
-                <li>Second Chance Romance</li>
-                <li>Forced Proximity</li>
-                <li>Slow Burn</li>
-                <li>Grumpy x Sunshine</li>
-                <li>Workplace Romance</li>
-                <li>Forbidden Love</li>
-            </ul>
-        </section>  
+    <main role="main" id="main-content" aria-label="Romance Index Home">
+      <section role="region" aria-labelledby="find-next-read">
+        <h2 id="find-next-read">Find Your Next Love Story</h2>
+        <p>
+          Because sometimes, “I want to read a romance book” isn't specific
+          enough.
+        </p>
+
+        <p>
+          Maybe you're craving the tension of enemies who can't stand each
+          other, the sweetness of friends falling in love, or the anticipation
+          of a slow burn that makes every page worth turning.
+        </p>
+
+        <p>
+          Whatever your romantic preference, there's a story waiting for you.
+          Explore your favorite tropes, discover new ones, and find your next
+          love story with The Romance Index.
+        </p>
+      </section>
+      <section role="region" aria-labelledby="browse-tropes">
+        <h2 id="browse-tropes">Browse by Trope</h2>
+        <ul>
+          <li><a href="tropes.html#enemies-to-lovers">Enemies to Lovers</a></li>
+          <li><a href="tropes.html#friends-to-lovers">Friends to Lovers</a></li>
+          <li><a href="tropes.html#fake-dating">Fake Dating</a></li>
+          <li>
+            <a href="tropes.html#second-chance-romance"
+              >Second Chance Romance</a
+            >
+          </li>
+          <li><a href="tropes.html#forced-proximity">Forced Proximity</a></li>
+          <li><a href="tropes.html#slow-burn">Slow Burn</a></li>
+          <li><a href="tropes.html#grumpy-sunshine">Grumpy x Sunshine</a></li>
+          <li><a href="tropes.html#workplace-romance">Workplace Romance</a></li>
+          <li><a href="tropes.html#forbidden-love">Forbidden Love</a></li>
+        </ul>
+      </section>
     </main>
-</body>
+    <footer>
+      <p>Created by Kayla Lucas</p>
+
+      <p>
+        <a href="assets/wireframes/wireframe 1.png">Wireframe 1</a> |
+        <a href="assets/wireframes/wireframe 2.png">Wireframe 2</a> |
+        <a href="assets/wireframes/wireframe 3.png">Wireframe 3</a> |
+        <a href="assets/Priority%20Guide_ENG317.pdf">Priority Guide</a>
+      </p>
+    </footer>
+  </body>
 </html>
