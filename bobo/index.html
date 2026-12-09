@@ -3,25 +3,38 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Making Cents</title>
+    <meta
+      name="description"
+      content="Making Cents is a financial publication designed to help young adults manage and grow their money."/>
+    <title>Welcome | Making Cents</title>
+    <link rel="icon" type="image/png" href="assets/images/icon.png"/>
+    <link rel="stylesheet" href="css/style.css" />
   </head>
+  
   <body>
-    <header role="banner" aria-labelledby="making-cents-title">
-      <h1 id="making-cents-title">Making Cents</h1>
-      <p>Your guide to understanding and managing money.</p>
+    <!--skip link-->
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <!--page header-->
+    <header class="page-header" role="banner" aria-label="Site header">
+      <!--title-->
+      <div class="site-title">
+        <a class="site-name" href="index.html">Making Cents</a>
+        <p class="site-description">Your guide to understanding and managing money.</p>
+      </div>
+      <!--navigation-->
+      <nav class="page-navigation" role="navigation" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="manage.html">Manage Your Money</a></li>
+          <li><a href="grow.html">Grow Your Money</a></li>
+        </ul>
+      </nav>
     </header>
-    <nav role="navigation" aria-label="Main navigation">
-      <ul>
-        <li><a href="index.html">Money Basics</a></li>
-        <li><a href="financial-topics.html">Financial Topics</a></li>
-      </ul>
-    </nav>
-    <main id="main" role="main" aria-labelledby="main-heading">
-      <h2 id="main-heading">Making Cents Financial Guide</h2>
 
-      <!-- Welcome Section -->
-      <section role="region" aria-labelledby="welcome-heading">
-        <div>
+    <main id="main" role="main" aria-labelledby="page-title">
+      <!-- welcome section -->
+      <section class="welcome" role="region" aria-label="Introduction">
+        <div class="multimedia-container">
           <img
             src="assets/images/sprouting-money-480x267.jpg"
             srcset="
@@ -31,104 +44,89 @@
             "
             width="480"
             height="267"
-            alt="A plant in a jar of a stack of coins growing with the increase of coins"
+            alt="Watering a jar of coins to represent growing wealth."
           />
         </div>
-        <div>
-          <!-- LINDGREN:
-            Note how this is nested inside a section inside the main. The main starts with an h2
-            then you use h2 again within this section, despite the relationship.
-
-            In sum, this and any next level headings after the main's h2, should start with an h3.
-            Be sure to update you pages throughout with this feedback in mind.
-          -->
-          <!-- <h2 id="welcome-heading">Welcome to Making Cents</h2> -->
-          <h3 id="welcome-heading">Welcome to Making Cents</h3>
-          <p>
-            Lorem ipsum sit amet consectetur adipiscing elit. Understanding
-            money can help people make informed decisions about spending,
-            saving, investing, and planning for the future.
-          </p>
-
-          <p>
-            Lorem ipsum sit amet consectetur adipiscing elit. This publication
-            will break down immportant financial topics into an
-            easy-to-understand format.
-          </p>
+        <!--textual container-->
+        <div class="textual-container">
+          <h1 id="page-title">Welcome to Making Cents!</h1>
+          <p>Understanding money can help people make informed decisions about spending, saving, investing, and planning for the future.</p>
+          <p>This publication will break down important financial topics into an easy-to-understand format.</p>
         </div>
       </section>
 
-      <!-- What You'll Learn -->
-      <section role="region" aria-labelledby="what-youll-learn">
-        <h2 id="what-youll-learn">What You'll Learn</h2>
-        <p>
-          Explore the basics of finance and learn more about the topics that
-          affect everyday life.
-        </p>
-        <ul>
-          <li>
-            <strong>Investing 101</strong> - Learn the basics of investing and
-            how you can begin building wealth.
-          </li>
-          <li>
-            <strong>The Stock Market </strong> - Learn how stocks and financial
-            markets work.
-          </li>
-          <li>
-            <strong>Credit and Debt</strong> - Understand how to manage credit
-            and debt responsibly.
-          </li>
-          <li>
-            <strong>Taxes</strong> - Learn the basics of taxes and why they
-            matter
-          </li>
-          <li>
-            <strong>Retirement</strong> - Explore ways to begin prepare for your
-            financial future.
-          </li>
-          <li>
-            <strong>Personal Finance</strong> - Learn how to manage your money
-            and make informed financial decisions.
-          </li>
-          <li>
-            <strong>Finance in the News</strong> - Stay up to date on the latest
-            finacial news and how current events can affect your money.
-          </li>
-        </ul>
-      </section>
+      <!--who its for-->
+      <div class="who-container">
+      <!--the mission-->
+        <section class="card" role="region" aria-labelledby="mission-heading">
+          <h2 id="mission-heading">The Inspiration Behind Making Cents</h2>
+          <p>Our mission is to provide helpful guides that can be used to properly prepare individuals for their future financially.</p>
+        </section>
 
-      <!--Resources-->
-      <aside
-        id="resources"
-        role="complementary"
-        aria-labelledby="resources-heading"
-      >
-        <h2 id="resources-heading">Helpful Links & Resources</h2>
-        <p>Click these to learn more.</p>
-        <ul>
-          <li>
-            <a
-              href="https://www.occ.gov/topics/consumers-and-communities/community-affairs/resource-directories/financial-literacy/index-financial-literacy-resource-directory.html"
-              >Financial Literacy Resource
-            </a>
-          </li>
-          <li>
-            <a href="https://www.investor.gov/free-financial-planning-tools"
-              >Financial Planning Tools
-            </a>
-          </li>
-          <li>
-            <a href="https://www.mymoney.gov/"
-              >Federal Financial Education Resource
-            </a>
-          </li>
-        </ul>
-      </aside>
-    </main>
-    <!-- LINDGREN: Rather than repeat "info" and "Information", consider "Site copyright". You can update the label, if the footer offers more information beyond copyright. -->
+        <section class="card" role="region" aria-labelledby="audience-heading">
+          <h2 id="audience-heading">Built For Young Professionals</h2>
+          <p>Making Cents was created to be a tool for young adults and professionals eager to learn how to manage and grow their wealth.</p>
+        </section>
+      </div>
+
+      <!--preview to next two pages-->
+      <section class="previews" role="region" aria-labelledby="previews-heading">
+        <h2 id="previews-heading">Pick Where to Begin</h2>
+        
+        <!--preview container (manage card)-->
+      <div class="preview-container">
+        <article class="card" aria-labelledby="manage-heading">
+          <h3 id="manage-heading">Learn How to Manage Your Money</h3>
+          <p>Get your daily finances organized before you attemmpt to grow them.</p>
+          <ul>
+            <li>
+              <strong>Personal Finance</strong> - Learn how to manage your money and make informed financial decisions.
+            </li>
+            <li>
+              <strong>Credit and Debt</strong> - Understand how to manage credit and debt responsibly.
+            </li>
+            <li>
+              <strong>Taxes</strong> - Learn the basics of taxes and why they matter.
+            </li>
+          </ul>
+          <a href="manage.html">Begin managing your money</a>
+        </article>
+
+      <!--(growth card)-->
+        <article class="card" aria-labelledby="growth-heading">
+          <h3 id="growth-heading">Learn How to Grow Your Money</h3>
+          <p>Once you are able to manage your money, learn how to challenge it and grow in wealth.</p>
+          <ul>
+            <li>
+              <strong>Retirement</strong> - Explore ways to begin planning for retirement.
+            </li>
+            <li>
+              <strong>Investing 101</strong> - Learn the basics of investing and how you can begin building wealth.
+            </li>
+            <li>
+              <strong>The Stock Market</strong> - Learn how stocks and financial markets work.
+            </li>
+             <li>
+              <strong>Finance in the News</strong> - Stay up to date on the latest finacial news and how current events can affect your money.
+            </li>
+          </ul>
+          <a href="grow.html">Begin growing your money</a>
+        </article>
+      </div>
+    </section>
+  </main>
+    
     <footer role="contentinfo" aria-label="Site Information">
       <p>&copy; 2026 Making Cents. All rights reserved.</p>
-      <p>Your guide to understanding and managing money.</p>
+      <p>The guide to managing and growing your money.</p>
+
+      <!--add in the priority guide and wireframes pdf--> <!--delete this post link-->
+      <nav role="navigation" aria-label="Priority Guide and Wireframes">
+        <ul>
+          <li><a href="assets/images/priority-guide.pdf">Priority Guide PDF</a></li>
+          <li><a href="assets/images/Wireframes.pdf">Wireframes PDF</a></li>
+        </ul>
+      </nav>
     </footer>
   </body>
 </html>

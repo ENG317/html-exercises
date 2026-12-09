@@ -1,0 +1,202 @@
+/* Making Cents - Main Stylesheet */
+
+/* 1. Import Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap");
+
+/*2. Base Styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #e5eceb;
+  color: #223d07;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+/* 3. Typography */
+body {
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Playfair Display", serif;
+  color: navy;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 2rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+}
+
+a {
+  color: #254702;
+}
+
+strong {
+  font-weight: 600;
+}
+
+/* 4. Skip Link */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 0;
+  padding: 0.5rem 1rem;
+  background-color: #e5eceb;
+  color: #254702;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+/* 5. Header and Navigation */
+.page-header {
+  padding: 1rem;
+  border-bottom: 2px solid navy;
+}
+
+.site-name {
+  font-family: "Playfair Display", serif;
+  font-size: 1.75rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.site-description {
+  margin: 0.25rem 0 1rem;
+  font-size: 0.875rem;
+}
+
+.page-navigation ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  margin: 0;
+  list-style: none;
+}
+
+.page-navigation a {
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.page-navigation a:hover {
+text-decoration: underline;
+}
+
+/* 6. Page Sections */
+main {
+  padding: 1rem;
+}
+
+section, 
+.card {
+  margin-bottom: 1.5rem;
+}
+
+.card {
+  padding: 1rem;
+  background-color: rgb(175, 235, 175);
+  border-radius: 6px;
+}
+
+/* 7. Footer */
+footer {
+  padding: 1rem;
+  border-top: 2px solid navy;
+  font-size: 1rem;
+}
+
+footer ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+}
+
+/* 8. Media query for tablet */
+/*header edits*/
+@media (min-width: 768px) {
+  .page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .page-navigation ul {
+    flex-direction: row;
+    gap: 1.5rem;
+  }
+
+  /* 2-column grid layouts*/
+  .who-container, 
+  .preview-container, 
+  .topics-container,
+  .news-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 1.5rem;
+  }
+
+  /* featured cards to spread across columns */
+  .featured {
+    grid-column: 1 / -1;
+  }
+}
+
+/* 9. Media query for laptop */
+@media (min-width: 1024px) {
+  .welcome {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .welcome .multimedia-container,
+  .welceome .textual-container {
+    flex: 1;
+  }
+
+  .topics-container {
+    grid-template-columns: 2fr 1fr;
+  }
+
+  .topics-container .featured {
+    grid-column: 1;
+    grid-row: span 2;
+  }
+
+  .content-container {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    column-gap: 2rem;
+  }
+
+  .news-container {
+    grid-template-columns: 1fr;
+  }
+}
