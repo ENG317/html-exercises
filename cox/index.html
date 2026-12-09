@@ -3,22 +3,30 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Foster a Friend connects busy college students with local shelters for short-term pet fostering." />
+  <meta name="author" content="Presley Cox" />
   <title>Foster a Friend</title>
+  <link rel="icon" href="assets/images/pawicon.png" type="image/png" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
 <body>
-  <!-- LINDGREN: Missing the skip link here -->
-
-  <!-- LINDGREN
-    I noticed that your header element changes slightly from page to page. This isn't a content design "sin", per se, but you'll want to consider a consistent HTML pattern that you can then style consistently, even if the content changes from page to page.
-
-    That's about it, though. Well done!
-
-    You'll definitely update your HTML patterns, after you learn some CSS techniques, but that's super normal. You've created a great, accessible structure to nuance for the final.
-  -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <header role="banner" aria-label="Site header">
     <h1>Foster a Friend</h1>
     <p>Bridging the gap between shelter pets and busy college students.</p>
-    <figure>
+  </header>
+  <nav role="navigation" aria-label="Primary">
+    <ul>
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="housing.html">Housing</a></li>
+      <li><a href="financials.html">Financials</a></li>
+      <li><a href="rescue.html">Rescue Directory</a></li>
+    </ul>
+  </nav>
+  <main id="main-content" role="main" aria-label="Main content">
+
+    <!-- HERO IMAGE -->
+    <figure class="hero">
       <img
         src="assets/images/student-studying-with-dog-800x416.jpg"
         srcset="
@@ -32,16 +40,6 @@
       />
       <figcaption>Short-term pet fostering provides companionship for college students while helping local shelter animals.</figcaption>
     </figure>
-  </header>
-  <nav role="navigation" aria-label="Primary">
-    <ul>
-      <li><a href="index.html" aria-current="page">Home</a></li>
-      <li><a href="housing.html">Housing</a></li>
-      <li><a href="financials.html">Financials</a></li>
-      <li><a href="rescue.html">Rescue Directory</a></li>
-    </ul>
-  </nav>
-  <main id="main-content" role="main" aria-label="Main content">
 
     <!-- SAVE A LIFE -->
     <section role="region" aria-labelledby="save-a-life-heading">
@@ -52,17 +50,26 @@
     </section>
 
     <!-- MYTHS -->
-    <section role="region" aria-labelledby="common-myths-heading">
+    <section class="full-width" role="region" aria-labelledby="common-myths-heading">
       <h2 id="common-myths-heading">Common Myths</h2>
-      <ul>
-        <li>Myth: Living in an off-campus apartment disqualifies you. <br>Fact: Most shelters welcome student renters with landlord approval!</li>
-        <li>Myth: Fostering is too expensive. <br>Fact: Shelters provide food, crates, and medical care for free.</li>
-        <li>Myth: Fostering requires a long-term commitment that clashes with school breaks. <br>Fact: Fostering is highly flexible, and shelters actively look for short-term volunteers.</li>
+      <ul class="card-list">
+        <li>
+          <h3>Myth: Off-campus renters can't foster.</h3>
+          <p>Fact: Most shelters welcome student renters with landlord approval.</p>
+        </li>
+        <li>
+          <h3>Myth: Fostering is too expensive.</h3>
+          <p>Fact: Shelters provide food, crates, and medical care for free.</p>
+        </li>
+        <li>
+          <h3>Myth: Fostering clashes with school breaks.</h3>
+          <p>Fact: Fostering is flexible, and shelters actively look for short-term volunteers.</p>
+        </li>
       </ul>
     </section>
 
     <!-- HOW IT WORKS -->
-    <section role="region" aria-labelledby="how-it-works-heading">
+    <section class="full-width" role="region" aria-labelledby="how-it-works-heading">
       <h2 id="how-it-works-heading">How it Works</h2>
       <ol>
         <li>Get roommate and landlord consent.</li>
@@ -73,10 +80,10 @@
     </section>
 
     <!-- QUICK TOOLS -->
-    <section role="region" aria-labelledby="quick-tools-heading">
+    <section class="full-width" role="region" aria-labelledby="quick-tools-heading">
       <h2 id="quick-tools-heading">Quick Action Tools</h2>
-      <p>Download Tools to Get Started:</p>
-      <ul>
+      <p>Use These Tools to Get Started!</p>
+      <ul class="button-list">
         <li><a href="housing.html#landlord-approval">Landlord Approval Email Template</a></li>
         <li><a href="housing.html#roommate-agreement">Roommate Agreement Framework</a></li>
         <li><a href="rescue.html">Local Rescue Directory</a></li>
@@ -85,6 +92,13 @@
 
   </main>
   <footer role="contentinfo" aria-label="Site footer">
+    <h2>Project Documents</h2>
+    <ul>
+      <li><a href="assets/wireframes/priority-guide.pdf">Priority Guide (PDF)</a></li>
+      <li><a href="assets/wireframes/mobile-wireframe.png">Mobile Wireframe</a></li>
+      <li><a href="assets/wireframes/tablet-wireframe.png">Tablet Wireframe</a></li>
+      <li><a href="assets/wireframes/desktop-wireframe.png">Desktop Wireframe</a></li>
+    </ul>
     <p>&copy; 2026 Foster a Friend. All rights reserved.</p>
   </footer>
 </body>

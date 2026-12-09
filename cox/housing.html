@@ -3,14 +3,30 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Get your apartment, landlord, and roommates ready before you foster a shelter pet." />
+  <meta name="author" content="Presley Cox" />
   <title>Housing | Foster a Friend</title>
+  <link rel="icon" href="assets/images/pawicon.png" type="image/png" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
 <body>
-  <a href="#main-content">Skip to main content</a>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <header role="banner" aria-label="Site header">
     <h1>Housing</h1>
     <p>Get your living situation ready for a foster pet.</p>
-    <figure>
+  </header>
+  <nav role="navigation" aria-label="Primary">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="housing.html" aria-current="page">Housing</a></li>
+      <li><a href="financials.html">Financials</a></li>
+      <li><a href="rescue.html">Rescue Directory</a></li>
+    </ul>
+  </nav>
+  <main id="main-content" role="main" aria-label="Main content">
+
+    <!-- HERO IMAGE -->
+    <figure class="hero">
       <img
         src="assets/images/dog-outside-on-leash-800x534.jpeg"
         srcset="
@@ -24,17 +40,7 @@
       />
       <figcaption>Before you foster, make sure your living situation is ready for a pet.</figcaption>
     </figure>
-  </header>
-  <nav role="navigation" aria-label="Primary">
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="housing.html" aria-current="page">Housing</a></li>
-      <li><a href="financials.html">Financials</a></li>
-      <li><a href="rescue.html">Rescue Directory</a></li>
-    </ul>
-  </nav>
-  <main id="main-content" role="main" aria-label="Main content">
- 
+
     <!-- LANDLORD APPROVAL -->
     <section id="landlord-approval" role="region" aria-labelledby="landlord-approval-heading">
       <h2 id="landlord-approval-heading">Landlord Approval Email Template</h2>
@@ -45,7 +51,7 @@
     </section>
 
     <!-- ROOMMATE AGREEMENT -->
-    <section id="roommate-agreement" role="region" aria-labelledby="roommate-agreement-heading">
+    <section id="roommate-agreement" class="full-width" role="region" aria-labelledby="roommate-agreement-heading">
       <h2 id="roommate-agreement-heading">Roommate Agreement Framework</h2>
       <p>Talk through these points with your roommates before the pet arrives:</p>
       <ul>
@@ -55,10 +61,17 @@
         <li>What happens if someone has an allergy or concern</li>
       </ul>
     </section>
+
   </main>
-  
   <footer role="contentinfo" aria-label="Site footer">
+    <h2>Project Documents</h2>
+    <ul>
+      <li><a href="assets/wireframes/priority-guide.pdf">Priority Guide (PDF)</a></li>
+      <li><a href="assets/wireframes/mobile-wireframe.png">Mobile Wireframe</a></li>
+      <li><a href="assets/wireframes/tablet-wireframe.png">Tablet Wireframe</a></li>
+      <li><a href="assets/wireframes/desktop-wireframe.png">Desktop Wireframe</a></li>
+    </ul>
     <p>&copy; 2026 Foster a Friend. All rights reserved.</p>
   </footer>
-</body>  
+</body>
 </html>
