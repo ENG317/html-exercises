@@ -1,0 +1,121 @@
+/* LINDGREN:  
+  - Advised @import css statements at the top of your CS file for fonts
+  - CSS nesting techniques not applied, but important for the outcomes of this class
+  - Style guide (E3) approach not followed with :root declaration; color and font vars()
+  - Cascade approach not followed; mainly much of the code you originally pulled from an external source eearlier in the the first phas of the course.
+  - Note how you repeat yourself a lot in your CSS. That's because you are sharing lots of styles across your site, which is normal via CRAP design principles too. However, If you really wanted a multi-file approach, then there's a generalist approach to the process. Rather than per page, we typically separate concerns by broader design types, such as:
+    - vars.css: All general root variables
+    - typography.css: All general typography
+    - utils.css: All utility classes that you would create for broader use, e.g., margins, padding, width and height conditions, etc.
+    - components.css: Specific components
+    - style.css: Import all of your CSS files via the @import + url() approach
+*/
+
+/* ROOT */
+:root {
+  --background-color: #ebeadf;
+  --foreground-color: black;
+
+  font-size: 16px;
+  background-color: var(--background-color);
+}
+
+/* BODY */
+
+body {
+  /* background-color: #ebeadf; */
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* TYPOGRAPHY */
+
+/* Sizing */
+/* LINDGREN: A scheme should be defined, here's a start */
+
+h1 { font-size: 3.75rem; }
+h2 { font-size: 2.5rem; }
+h3 {}
+h4 {}
+h5 {}
+h6 {}
+
+/* Spacing */
+
+body {
+  line-height: 1.25;
+}
+
+/* LINDGREN: I showed off this "owl" selector in class */
+body > * + * {
+	margin-top: 4em;
+}
+
+main > * + * {
+	margin-top: 2em;
+}
+
+/* UTILS (if any) */
+
+
+/* SITE PAGE BANNER */
+
+
+/* NAVIGATION */
+
+
+/* ABOUT ME */
+
+/* LINDGREN: Just a variation here that isn't what I'd deem necessary--just different and simpler. Also, there's some issues with your flexbox approach, as it included nested flexboxes that weren't necessary. Below I use css nesting + a shape-outside paired with a simple float. */
+.about-me {
+  /* display: flex;
+  justify-content: center;
+  align-items: center; */
+  max-width: 900px;
+  margin: 50px auto;
+  /* gap: 40px; */
+
+  & > .left-img {
+    display: block;
+    float: left;
+    width: 100%;
+    max-width: 400px;
+    /* height: auto; */
+    height: 100%;
+    margin: 0 3rem 1rem 0;
+    border-radius: 50%;
+    shape-outside: circle();
+  }
+}
+
+/* COMPONENTS */
+
+/* LINDGREN: Added some little components that could add a little more thematic elements to reuse throughout your site */
+.a__cta {
+  display: inline-block;
+  padding: 1rem;
+  background-color: #ffe700;
+  color: var(--foreground-color);
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 0.35rem;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.highlight__underline {
+  text-decoration-line: underline;
+  text-decoration-color: #ffe700;
+}
+
+.first_line::first-line {
+  font-weight: 600;
+
+  &::first-letter {
+    font-size: 1.5rem;
+  }
+}
+
+/* @MEDIA CONDITIONS */

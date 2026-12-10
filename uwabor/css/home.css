@@ -16,12 +16,14 @@ header {
   font-size: 25px;
 }
 
+/* LINDGREN: You have the same thing written, starting on line 1 */
 body {
   background-color: #ebeadf;
   margin: 0;
   font-family: Arial, sans-serif;
 }
 
+/* LINDGREN: CSS nesting candidate here. Lots of others too. */
 /* Navigation */
 .navbar {
   background-color: #c6c6c6;
@@ -65,9 +67,9 @@ body {
 
 /* About Me section */
 .about-me {
-  display: flex;
+  /* display: flex;
   justify-content: center;
-  align-items: center;
+  align-items: center; */
   max-width: 900px;
   margin: 50px auto;
   gap: 40px;
@@ -80,19 +82,21 @@ body {
   display: block;
 }
 
-.about-me div {
+/* .about-me div {
   display: flex;
   flex-direction: column;
   max-width: 500px;
-}
+} */
 
 .about-me h2 {
+  /* A vast majority of spacing and sizing of textual elements should be handled in a typography scheme, e.g., see exercise 3 */
   margin-bottom: 10px;
 }
 
 .about-me p {
-  text-align: left;
-  margin: 0;
+  /* LINDGREN: That's default behavior for paragraphs */
+  /* text-align: left;
+  margin: 0; */
 }
 
 /* Sidebar */

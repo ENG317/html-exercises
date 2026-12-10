@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>My Portfolio</title>
     <link rel="stylesheet" href="css/home.css" />
+    <link rel="stylesheet" href="css/style.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -13,8 +14,14 @@
     />
   </head>
 
+  <!-- LINDGREN:
+   - Lots of A11y techniques missing/incomplete throughout your site unfortunately. See my notes from the midterm.
+   - Wireframes incomplete; needed plan across width conditions
+  -->
+
   <body>
     <a href="#main-content" class="skip-link"> Skip to Main Content </a>
+    <!-- LINDGREN: There should only be one main per page. And, the idea of a skip link is to provide a quick link to the "main" content of the page for visually impaired users. -->
     <main id="main-content"></main>
 
     <header class="site-header" aria-labelledby="Emily Uwabor Portfolio">
@@ -53,19 +60,17 @@
         />
 
         <div>
-          <h2 id="about-me-heading">About Me</h2>
-          <p>
-            Hello! My name is Emily Uwabor, and I am a passionate artist and
-            creative individual. I have always been drawn to the world of art,
-            and I find joy in expressing myself through various mediums. My
-            artistic journey has allowed me to explore different styles and
-            techniques, constantly pushing the boundaries of my creativity. I
-            believe that art has the power to inspire, provoke thought, and
-            evoke emotions, and I strive to create pieces that resonate with
-            viewers on a personal level. Through my portfolio, I hope to share
-            my artistic vision and connect with fellow art enthusiasts who
-            appreciate the beauty and depth of visual expression.
+          <!-- LINDGREN: Variation to consider -->
+          <h2 id="about-me-heading">Hello!</h2>
+          <p class="first_line">
+            My name is <span class="highlight__underline">Emily Uwabor</span>, and I am a passionate artist and
+            creative individual. I always been drawn to the world of art, and I find joy in expressing myself through various mediums. My artistic journey has allowed me to explore different styles and techniques, constantly pushing the boundaries of my creativity.
           </p>
+          <p>
+            I believe that art has the power to inspire, provoke thought, and evoke emotions, and I strive to create pieces that resonate with viewers on a personal level. Through my portfolio, I hope to share my artistic vision and connect with fellow art enthusiasts who appreciate the beauty and depth of visual expression.
+          </p>
+          <!-- LINDGREN: We talked a lot about using call to actions -->
+          <a class="a__cta" href="paintings.html">Check out my paintings</a>
         </div>
       </section>
     </main>
