@@ -134,6 +134,8 @@ header h1 {
    7. MAIN NAVIGATION
    */
 
+/* LINDGREN: Consider creating a reusable class for the primary nav menu, since you could have numerous navs. Also, CSS nesting should be used throughout your work, when appropriate. I'll provide an example below. */
+
 nav {
   background-color: var(--forest);
   padding: 1rem;
@@ -150,20 +152,78 @@ nav ul {
 }
 
 nav a {
-  color: var(--ivory);
-  text-decoration: none;
+  /* color: var(--ivory);
+  text-decoration: none; */
   font-size: 0.85rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
+
+  /* LINDGREN: One technique to ensure more A11Y-visible approach to links */
+  text-decoration: none;
+  color: var(--ivory);
+  background-image: linear-gradient(var(--gold), var(--gold)), linear-gradient(var(--parchment), var(--parchment));
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  background-size: 0 2px, 100% 2px;
+  transition: background-size .2s ease;
+  position: relative;
 }
 
 nav a:hover {
-  color: var(--white);
-  text-decoration: underline;
+  /* color: var(--white); */
+  /* text-decoration: underline; */
+  /* LINDGREN: Add a delay in the change */
+  background-size: 100% 2px, 100% 100%;
+  padding: 5px;
+  transition: background-size .2s ease;
 }
 
 nav a:focus-visible {
   outline-color: var(--ivory);
+}
+
+.primary_nav__container {
+  background-color: var(--forest);
+  padding: 1rem;
+
+  & ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  & a {
+    color: var(--ivory);
+    text-decoration: none;
+    font-size: 0.85rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    /* LINDGREN: One technique to ensure more A11Y-visible approach to links */
+    text-decoration: none;
+    color: var(--ivory);
+    background-image: linear-gradient(var(--gold), var(--gold)), linear-gradient(var(--parchment), var(--parchment));
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+    background-size: 0 2px, 100% 2px;
+    transition: background-size .2s ease;
+    position: relative;
+
+    &:hover {
+      color: var(--white);
+      text-decoration: underline;
+      /* LINDGREN: Add a delay in the change */
+      background-size: 100% 2px, 100% 100%;
+      padding: 5px;
+      transition: background-size .2s ease;
+    }
+    &:focus-visible {
+      outline-color: var(--ivory);
+    }
+  }
 }
 
 /* 
@@ -251,24 +311,6 @@ figcaption {
 
 .about-text h2 {
   margin-bottom: 1.5rem;
-}
-
-.button {
-  display: inline-block;
-  background-color: var(--forest);
-  color: var(--ivory);
-  padding: 0.9rem 1.8rem;
-  text-decoration: none;
-  text-transform: uppercase;
-  font-size: 0.8rem;
-  letter-spacing: 0.12em;
-  border: 1px solid var(--forest);
-  transition: background-color 0.3s ease;
-}
-
-.button:hover {
-  background-color: var(--ivory);
-  color: var(--forest);
 }
 
 /*
@@ -422,6 +464,30 @@ footer p {
 
 .copyright {
   font-size: 0.75rem;
+}
+
+/* COMPONENTS */
+
+/* LINDGREN: Added this section and moved the reusable utility here as an example to look toward using classes with reuse in mind. */
+
+.button {
+  display: inline-block;
+  background-color: var(--forest);
+  color: var(--ivory);
+  padding: 0.9rem 1.8rem;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  border: 1px solid var(--forest);
+  transition: background-color 0.3s ease;
+
+  &:hover {
+    /* background-color: var(--ivory); */
+    /* LINDGREN: Thinking this helps still visually differentiate it for A11Y reasons, i.e., contrast is your design buddy */
+    background-color: var(--parchment);
+    color: var(--forest);
+  }
 }
 
 /*
