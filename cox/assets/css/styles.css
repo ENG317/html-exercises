@@ -104,6 +104,12 @@ img {
 /* ==========================================================
    SITE HEADER
    ========================================================== */
+
+/* LINDGREN:
+  - These selectors are not quite appropriate here. A class for the site's banner would be more appropriate, rather than linking the selection to A11Y selection conditions. You would want to reserve that type of selection for A11Y concerns. You would want to update your code throughout with this in mind.
+  - This area also brings up the lack of CSS nesting techniques, which I would have liked to see you apply throughout. I'll provide a quick example after this code.
+
+*/
 header[role="banner"] {
   background-color: var(--color-navy);
   padding: 2rem 1rem;
@@ -118,6 +124,23 @@ header[role="banner"] h1 {
 header[role="banner"] p {
   color: var(--color-orange-light);
   margin: 0;
+}
+
+/* LINDGREN: Here's a reusable class that uses nesting to scope out your work more effectively. It also self-documents your code, and you can close up the scope when you're done working on it too. */
+.site_banner__container {
+  background-color: var(--color-navy);
+  padding: 2rem 1rem;
+  text-align: center;
+
+  & h1 {
+    color: var(--color-white);
+    margin-bottom: 0.5rem;
+  }
+
+  & p {
+    color: var(--color-orange-light);
+    margin: 0;
+  }
 }
 
 /* ==========================================================
