@@ -1,36 +1,47 @@
 <!doctype html>
 <html lang="en">
-  <a href="assets/final-concept-design-plan-oneal.pdf" download
-    >Download the Final Concept Design Plan</a
-  >
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="css/style.css" />
-    <title>THE BRUTE REVIEW</title>
-  </head>
-  <body>
-    <a href="#a11y-basics" class="skip-to-link">Skip to content</a>
-    <header>
-      <img
-        src="images/oneal-bird-image-641x1126.jpg"
-        width="285"
-        height="425"
-        alt="The Brute Review Logo"
-      />
-      <h1>THE BRUTE REVIEW</h1>
-      <p>Blunt Reviews about the Latest in the Arts!</p>
-    </header>
+<!-- <a href="assets/final-concept-design-plan-oneal.pdf" download>Download the Final Concept Design Plan</a> -->
 
-    <nav aria-label="Primary Navigation">
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="film.html">Film Reviews</a></li>
-        <li><a href="tv-reviews.html">TV Reviews</a></li>
-        <li><a href="book-reviews.html">Book Reviews</a></li>
-      </ul>
-    </nav>
-    <body>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/style.css" />
+  <title>THE BRUTE REVIEW</title>
+</head>
+
+<body>
+  <!-- LINDGREN:
+      Connor, I'm ok with some patterns copy/pasted, but do so with contextual effort.
+      This skip link will not work, because it is referencing an ID value from my demo.
+    -->
+  <a href="#a11y-basics" class="skip-to-link">Skip to content</a>
+
+  <!-- LINDGREN: Missing ARIA role and label -->
+  <header>
+    <img src="images/oneal-bird-image-641x1126.jpg" width="285" height="425" alt="The Brute Review Logo" />
+    <h1>THE BRUTE REVIEW</h1>
+    <p>Blunt Reviews about the Latest in the Arts!</p>
+  </header>
+
+  <nav aria-label="Primary Navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="film.html">Film Reviews</a></li>
+      <li><a href="tv-reviews.html">TV Reviews</a></li>
+      <li><a href="book-reviews.html">Book Reviews</a></li>
+    </ul>
+  </nav>
+  <!-- LINDGREN: I removed and revised the extra body element that was here I'm suspecting a little too much copy and pasting here. -->
+
+  <!-- LINDGREN: Note the different in structure -->
+  <main>
+
+    <div class="top_matter__container">
+
+      <div class="media__container">
+        <img src="images/oneal-bird-image-641x1126.jpg" width="641" height="1126" alt="The Brute Review Logo" />
+      </div>
+
       <section aria-labelledby="welcome">
         <h2 id="welcome">WELCOME</h2>
         <p>
@@ -41,67 +52,55 @@
           for everyone. Explore our reviews and discover your next favorite
           piece of entertainment!
         </p>
-        <section aria-labelledby="about">
-          <h2 id="about">ABOUT</h2>
-          <p>
-            THE BRUTE REVIEW is dedicated to providing honest and blunt reviews
-            of the latest films, TV shows, and books. Our team of passionate
-            critics shares their opinions on the best and worst releases in the
-            arts, helping you make informed decisions about what to watch or
-            read next. We believe in giving our readers a clear and concise
-            understanding of the entertainment landscape, so you can enjoy your
-            favorite media without any surprises.
-          </p>
-        </section>
       </section>
-    </body>
 
-    <main id="call-to-action-cards">
+      <section aria-labelledby="about">
+        <h2 id="about">ABOUT</h2>
+        <p>
+          THE BRUTE REVIEW is dedicated to providing honest and blunt reviews
+          of the latest films, TV shows, and books. Our team of passionate
+          critics shares their opinions on the best and worst releases in the
+          arts, helping you make informed decisions about what to watch or
+          read next. We believe in giving our readers a clear and concise
+          understanding of the entertainment landscape, so you can enjoy your
+          favorite media without any surprises.
+        </p>
+      </section>
+    </div>
+
+    <div class="call-to-action-cards">
       <section aria-labelledby="film-reviews">
         <h2 id="film-reviews">FILM REVIEWS</h2>
-        <img
-          src="images/oneal-film-image-625x350.jpg"
-          width="625"
-          height="350"
-          alt="Film Image"
-        />
+        <img src="images/oneal-film-image-625x350.jpg" width="625" height="350" alt="Film Image" />
         <p>Reviewing the Best and Worst Films Both New and Old!</p>
         <p><a href="reviews.html">Explore Film Reviews</a></p>
       </section>
 
       <section aria-labelledby="tv-reviews">
         <h2 id="tv-reviews">TV REVIEWS</h2>
-        <img
-          src="images/oneal-tv-image-625x350.jpeg"
-          width="625"
-          height="350"
-          alt="TV Image"
-        />
+        <img src="images/oneal-tv-image-625x350.jpeg" width="625" height="350" alt="TV Image" />
         <p>Discussing the Best and Worst TV Shows!</p>
         <p><a href="tv-reviews.html">Explore TV Reviews</a></p>
       </section>
 
       <section aria-labelledby="book-reviews">
         <h2 id="book-reviews">BOOK REVIEWS</h2>
-        <img
-          src="images/oneal-books-small-625x426.jpg"
-          width="625"
-          height="426"
-          alt="Books Image"
-          srcset="
-            images/oneal-books-large-2400x1600.jpg  820w,
-            images/oneal-books-medium-1920x1280.jpg 800w,
-            images/oneal-books-small-625x426.jpg    625w
-          "
-        />
+        <img src="images/oneal-books-small-625x426.jpg" width="625" height="426" alt="Books Image" srcset="
+              images/oneal-books-large-2400x1600.jpg  820w,
+              images/oneal-books-medium-1920x1280.jpg 800w,
+              images/oneal-books-small-625x426.jpg    625w
+            " />
         <p>Reviewing the Latest and Greatest Pieces of Literature!</p>
         <p><a href="book-reviews.html">Explore Book Reviews</a></p>
       </section>
-    </main>
+    </div>
 
-    <footer>
-      <p>&copy; 2026 THE BRUTE REVIEW</p>
-      <a href="#" class="home">Back to Top </a>
-    </footer>
-  </body>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 THE BRUTE REVIEW</p>
+    <a href="#" class="home">Back to Top </a>
+  </footer>
+</body>
+
 </html>
