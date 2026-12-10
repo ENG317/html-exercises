@@ -1,106 +1,115 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Adra's Closet</title>
-    <link rel="stylesheet" href="assets/css/style.css">
-  </head>
-  <body class="wireframe-one">
-    <!-- MARK: Basics that Everyone Should Have in their Wardrobe -->
-    <div class="title">
-      <header>
-        <h1>Adra's Closet</h1>
-      </header>
-   </div>
-    <nav role="navigation" aria-label="Main Navigation">
-      <ol class="gallery"><a href="something.html">The Gallery</a></ol>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adra's Closet</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="wireframe-one">
+  <!-- MARK: Basics that Everyone Should Have in their Wardrobe -->
+  <div class="title">
+    <header>
+      <h1>Adra's Closet</h1>
+    </header>
+  </div>
+  <nav role="navigation" aria-label="Main Navigation">
+    <a href="index.html">Home</a>
+    <a href="gallery.html">The Gallery</a>
   </nav>
-   <main role="main" id="main" aria-label="basics that everyone should have in their wardrobe">
-    <!-- LINDGREN
-      - Remember that landmark / sectioning elements should help create an easily perceivable method to quickly understand the bi landmark topics of a page -- kinda like skimming a page for us visually-abled folks, right? That said, you create a landmark role for a header instead of the entire section as a role="region". I've updated the first section as a guide for revision for the other sections.
-      - Sidenote: I also resolved some indentation issues within the section, but the section itself is still not represented appropriately overall, since the body's children elements are off kilter.
-    -->
-    <section role="region" aria-labelledby="wardrobe-basics">
+  <main role="main" id="main" aria-label="basics that everyone should have in their wardrobe" class="showcase_grid__container">
+
+    <section class="flex__featured_container" role="region" aria-labelledby="wardrobe-basics">
       <header>
         <h2 id="wardrobe-basics">Basics that Everyone Should Have in their Wardrobe</h2>
       </header>
-        <p>
-         In an age where fast fashion is a consistent thorn in true style's side,
-         it's important to create a wardrobe that is both sustainable and
-         timeless.
-        </p>
-    <div>     
-      <h3>All You Need</h3>    
-      <ol>
-        <li>A basic white tee</li>
-        <li>A pair of dark wash jeans</li>
-        <li>A versatile belt</li>
-        <li>A classic blazer</li>
-        <li>A pair of walking shoes</li>
-      </ol>
-    </div>
+      <p>
+        In an age where fast fashion is a consistent thorn in true style's side,
+        it's important to create a wardrobe that is both sustainable and
+        timeless.
+      </p>
+      <div>
+        <h3>All You Need</h3>
+        <ol>
+          <li>A basic white tee</li>
+          <li>A pair of dark wash jeans</li>
+          <li>A versatile belt</li>
+          <li>A classic blazer</li>
+          <li>A pair of walking shoes</li>
+        </ol>
+      </div>
     </section>
-      <section>
-        <div class="image-one">
-          <img src="https://cdn.mos.cms.futurecdn.net/kkwzwzMq7Q3y3BHnUvFpkn.jpg" 
-          width=300
-          height=300
-          alt="fall fashion diva">
-        </div>
-          <!-- MARK: What's Already in your Closet? -->
+
+    <!-- LINDGREN: Added visual component to grid idea -->
+    <div class="grid_img__container">
+      <img src="assets/images/fall-fashion-fit-800x1004.png" alt="" />
+    </div>
+
+    <section class="flex__featured_container">
+      <!-- MARK: What's Already in your Closet? -->
       <header aria-labelledby="what's-already-in-your-closet">
         <h2 id="what's-already-in-your-closet">What's Already in your Closet?</h2>
       </header>
-        <div>
-          <p>
-            Before you go out and buy new clothes, take a look at what you
-            already have in your closet. You may be surprised at how many items
-            you can create outfits with.
-          </p>
-      </section>
+      <div class="image-one">
+        <!-- LINDGREN: Remember not to hotlink images/resources -->
+        <img src="https://cdn.mos.cms.futurecdn.net/kkwzwzMq7Q3y3BHnUvFpkn.jpg" width=300 height=300
+          alt="fall fashion diva">
+      </div>
+      <div>
+        <p>
+          Before you go out and buy new clothes, take a look at what you
+          already have in your closet. You may be surprised at how many items
+          you can create outfits with.
+        </p>
+    </section>
 
-      <!-- LINDGREN: Why is this outside of a section? Any particular reason why you would change your HTML pattern and relationships? Consider how all of these elements are now associated as being part of the main element more directly now, instead of related to a particular section of the main. That structuring means something, and will impact a11y in subtle ways. -->
-      <!-- MARK: How to Thrift Like a Pro -->
-      <header aria-labelledby="how-to-thrift-like-a-pro">
+    <!-- MARK: How to Thrift Like a Pro -->
+    <!-- LINDGREN: Add a section wrapper? That's what my previous comment suggested. -->
+    <section class="flex__featured_container" role="region" aria-labelledby="how-to-thrift-like-a-pro">
+
+      <header>
         <h2 id="how-to-thrift-like-a-pro">How to Thrift Like a Pro</h2>
       </header>
-      <p>
-        There are several tricks to thrifting that can help you find the best
-        pieces.
-      </p>
-      <ol>
-        <li>Learn to identify quality fabrics and construction.</li>
-        <li>Know your body type and what styles flatter you.</li>
-        <li>Don't be afraid to mix and match different pieces.</li>
-      </ol>
-    <div class="image-two">
-      <img
-        src="assets/images/fall-fashion-fit-250x314.png"
-        alt="Fall outfit of a woman wearing a white knit outfit with brown accessories"
-        width="250" height="314"
-        srcset="
-          assets/images/fall-fashion-fit-250x314.png  250w,
-          assets/images/fall-fashion-fit-400x502.png  400w,
-          assets/images/fall-fashion-fit-800x1004.png 800w
-        "
-        sizes="(max-width: 400px) 100vw, 400px"
-      />
-    </div>
-    </main>
-    <!-- LINDGREN: All content should be contained by the body -->
-    <footer>
-      <p>
-        Copyright © 2026 Adra's Closet. All Rights Reserved.
-      </p>
-    </footer>
-  </body>
+
+      <div>
+        <p>
+          There are several tricks to thrifting that can help you find the best
+          pieces.
+        </p>
+        <ol>
+          <li>Learn to identify quality fabrics and construction.</li>
+          <li>Know your body type and what styles flatter you.</li>
+          <li>Don't be afraid to mix and match different pieces.</li>
+        </ol>
+      </div>
+
+      <div class="image-two">
+        <img src="assets/images/fall-fashion-fit-250x314.png"
+          alt="Fall outfit of a woman wearing a white knit outfit with brown accessories" width="250" height="314" srcset="
+            assets/images/fall-fashion-fit-250x314.png  250w,
+            assets/images/fall-fashion-fit-400x502.png  400w,
+            assets/images/fall-fashion-fit-800x1004.png 800w
+          " sizes="(max-width: 400px) 100vw, 400px" />
+      </div>
+    </section>
+  </main>
+  <!-- LINDGREN: All content should be contained by the body -->
   <footer>
-    <p class="footer">
+    <p>
       Copyright © 2026 Adra's Closet. All Rights Reserved.
     </p>
-    <div class="file">    
-      <ol><a href="assets/css/ENG 317 Images.pdf">PDFs of Priority Guide and Wireframes</a></ol>
-    </div>
   </footer>
+</body>
+<!-- LINDGREN: This footer's outside of the scope of the body. And, there really should only be one footer for the page. -->
+<footer>
+  <p class="footer">
+    Copyright © 2026 Adra's Closet. All Rights Reserved.
+  </p>
+  <div class="file">
+    <ol><a href="assets/css/ENG 317 Images.pdf">PDFs of Priority Guide and Wireframes</a></ol>
+  </div>
+</footer>
+
 </html>
