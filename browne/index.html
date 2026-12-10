@@ -4,26 +4,32 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Jenny Browne for NC</title>
-    <style>
+    <!-- <style>
       @import url("https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap");
-    </style>
+    </style> -->
+    <!-- Stylesheet is an asset, so it should be in your assets folder. -->
     <link rel="stylesheet" href="style.css" />
   </head>
   <body class="homepage">
     <a href="#main" class="skip-link">Skip to main content</a>
     <header role="banner" aria-labelledby="page-title">
+      <!-- LINDGREN: This div isn't adding any capacities, since the h1 is containing everything. Also, the h1 is for textual content, so the use of an h1 is not appropriate for A11Y reasons in particular. You could add a <span>-->
       <div>
         <h1 id="page-title">
+          <!-- LINDGREN: Added a new A11Y technique for abbreviations -->
+          <span class="hide__text">Jenny for <abbr title="North Carolina">NC</abbr></span>
           <a href="index.html">
             <img
               class="campaign-logo"
               src="assets/images/campaign-logo.png"
-              alt="Jenny for NC campaign logo"
+              alt=""
             />
           </a>
         </h1>
       </div>
       <nav role="navigation" aria-label="main navigation">
+        <!-- LINDGREN: You should always include the home page, even if you provide it with the logo. -->
+        <a href="index.html">Home</a>
         <a href="about.html">About</a>
         <a href="issues.html">Issues</a>
         <a href="endorsements.html">Endorsements</a>
@@ -32,6 +38,8 @@
       </nav>
       <a class="button" href="donate.html">Donate</a>
     </header>
+
+    <!-- LINDGREN: Missing main label -->
     <main id="main" role="main">
       <section class="intro" role="region" aria-labelledby="intro-heading">
         <img
@@ -99,31 +107,21 @@
         </div>
       </section>
     </main>
+
+    <!-- LINDGREN: Missine label -->
     <footer role="contentinfo">
       <div class="footer-leftside">
-        <img
-          src="assets/images/campaign-logo.png"
-          alt="Jenny for NC campaign logo"
-        />
+        <img src="assets/images/campaign-logo.png" alt="Jenny for NC campaign logo" />
       </div>
-      <div
-        class="footer-rightside"
-        role="navigation"
-        aria-label="secondary navigation"
-      >
+      <!-- LINDGREN: Revised role, label, and formatting -->
+      <div class="footer-rightside" role="complementary" aria-label="design documentation">
+        <!-- LINDGREN: Technically, this is an h2, since it's not a continuation of the prior section of content, correct? -->
         <h3><strong>Jenny for NC</strong></h3>
         <a href="assets/wireframes/desktop-wireframe.pdf">Desktop Wireframe</a>
         <a href="assets/wireframes/tablet-wireframe.pdf">Tablet Wireframe</a>
-        <a href="assets/wireframes/mobile-wireframe-1.pdf"
-          >Mobile Wireframe 1</a
-        >
-        <a href="assets/wireframes/mobile-wireframe-2.pdf"
-          >Mobile Wireframe 2</a
-        >
-        <a
-          href="assets/priority-guide/Jenny-Browne-317-HL-Content-Priority-Guide (1).pdf"
-          >Priority Guide</a
-        >
+        <a href="assets/wireframes/mobile-wireframe-1.pdf">Mobile Wireframe 1</a>
+        <a href="assets/wireframes/mobile-wireframe-2.pdf" >Mobile Wireframe 2</a>
+        <a href="assets/priority-guide/Jenny-Browne-317-HL-Content-Priority-Guide (1).pdf">Priority Guide</a>
         <a class="button" href="donate.html">Donate</a>
       </div>
     </footer>

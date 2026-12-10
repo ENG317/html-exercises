@@ -1,19 +1,28 @@
+/* LINDGREN:
+  - Moved your import statement in your CSS instead
+  - Looking for you to use the style guide approach with :root vars for your color and typography schemes.
+  - Inconsistent use of CSS nesting
+  - Try to keep your banners pretty consistent from a color scheme standpoint. Big differences can create a very jarring experience for your audience, when the colors change drastically. A color scheme with variables would help you use consistent variations for more subtle changes, if so desired.
+*/
+@import url("https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap");
+
 /* SKIP LINK: used hidden feature Prof. Lindgren provided */
-a.skip-link {
+.skip-link,
+.hide__text {
   position: absolute;
   left: -999px;
   width: 1px;
   height: 1px;
   top: auto;
-}
 
-a.skip-link:focus {
-  color: black;
-  display: inline-block;
-  height: auto;
-  width: auto;
-  position: static;
-  margin: auto;
+  &:focus {
+    color: black;
+    display: inline-block;
+    height: auto;
+    width: auto;
+    position: static;
+    margin: auto;
+  }
 }
 
 /* TYPOGRAPHY: Utilized google fonts to import Source Sans 3 as my sans serif class font & DM Serif Display as my serif class font */
@@ -182,20 +191,21 @@ nav a {
   max-width: 600px;
 }
 
+/* LINDGREN: Sometimes simple is better. Also, don't forget about relative-length values, which can help you be more consistent with your spacing and sizing. */
 .intro-buttons {
   display: flex;
-  justify-content: space-evenly;
-  gap: 20px;
-  margin-top: 30px;
-}
+  /* justify-content: space-evenly; */
+  gap: 1rem;
+  /* margin-top: 30px; */
 
-.intro-buttons a {
-  background-color: rgb(6, 6, 75);
-  color: white;
-  text-align: center;
-  font-weight: 600;
-  padding: 12px 20px;
-  text-transform: uppercase;
+  & a {
+    background-color: rgb(6, 6, 75);
+    color: white;
+    text-align: center;
+    font-weight: 600;
+    padding: 12px 20px;
+    text-transform: uppercase;
+  }
 }
 
 .about {
